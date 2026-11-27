@@ -107,6 +107,7 @@ def run_build(args: argparse.Namespace) -> int:
                         format_hint=src.get("format", "auto"),
                         label=src.get("name", ""),
                         optional=bool(src.get("optional", False)),
+                        rule_filter=str(src.get("filter", "all")),
                     )
                 )
 
@@ -158,6 +159,26 @@ def run_build(args: argparse.Namespace) -> int:
                 failed_required.append(res.spec.safe_label)
             continue
         parsed = parse_content(res.content, category_name=cat, format_hint=res.spec.format_hint)
+        if res.spec.rule_filter == "domain_only":
+            parsed.ip_cidr.clear()
+            parsed.ip_cidr6.clear()
+            parsed.ip_asn.clear()
+            parsed.dst_port.clear()
+            parsed.src_port.clear()
+            parsed.process_name.clear()
+            parsed.package_name.clear()
+            parsed.other_classical.clear()
+        elif res.spec.rule_filter == "ip_only":
+            parsed.domain_suffix.clear()
+            parsed.domain_full.clear()
+            parsed.domain_wildcard.clear()
+            parsed.domain_keyword.clear()
+            parsed.domain_regex.clear()
+            parsed.dst_port.clear()
+            parsed.src_port.clear()
+            parsed.process_name.clear()
+            parsed.package_name.clear()
+            parsed.other_classical.clear()
         rulesets[cat].merge_from(parsed)
         stats_map[cat].sources_loaded += 1
 

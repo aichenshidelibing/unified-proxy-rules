@@ -31,6 +31,7 @@ class SourceSpec:
     label: str = ""
     is_secret: bool = False
     optional: bool = False
+    rule_filter: str = "all"  # "all" | "domain_only" | "ip_only"
 
     @property
     def safe_label(self) -> str:

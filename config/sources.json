@@ -267,6 +267,12 @@
           "name": "DustinWin/ruleset_geodata: private.json",
           "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/private.json",
           "format": "singbox_json"
+        },
+        {
+          "name": "Aethersailor/Custom_OpenClash_Rules: Lan.list (domains)",
+          "url": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Lan.list",
+          "format": "classical_list",
+          "filter": "domain_only"
         }
       ]
     },
@@ -284,9 +290,10 @@
           "format": "singbox_json"
         },
         {
-          "name": "Aethersailor/Custom_OpenClash_Rules: Lan.list",
+          "name": "Aethersailor/Custom_OpenClash_Rules: Lan.list (IPs)",
           "url": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Lan.list",
-          "format": "classical_list"
+          "format": "classical_list",
+          "filter": "ip_only"
         }
       ]
     },
