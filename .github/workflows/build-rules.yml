@@ -95,8 +95,10 @@ jobs:
           ')
           echo "Downloading sing-box from: $URL"
           curl -fsSL "$URL" -o /tmp/sing-box.tar.gz
-          tar -xzf /tmp/sing-box.tar.gz -C /tmp
-          BIN=$(find /tmp -maxdepth 2 -type f -name sing-box | head -n 1)
+          rm -rf /tmp/sing-box-extract
+          mkdir -p /tmp/sing-box-extract
+          tar -xzf /tmp/sing-box.tar.gz -C /tmp/sing-box-extract
+          BIN=$(find /tmp/sing-box-extract -maxdepth 2 -type f -name sing-box | head -n 1)
           chmod +x "$BIN"
           sudo mv "$BIN" /usr/local/bin/sing-box
           sing-box version
