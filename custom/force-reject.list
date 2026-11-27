@@ -1,0 +1,2 @@
+# 最高优先级强制拦截规则
+# 支持格式：DOMAIN-SUFFIX,ads.example.com / DOMAIN,tracker.example.com / ||ads.example.com^

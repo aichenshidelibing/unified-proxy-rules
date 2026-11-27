@@ -1,0 +1,654 @@
+{
+  "conflict_resolution": {
+    "priority": ["reject", "proxy", "direct"],
+    "mode": "subdomain",
+    "description": "Anti-leak priority: Reject > Custom Force Overrides > Proxy > Direct"
+  },
+  "categories": {
+    "reject": {
+      "description": "广告拦截、隐私追踪与恶意域名（合并四大源）",
+      "sources": [
+        {
+          "name": "Loyalsoldier/v2ray-rules-dat: reject-list.txt",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/reject-list.txt",
+          "format": "v2ray_txt"
+        },
+        {
+          "name": "Loyalsoldier/v2ray-rules-dat: reject-tld-list.txt",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/reject-tld-list.txt",
+          "format": "v2ray_txt"
+        },
+        {
+          "name": "Loyalsoldier/v2ray-rules-dat: win-spy.txt",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/win-spy.txt",
+          "format": "v2ray_txt"
+        },
+        {
+          "name": "Loyalsoldier/clash-rules: reject.txt",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/reject.txt",
+          "format": "clash_yaml"
+        },
+        {
+          "name": "DustinWin/ruleset_geodata: ads.json",
+          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/ads.json",
+          "format": "singbox_json"
+        }
+      ]
+    },
+    "proxy": {
+      "description": "海外代理域名合集（含 GFW、GreatFire、自定义防泄漏代理）",
+      "sources": [
+        {
+          "name": "Loyalsoldier/v2ray-rules-dat: proxy-list.txt",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/proxy-list.txt",
+          "format": "v2ray_txt"
+        },
+        {
+          "name": "Loyalsoldier/v2ray-rules-dat: proxy-tld-list.txt",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/proxy-tld-list.txt",
+          "format": "v2ray_txt"
+        },
+        {
+          "name": "Loyalsoldier/v2ray-rules-dat: gfw.txt",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/gfw.txt",
+          "format": "v2ray_txt"
+        },
+        {
+          "name": "Loyalsoldier/v2ray-rules-dat: greatfire.txt",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/greatfire.txt",
+          "format": "v2ray_txt"
+        },
+        {
+          "name": "Loyalsoldier/clash-rules: proxy.txt",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt",
+          "format": "clash_yaml"
+        },
+        {
+          "name": "Loyalsoldier/clash-rules: gfw.txt",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/gfw.txt",
+          "format": "clash_yaml"
+        },
+        {
+          "name": "Loyalsoldier/clash-rules: greatfire.txt",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/greatfire.txt",
+          "format": "clash_yaml"
+        },
+        {
+          "name": "DustinWin/ruleset_geodata: proxy.json",
+          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/proxy.json",
+          "format": "singbox_json"
+        },
+        {
+          "name": "DustinWin/ruleset_geodata: gfw.json",
+          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/gfw.json",
+          "format": "singbox_json"
+        },
+        {
+          "name": "Aethersailor/Custom_OpenClash_Rules: Custom_Proxy.list",
+          "url": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Custom_Proxy.list",
+          "format": "classical_list"
+        }
+      ]
+    },
+    "direct": {
+      "description": "国内直连合集（含中国域名、Apple/Google/Microsoft CN、Steam/游戏下载 CDN）",
+      "sources": [
+        {
+          "name": "Loyalsoldier/v2ray-rules-dat: direct-list.txt",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/direct-list.txt",
+          "format": "v2ray_txt"
+        },
+        {
+          "name": "Loyalsoldier/v2ray-rules-dat: china-list.txt",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/china-list.txt",
+          "format": "v2ray_txt"
+        },
+        {
+          "name": "Loyalsoldier/v2ray-rules-dat: direct-tld-list.txt",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/direct-tld-list.txt",
+          "format": "v2ray_txt"
+        },
+        {
+          "name": "Loyalsoldier/v2ray-rules-dat: apple-cn.txt",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/apple-cn.txt",
+          "format": "v2ray_txt"
+        },
+        {
+          "name": "Loyalsoldier/v2ray-rules-dat: google-cn.txt",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/google-cn.txt",
+          "format": "v2ray_txt"
+        },
+        {
+          "name": "Loyalsoldier/v2ray-rules-dat: win-update.txt",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/win-update.txt",
+          "format": "v2ray_txt"
+        },
+        {
+          "name": "Loyalsoldier/v2ray-rules-dat: win-extra.txt",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/win-extra.txt",
+          "format": "v2ray_txt"
+        },
+        {
+          "name": "Loyalsoldier/clash-rules: direct.txt",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/direct.txt",
+          "format": "clash_yaml"
+        },
+        {
+          "name": "DustinWin/ruleset_geodata: cn.json",
+          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/cn.json",
+          "format": "singbox_json"
+        },
+        {
+          "name": "DustinWin/ruleset_geodata: apple-cn.json",
+          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/apple-cn.json",
+          "format": "singbox_json"
+        },
+        {
+          "name": "DustinWin/ruleset_geodata: google-cn.json",
+          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/google-cn.json",
+          "format": "singbox_json"
+        },
+        {
+          "name": "DustinWin/ruleset_geodata: microsoft-cn.json",
+          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/microsoft-cn.json",
+          "format": "singbox_json"
+        },
+        {
+          "name": "DustinWin/ruleset_geodata: games-cn.json",
+          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/games-cn.json",
+          "format": "singbox_json"
+        },
+        {
+          "name": "Aethersailor/Custom_OpenClash_Rules: Custom_Direct.list",
+          "url": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Custom_Direct.list",
+          "format": "classical_list"
+        },
+        {
+          "name": "Aethersailor/Custom_OpenClash_Rules: Steam_CDN.list",
+          "url": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Steam_CDN.list",
+          "format": "classical_list"
+        },
+        {
+          "name": "Aethersailor/Custom_OpenClash_Rules: Game_Download_CDN.list",
+          "url": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Game_Download_CDN.list",
+          "format": "classical_list"
+        },
+        {
+          "name": "Aethersailor/Custom_OpenClash_Rules: IPTVMainland_Domain.list",
+          "url": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/IPTVMainland_Domain.list",
+          "format": "classical_list"
+        }
+      ]
+    },
+    "gfw": {
+      "description": "GFW & GreatFire 被封锁域名合集",
+      "sources": [
+        {
+          "name": "Loyalsoldier/v2ray-rules-dat: gfw.txt",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/gfw.txt",
+          "format": "v2ray_txt"
+        },
+        {
+          "name": "Loyalsoldier/v2ray-rules-dat: greatfire.txt",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/greatfire.txt",
+          "format": "v2ray_txt"
+        },
+        {
+          "name": "Loyalsoldier/clash-rules: gfw.txt",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/gfw.txt",
+          "format": "clash_yaml"
+        },
+        {
+          "name": "Loyalsoldier/clash-rules: greatfire.txt",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/greatfire.txt",
+          "format": "clash_yaml"
+        },
+        {
+          "name": "DustinWin/ruleset_geodata: gfw.json",
+          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/gfw.json",
+          "format": "singbox_json"
+        }
+      ]
+    },
+    "cn": {
+      "description": "中国大陆常见域名（精简于 direct）",
+      "sources": [
+        {
+          "name": "Loyalsoldier/v2ray-rules-dat: china-list.txt",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/china-list.txt",
+          "format": "v2ray_txt"
+        },
+        {
+          "name": "DustinWin/ruleset_geodata: cn.json",
+          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/cn.json",
+          "format": "singbox_json"
+        }
+      ]
+    },
+    "cn-lite": {
+      "description": "中国大陆常用域名精简版",
+      "sources": [
+        {
+          "name": "DustinWin/ruleset_geodata: cn-lite.json",
+          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/cn-lite.json",
+          "format": "singbox_json"
+        }
+      ]
+    },
+    "tld-not-cn": {
+      "description": "非中国大陆常见顶级域名（TLD）",
+      "sources": [
+        {
+          "name": "Loyalsoldier/clash-rules: tld-not-cn.txt",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/tld-not-cn.txt",
+          "format": "clash_yaml"
+        },
+        {
+          "name": "Loyalsoldier/v2ray-rules-dat: proxy-tld-list.txt",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/proxy-tld-list.txt",
+          "format": "v2ray_txt"
+        },
+        {
+          "name": "DustinWin/ruleset_geodata: tld-proxy.json",
+          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/tld-proxy.json",
+          "format": "singbox_json"
+        }
+      ]
+    },
+    "private": {
+      "description": "局域网与私有域名（含 Dashboard / 内网）",
+      "sources": [
+        {
+          "name": "Loyalsoldier/clash-rules: private.txt",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/private.txt",
+          "format": "clash_yaml"
+        },
+        {
+          "name": "DustinWin/ruleset_geodata: private.json",
+          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/private.json",
+          "format": "singbox_json"
+        }
+      ]
+    },
+    "privateip": {
+      "description": "局域网与保留 IP 段",
+      "sources": [
+        {
+          "name": "Loyalsoldier/clash-rules: lancidr.txt",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/lancidr.txt",
+          "format": "clash_yaml"
+        },
+        {
+          "name": "DustinWin/ruleset_geodata: privateip.json",
+          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/privateip.json",
+          "format": "singbox_json"
+        },
+        {
+          "name": "Aethersailor/Custom_OpenClash_Rules: Lan.list",
+          "url": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Lan.list",
+          "format": "classical_list"
+        }
+      ]
+    },
+    "cnip": {
+      "description": "中国大陆 IPv4 / IPv6 网段（合并去重折叠）",
+      "sources": [
+        {
+          "name": "Loyalsoldier/clash-rules: cncidr.txt",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/cncidr.txt",
+          "format": "clash_yaml"
+        },
+        {
+          "name": "DustinWin/ruleset_geodata: cnip.json",
+          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/cnip.json",
+          "format": "singbox_json"
+        }
+      ]
+    },
+    "telegramip": {
+      "description": "Telegram 服务器 IP 网段",
+      "sources": [
+        {
+          "name": "Loyalsoldier/clash-rules: telegramcidr.txt",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/telegramcidr.txt",
+          "format": "clash_yaml"
+        },
+        {
+          "name": "DustinWin/ruleset_geodata: telegramip.json",
+          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/telegramip.json",
+          "format": "singbox_json"
+        }
+      ]
+    },
+    "applications": {
+      "description": "常见直连本地进程名（下载工具、代理核心、局域网工具等）",
+      "sources": [
+        {
+          "name": "Loyalsoldier/clash-rules: applications.txt",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/applications.txt",
+          "format": "clash_yaml"
+        },
+        {
+          "name": "DustinWin/ruleset_geodata: applications.json",
+          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/applications.json",
+          "format": "singbox_json"
+        }
+      ]
+    },
+    "ai": {
+      "description": "主流 AI 服务（OpenAI / Claude / Gemini / Copilot 等）",
+      "sources": [
+        {
+          "name": "DustinWin/ruleset_geodata: ai.json",
+          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/ai.json",
+          "format": "singbox_json"
+        }
+      ]
+    },
+    "apple": {
+      "description": "Apple & iCloud 服务域名",
+      "sources": [
+        {
+          "name": "Loyalsoldier/clash-rules: apple.txt",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/apple.txt",
+          "format": "clash_yaml"
+        },
+        {
+          "name": "Loyalsoldier/clash-rules: icloud.txt",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/icloud.txt",
+          "format": "clash_yaml"
+        }
+      ]
+    },
+    "apple-cn": {
+      "description": "Apple 中国大陆可直连服务域名",
+      "sources": [
+        {
+          "name": "Loyalsoldier/v2ray-rules-dat: apple-cn.txt",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/apple-cn.txt",
+          "format": "v2ray_txt"
+        },
+        {
+          "name": "DustinWin/ruleset_geodata: apple-cn.json",
+          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/apple-cn.json",
+          "format": "singbox_json"
+        }
+      ]
+    },
+    "google": {
+      "description": "Google 全系服务域名",
+      "sources": [
+        {
+          "name": "Loyalsoldier/clash-rules: google.txt",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/google.txt",
+          "format": "clash_yaml"
+        }
+      ]
+    },
+    "google-cn": {
+      "description": "Google 中国大陆可直连服务域名",
+      "sources": [
+        {
+          "name": "Loyalsoldier/v2ray-rules-dat: google-cn.txt",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/google-cn.txt",
+          "format": "v2ray_txt"
+        },
+        {
+          "name": "DustinWin/ruleset_geodata: google-cn.json",
+          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/google-cn.json",
+          "format": "singbox_json"
+        }
+      ]
+    },
+    "microsoft-cn": {
+      "description": "Microsoft 中国大陆可直连服务与 Windows 更新",
+      "sources": [
+        {
+          "name": "Loyalsoldier/v2ray-rules-dat: win-update.txt",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/win-update.txt",
+          "format": "v2ray_txt"
+        },
+        {
+          "name": "Loyalsoldier/v2ray-rules-dat: win-extra.txt",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/win-extra.txt",
+          "format": "v2ray_txt"
+        },
+        {
+          "name": "DustinWin/ruleset_geodata: microsoft-cn.json",
+          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/microsoft-cn.json",
+          "format": "singbox_json"
+        }
+      ]
+    },
+    "youtube": {
+      "description": "YouTube 域名",
+      "sources": [
+        {
+          "name": "DustinWin/ruleset_geodata: youtube.json",
+          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/youtube.json",
+          "format": "singbox_json"
+        }
+      ]
+    },
+    "netflix": {
+      "description": "Netflix 域名",
+      "sources": [
+        {
+          "name": "DustinWin/ruleset_geodata: netflix.json",
+          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/netflix.json",
+          "format": "singbox_json"
+        }
+      ]
+    },
+    "netflixip": {
+      "description": "Netflix IP 网段",
+      "sources": [
+        {
+          "name": "DustinWin/ruleset_geodata: netflixip.json",
+          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/netflixip.json",
+          "format": "singbox_json"
+        }
+      ]
+    },
+    "disney": {
+      "description": "Disney+ 域名",
+      "sources": [
+        {
+          "name": "DustinWin/ruleset_geodata: disney.json",
+          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/disney.json",
+          "format": "singbox_json"
+        }
+      ]
+    },
+    "appletv": {
+      "description": "Apple TV+ 域名",
+      "sources": [
+        {
+          "name": "DustinWin/ruleset_geodata: appletv.json",
+          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/appletv.json",
+          "format": "singbox_json"
+        }
+      ]
+    },
+    "primevideo": {
+      "description": "Amazon Prime Video 域名",
+      "sources": [
+        {
+          "name": "DustinWin/ruleset_geodata: primevideo.json",
+          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/primevideo.json",
+          "format": "singbox_json"
+        }
+      ]
+    },
+    "max": {
+      "description": "HBO Max 域名",
+      "sources": [
+        {
+          "name": "DustinWin/ruleset_geodata: max.json",
+          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/max.json",
+          "format": "singbox_json"
+        }
+      ]
+    },
+    "spotify": {
+      "description": "Spotify 域名",
+      "sources": [
+        {
+          "name": "DustinWin/ruleset_geodata: spotify.json",
+          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/spotify.json",
+          "format": "singbox_json"
+        }
+      ]
+    },
+    "tiktok": {
+      "description": "TikTok 域名",
+      "sources": [
+        {
+          "name": "DustinWin/ruleset_geodata: tiktok.json",
+          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/tiktok.json",
+          "format": "singbox_json"
+        }
+      ]
+    },
+    "bilibili": {
+      "description": "Bilibili 域名",
+      "sources": [
+        {
+          "name": "DustinWin/ruleset_geodata: bilibili.json",
+          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/bilibili.json",
+          "format": "singbox_json"
+        }
+      ]
+    },
+    "media": {
+      "description": "综合海外流媒体域名",
+      "sources": [
+        {
+          "name": "DustinWin/ruleset_geodata: media.json",
+          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/media.json",
+          "format": "singbox_json"
+        }
+      ]
+    },
+    "mediaip": {
+      "description": "综合海外流媒体 IP 段",
+      "sources": [
+        {
+          "name": "DustinWin/ruleset_geodata: mediaip.json",
+          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/mediaip.json",
+          "format": "singbox_json"
+        }
+      ]
+    },
+    "games": {
+      "description": "海外游戏平台与联机域名",
+      "sources": [
+        {
+          "name": "DustinWin/ruleset_geodata: games.json",
+          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/games.json",
+          "format": "singbox_json"
+        }
+      ]
+    },
+    "games-cn": {
+      "description": "游戏国内直连与下载 CDN（含 Steam CDN、游戏下载 CDN）",
+      "sources": [
+        {
+          "name": "DustinWin/ruleset_geodata: games-cn.json",
+          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/games-cn.json",
+          "format": "singbox_json"
+        },
+        {
+          "name": "Aethersailor/Custom_OpenClash_Rules: Steam_CDN.list",
+          "url": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Steam_CDN.list",
+          "format": "classical_list"
+        },
+        {
+          "name": "Aethersailor/Custom_OpenClash_Rules: Game_Download_CDN.list",
+          "url": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Game_Download_CDN.list",
+          "format": "classical_list"
+        }
+      ]
+    },
+    "steam-cdn": {
+      "description": "Steam 下载 CDN 直连规则",
+      "sources": [
+        {
+          "name": "Aethersailor/Custom_OpenClash_Rules: Steam_CDN.list",
+          "url": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Steam_CDN.list",
+          "format": "classical_list"
+        }
+      ]
+    },
+    "game-download-cdn": {
+      "description": "各平台游戏下载 CDN 规则",
+      "sources": [
+        {
+          "name": "Aethersailor/Custom_OpenClash_Rules: Game_Download_CDN.list",
+          "url": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Game_Download_CDN.list",
+          "format": "classical_list"
+        }
+      ]
+    },
+    "encrypted-dns": {
+      "description": "加密 DNS（DoH / DoT / DoQ）域名与 IP",
+      "sources": [
+        {
+          "name": "Aethersailor/Custom_OpenClash_Rules: Encrypted_DNS.list",
+          "url": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Encrypted_DNS.list",
+          "format": "classical_list"
+        }
+      ]
+    },
+    "tailscale-stun": {
+      "description": "Tailscale STUN / DERP 辅助规则",
+      "sources": [
+        {
+          "name": "Aethersailor/Custom_OpenClash_Rules: Tailscale_STUN.list",
+          "url": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Tailscale_STUN.list",
+          "format": "classical_list"
+        }
+      ]
+    },
+    "talkatone": {
+      "description": "Talkatone 服务规则",
+      "sources": [
+        {
+          "name": "Aethersailor/Custom_OpenClash_Rules: Talkatone.list",
+          "url": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Talkatone.list",
+          "format": "classical_list"
+        }
+      ]
+    },
+    "fakeip-filter": {
+      "description": "Fake-IP 过滤域名列表（防止 NTP / 游戏 / 内网异常）",
+      "sources": [
+        {
+          "name": "DustinWin/ruleset_geodata: fakeip-filter.json",
+          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/fakeip-filter.json",
+          "format": "singbox_json"
+        }
+      ]
+    },
+    "networktest": {
+      "description": "测速网站域名（Speedtest / Fast 等）",
+      "sources": [
+        {
+          "name": "DustinWin/ruleset_geodata: networktest.json",
+          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/networktest.json",
+          "format": "singbox_json"
+        }
+      ]
+    },
+    "trackerslist": {
+      "description": "BT Tracker 域名列表（通常建议直连）",
+      "sources": [
+        {
+          "name": "DustinWin/ruleset_geodata: trackerslist.json",
+          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/trackerslist.json",
+          "format": "singbox_json"
+        }
+      ]
+    }
+  }
+}

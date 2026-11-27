@@ -1,0 +1,4 @@
+# 最高优先级强制代理规则（可覆盖上游 direct / reject 中的同名规则）
+# 支持格式：DOMAIN-SUFFIX,example.com / DOMAIN,a.example.com / IP-CIDR,1.2.3.4/32 / +.example.com / 裸域名
+# 示例（去掉前方 # 生效）：
+# DOMAIN-SUFFIX,my-private-service.org

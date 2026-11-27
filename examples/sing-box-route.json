@@ -1,0 +1,69 @@
+{
+  "route": {
+    "rule_set": [
+      {
+        "tag": "reject",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/release/sing-box/srs/reject.srs",
+        "download_detour": "proxy",
+        "update_interval": "8h"
+      },
+      {
+        "tag": "private",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/release/sing-box/srs/private.srs",
+        "download_detour": "proxy",
+        "update_interval": "8h"
+      },
+      {
+        "tag": "privateip",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/release/sing-box/srs/privateip.srs",
+        "download_detour": "proxy",
+        "update_interval": "8h"
+      },
+      {
+        "tag": "ai",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/release/sing-box/srs/ai.srs",
+        "download_detour": "proxy",
+        "update_interval": "8h"
+      },
+      {
+        "tag": "proxy",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/release/sing-box/srs/proxy.srs",
+        "download_detour": "proxy",
+        "update_interval": "8h"
+      },
+      {
+        "tag": "direct",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/release/sing-box/srs/direct.srs",
+        "download_detour": "proxy",
+        "update_interval": "8h"
+      },
+      {
+        "tag": "cnip",
+        "type": "remote",
+        "format": "binary",
+        "url": "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/release/sing-box/srs/cnip.srs",
+        "download_detour": "proxy",
+        "update_interval": "8h"
+      }
+    ],
+    "rules": [
+      { "rule_set": ["private", "privateip"], "outbound": "direct" },
+      { "rule_set": ["reject"], "action": "reject" },
+      { "rule_set": ["ai", "proxy"], "outbound": "proxy" },
+      { "rule_set": ["direct", "cnip"], "outbound": "direct" }
+    ],
+    "final": "proxy"
+  }
+}

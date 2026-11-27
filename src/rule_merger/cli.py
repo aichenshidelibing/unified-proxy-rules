@@ -1,0 +1,352 @@
+"""Command-line entry point for Unified Proxy Rules."""
+
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from pathlib import Path
+
+from .compiler import (
+    compile_mihomo_mrs,
+    compile_singbox_srs,
+    compile_v2ray_dat,
+    write_sha256sums,
+)
+from .exporters import export_all_formats, write_build_reports
+from .fetcher import SourceSpec, fetch_all, load_private_sources
+from .models import CategoryStats, RuleSet
+from .optimizer import optimize_ruleset, resolve_conflicts
+from .parser import parse_content
+from .protobuf_dat import decode_geoip_dat, decode_geosite_dat
+
+
+def _load_config(config_path: Path) -> dict:
+    return json.loads(config_path.read_text(encoding="utf-8"))
+
+
+def _collect_local_custom_sources(repo_root: Path) -> tuple[list[SourceSpec], dict[str, list[SourceSpec]]]:
+    """Discover local custom rule files under `custom/`."""
+    normal: list[SourceSpec] = []
+    force: dict[str, list[SourceSpec]] = {"direct": [], "proxy": [], "reject": []}
+
+    custom_dir = repo_root / "custom"
+    if not custom_dir.exists():
+        return normal, force
+
+    for cat in ("direct", "proxy", "reject"):
+        extra_file = custom_dir / f"extra-{cat}.list"
+        if extra_file.exists():
+            normal.append(
+                SourceSpec(
+                    category=cat,
+                    local_path=str(extra_file),
+                    format_hint="auto",
+                    label=f"custom/extra-{cat}.list",
+                    optional=True,
+                )
+            )
+        force_file = custom_dir / f"force-{cat}.list"
+        if force_file.exists():
+            force[cat].append(
+                SourceSpec(
+                    category=f"force-{cat}",
+                    local_path=str(force_file),
+                    format_hint="auto",
+                    label=f"custom/force-{cat}.list",
+                    optional=True,
+                )
+            )
+
+    # Any extra per-category local override file in `custom/categories/<name>.list`
+    cat_dir = custom_dir / "categories"
+    if cat_dir.exists():
+        for f in sorted(cat_dir.glob("*.list")):
+            normal.append(
+                SourceSpec(
+                    category=f.stem,
+                    local_path=str(f),
+                    format_hint="auto",
+                    label=f"custom/categories/{f.name}",
+                    optional=True,
+                )
+            )
+
+    return normal, force
+
+
+def run_build(args: argparse.Namespace) -> int:
+    repo_root = Path(args.repo_root).resolve()
+    config_path = Path(args.config)
+    if not config_path.is_absolute():
+        config_path = repo_root / config_path
+    out_dir = Path(args.output)
+    if not out_dir.is_absolute():
+        out_dir = repo_root / out_dir
+
+    cfg = _load_config(config_path)
+    selected_cats = (
+        {c.strip() for c in args.categories.split(",") if c.strip()}
+        if args.categories
+        else None
+    )
+
+    specs: list[SourceSpec] = []
+    categories_cfg: dict = cfg.get("categories", {})
+
+    if not args.local_only:
+        for cat_name, cat_def in categories_cfg.items():
+            if selected_cats is not None and cat_name not in selected_cats:
+                continue
+            for src in cat_def.get("sources", []):
+                specs.append(
+                    SourceSpec(
+                        category=cat_name,
+                        url=src.get("url"),
+                        local_path=src.get("path"),
+                        format_hint=src.get("format", "auto"),
+                        label=src.get("name", ""),
+                        optional=bool(src.get("optional", False)),
+                    )
+                )
+
+    # Local custom files + Private URLs from GitHub Secrets / local-secrets.json
+    local_normal, local_force = _collect_local_custom_sources(repo_root)
+    secret_normal, secret_force = (
+        ([], {"direct": [], "proxy": [], "reject": []})
+        if args.local_only
+        else load_private_sources(repo_root)
+    )
+
+    for s in local_normal + secret_normal:
+        if selected_cats is None or s.category in selected_cats:
+            specs.append(s)
+
+    force_specs_flat: list[SourceSpec] = []
+    for cat in ("direct", "proxy", "reject"):
+        for s in local_force[cat] + secret_force[cat]:
+            force_specs_flat.append(s)
+
+    cache_dir = (repo_root / ".cache" / "http") if args.cache_ttl > 0 else None
+    print(f"[build] Fetching {len(specs)} category sources + {len(force_specs_flat)} force-override sources...")
+    all_results = fetch_all(
+        specs + force_specs_flat,
+        repo_root=repo_root,
+        workers=args.workers,
+        cache_dir=cache_dir,
+        cache_ttl=args.cache_ttl,
+        timeout=args.timeout,
+        retries=args.retries,
+    )
+
+    normal_results = all_results[: len(specs)]
+    force_results = all_results[len(specs) :]
+
+    rulesets: dict[str, RuleSet] = {}
+    stats_map: dict[str, CategoryStats] = {}
+    failed_required: list[str] = []
+
+    for res in normal_results:
+        cat = res.spec.category
+        if cat not in rulesets:
+            rulesets[cat] = RuleSet(name=cat)
+            stats_map[cat] = CategoryStats(name=cat)
+        if res.error is not None or res.content is None:
+            stats_map[cat].sources_failed += 1
+            print(f"[warn] Source failed: {res.error}", file=sys.stderr)
+            if not res.spec.optional:
+                failed_required.append(res.spec.safe_label)
+            continue
+        parsed = parse_content(res.content, category_name=cat, format_hint=res.spec.format_hint)
+        rulesets[cat].merge_from(parsed)
+        stats_map[cat].sources_loaded += 1
+
+    # Parse force overrides
+    force_overrides: dict[str, RuleSet] = {
+        "direct": RuleSet(name="force-direct"),
+        "proxy": RuleSet(name="force-proxy"),
+        "reject": RuleSet(name="force-reject"),
+    }
+    for res in force_results:
+        target = res.spec.category.removeprefix("force-")
+        if res.error is not None or res.content is None:
+            print(f"[warn] Force override failed: {res.error}", file=sys.stderr)
+            continue
+        parsed = parse_content(res.content, category_name=res.spec.category, format_hint=res.spec.format_hint)
+        force_overrides[target].merge_from(parsed)
+
+    # Optimize each category independently (dedup + subdomain tree collapse + CIDR merge)
+    print(f"[build] Optimizing {len(rulesets)} categories...")
+    for cat, rs in rulesets.items():
+        optimize_ruleset(rs, stats_map[cat])
+
+    # Also optimize force override sets before conflict resolution
+    for target, ov_rs in force_overrides.items():
+        if ov_rs.total_rules > 0:
+            dummy_stats = CategoryStats(name=f"force-{target}")
+            optimize_ruleset(ov_rs, dummy_stats)
+
+    # Cross-category conflict resolution (Anti-leak default: reject > proxy > direct)
+    conflict_cfg = cfg.get("conflict_resolution", {})
+    priority_chain = list(conflict_cfg.get("priority", ["reject", "proxy", "direct"]))
+    conflict_mode = args.conflict_mode or str(conflict_cfg.get("mode", "subdomain"))
+    print(f"[build] Resolving conflicts ({' > '.join(priority_chain)}, mode={conflict_mode})...")
+    resolve_conflicts(
+        rulesets=rulesets,
+        stats_map=stats_map,
+        priority_chain=priority_chain,
+        conflict_mode=conflict_mode,
+        force_overrides=force_overrides,
+    )
+
+    # Re-collapse any category modified by force overrides & snapshot final counts
+    for cat, rs in rulesets.items():
+        if force_overrides.get(cat) and force_overrides[cat].total_rules > 0:
+            from .optimizer import collapse_cidrs, collapse_domain_suffixes, collapse_full_domains
+
+            rs.domain_suffix, _ = collapse_domain_suffixes(rs.domain_suffix)
+            rs.domain_full, _ = collapse_full_domains(rs.domain_full, rs.domain_suffix)
+            rs.ip_cidr, _ = collapse_cidrs(rs.ip_cidr, 4)
+            rs.ip_cidr6, _ = collapse_cidrs(rs.ip_cidr6, 6)
+        rs.snapshot_stats(stats_map[cat])
+
+    # Export force-override standalone rulesets if non-empty (handy to put at top of client config!)
+    for target, ov_rs in force_overrides.items():
+        if ov_rs.total_rules > 0:
+            fname = f"force-{target}"
+            rulesets[fname] = ov_rs
+            st = CategoryStats(name=fname, raw_entries=ov_rs.raw_count, after_exact_dedup=ov_rs.total_rules)
+            ov_rs.snapshot_stats(st)
+            stats_map[fname] = st
+
+    # Export all text / YAML / JSON formats
+    print(f"[build] Exporting rulesets to {out_dir}...")
+    out_dir.mkdir(parents=True, exist_ok=True)
+    mihomo_targets, singbox_json_paths = export_all_formats(rulesets, out_dir)
+
+    # Compile binary formats
+    compile_summary: dict[str, str] = {}
+    if args.skip_compile:
+        compile_summary["V2Ray (.dat)"] = "skipped (--skip-compile)"
+        compile_summary["Mihomo (.mrs)"] = "skipped (--skip-compile)"
+        compile_summary["sing-box (.srs)"] = "skipped (--skip-compile)"
+    else:
+        _, v2_msg = compile_v2ray_dat(rulesets, out_dir)
+        compile_summary["V2Ray (.dat)"] = v2_msg
+        _, mrs_msg = compile_mihomo_mrs(mihomo_targets, out_dir, mihomo_bin=args.mihomo_bin)
+        compile_summary["Mihomo (.mrs)"] = mrs_msg
+        _, srs_msg = compile_singbox_srs(singbox_json_paths, out_dir, singbox_bin=args.singbox_bin)
+        compile_summary["sing-box (.srs)"] = srs_msg
+        write_sha256sums(out_dir)
+
+    write_build_reports(
+        stats_map=stats_map,
+        out_dir=out_dir,
+        conflict_priority=priority_chain,
+        conflict_mode=conflict_mode,
+        compile_summary=compile_summary,
+    )
+
+    total_final = sum(s.final_total for s in stats_map.values())
+    print(f"[build] Done! {len(stats_map)} categories, {total_final:,} total optimized rules.")
+    for k, v in compile_summary.items():
+        print(f"  - {k}: {v}")
+
+    if failed_required and args.strict:
+        print(f"[error] {len(failed_required)} required sources failed in --strict mode.", file=sys.stderr)
+        return 1
+    return 0
+
+
+def run_verify(args: argparse.Namespace) -> int:
+    out_dir = Path(args.output).resolve()
+    errors: list[str] = []
+
+    stats_path = out_dir / "stats.json"
+    if not stats_path.exists():
+        errors.append(f"Missing {stats_path}")
+    else:
+        stats = json.loads(stats_path.read_text(encoding="utf-8"))
+        if stats["totals"]["final_entries"] <= 0:
+            errors.append("stats.json reports 0 final entries")
+
+    # Verify all sing-box JSON files are valid JSON
+    sb_dir = out_dir / "sing-box" / "json"
+    if sb_dir.exists():
+        for jf in sb_dir.glob("*.json"):
+            try:
+                data = json.loads(jf.read_text(encoding="utf-8"))
+                if data.get("version") != 2 or not data.get("rules"):
+                    errors.append(f"Invalid sing-box schema: {jf.name}")
+            except json.JSONDecodeError as exc:
+                errors.append(f"Corrupt JSON {jf.name}: {exc}")
+
+    # Verify V2Ray protobuf .dat files decode cleanly
+    geosite = out_dir / "v2ray" / "geosite.dat"
+    if geosite.exists():
+        try:
+            decoded_site = decode_geosite_dat(geosite)
+            print(f"[verify] geosite.dat valid: {len(decoded_site)} categories")
+        except Exception as exc:
+            errors.append(f"Invalid geosite.dat: {exc}")
+
+    geoip = out_dir / "v2ray" / "geoip.dat"
+    if geoip.exists():
+        try:
+            decoded_ip = decode_geoip_dat(geoip)
+            print(f"[verify] geoip.dat valid: {len(decoded_ip)} categories")
+        except Exception as exc:
+            errors.append(f"Invalid geoip.dat: {exc}")
+
+    if errors:
+        for e in errors:
+            print(f"[verify ERROR] {e}", file=sys.stderr)
+        return 1
+    print("[verify] All generated outputs passed verification!")
+    return 0
+
+
+def build_parser() -> argparse.ArgumentParser:
+    p = argparse.ArgumentParser(
+        prog="rule-merger",
+        description="Unified multi-source proxy ruleset merger, deduplicator, and compiler.",
+    )
+    sub = p.add_subparsers(dest="command", required=True)
+
+    pb = sub.add_parser("build", help="Fetch, merge, deduplicate, and export rulesets.")
+    pb.add_argument("--repo-root", default=".", help="Repository root directory.")
+    pb.add_argument("--config", default="config/sources.json", help="Path to sources config JSON.")
+    pb.add_argument("--output", default="dist", help="Output directory.")
+    pb.add_argument("--categories", default="", help="Comma-separated subset of categories to build.")
+    pb.add_argument(
+        "--conflict-mode",
+        choices=["subdomain", "exact", "none"],
+        default=None,
+        help="Override conflict resolution mode.",
+    )
+    pb.add_argument("--workers", type=int, default=8, help="Concurrent download workers.")
+    pb.add_argument("--timeout", type=int, default=25, help="HTTP timeout in seconds.")
+    pb.add_argument("--retries", type=int, default=3, help="HTTP retry attempts.")
+    pb.add_argument("--cache-ttl", type=int, default=0, help="Local HTTP cache TTL in seconds (0=off).")
+    pb.add_argument("--skip-compile", action="store_true", help="Skip binary compilation (.mrs/.srs/.dat).")
+    pb.add_argument("--local-only", action="store_true", help="Only process local custom/ files (offline test).")
+    pb.add_argument("--strict", action="store_true", help="Exit non-zero if any required source fails.")
+    pb.add_argument("--mihomo-bin", default=None, help="Explicit path to mihomo binary.")
+    pb.add_argument("--singbox-bin", default=None, help="Explicit path to sing-box binary.")
+    pb.set_defaults(func=run_build)
+
+    pv = sub.add_parser("verify", help="Verify generated output files and protobuf binaries.")
+    pv.add_argument("--output", default="dist", help="Output directory to verify.")
+    pv.set_defaults(func=run_verify)
+
+    return p
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = build_parser()
+    args = parser.parse_args(argv)
+    return int(args.func(args))
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

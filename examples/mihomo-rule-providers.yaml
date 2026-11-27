@@ -1,0 +1,69 @@
+# Mihomo / Clash Meta / OpenClash 规则集配置示例
+# 仓库地址：https://github.com/aichenshidelibing/unified-proxy-rules
+# 国内网络不稳定时，可将 raw.githubusercontent.com/.../release 替换为：
+# https://fastly.jsdelivr.net/gh/aichenshidelibing/unified-proxy-rules@release
+
+rule-anchor:
+  ip: &ip {type: http, interval: 28800, behavior: ipcidr, format: mrs}
+  domain: &domain {type: http, interval: 28800, behavior: domain, format: mrs}
+  classical: &classical {type: http, interval: 28800, behavior: classical, format: yaml}
+
+rule-providers:
+  reject:
+    <<: *domain
+    url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/release/mihomo/mrs/reject.mrs"
+    path: ./ruleset/reject.mrs
+  private:
+    <<: *domain
+    url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/release/mihomo/mrs/private.mrs"
+    path: ./ruleset/private.mrs
+  privateip:
+    <<: *ip
+    url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/release/mihomo/mrs/privateip.mrs"
+    path: ./ruleset/privateip.mrs
+  ai:
+    <<: *domain
+    url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/release/mihomo/mrs/ai.mrs"
+    path: ./ruleset/ai.mrs
+  youtube:
+    <<: *domain
+    url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/release/mihomo/mrs/youtube.mrs"
+    path: ./ruleset/youtube.mrs
+  netflix:
+    <<: *domain
+    url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/release/mihomo/mrs/netflix.mrs"
+    path: ./ruleset/netflix.mrs
+  telegramip:
+    <<: *ip
+    url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/release/mihomo/mrs/telegramip.mrs"
+    path: ./ruleset/telegramip.mrs
+  proxy:
+    <<: *domain
+    url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/release/mihomo/mrs/proxy.mrs"
+    path: ./ruleset/proxy.mrs
+  direct:
+    <<: *domain
+    url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/release/mihomo/mrs/direct.mrs"
+    path: ./ruleset/direct.mrs
+  cnip:
+    <<: *ip
+    url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/release/mihomo/mrs/cnip.mrs"
+    path: ./ruleset/cnip.mrs
+  applications:
+    <<: *classical
+    url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/release/mihomo/yaml/applications.yaml"
+    path: ./ruleset/applications.yaml
+
+rules:
+  - RULE-SET,applications,DIRECT
+  - RULE-SET,private,DIRECT
+  - RULE-SET,privateip,DIRECT,no-resolve
+  - RULE-SET,reject,REJECT
+  - RULE-SET,ai,PROXY
+  - RULE-SET,youtube,PROXY
+  - RULE-SET,netflix,PROXY
+  - RULE-SET,telegramip,PROXY,no-resolve
+  - RULE-SET,proxy,PROXY
+  - RULE-SET,direct,DIRECT
+  - RULE-SET,cnip,DIRECT
+  - MATCH,PROXY
