@@ -1,6 +1,6 @@
 # NAME: direct_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 109091
+# RULES: 109098
 payload:
   - '+.0.zone'
   - '+.00.net'
@@ -395,6 +395,7 @@ payload:
   - '+.0379wan.com'
   - '+.037lcq08115.xin'
   - '+.038d0addd10241.beer'
+  - '+.03917003.com'
   - '+.0391fc.com'
   - '+.03b2ef6fe1960045.com'
   - '+.03bcyh2069.xin'
@@ -28522,6 +28523,7 @@ payload:
   - '+.dobosc.com'
   - '+.dobunkan.com'
   - '+.doc-baidu.org'
+  - '+.doc110.com'
   - '+.doc163.com'
   - '+.doc361.net'
   - '+.doc88.com'
@@ -35025,6 +35027,7 @@ payload:
   - '+.g5h4.com'
   - '+.g5kj.com'
   - '+.g63.fun'
+  - '+.g74.com'
   - '+.g768r.com'
   - '+.g7c3wqc.cc'
   - '+.g80mx.com'
@@ -47159,6 +47162,7 @@ payload:
   - '+.hxyxt.com'
   - '+.hxz.ink'
   - '+.hxzf9.com'
+  - '+.hxzhyl.com'
   - '+.hxzlsgs.com'
   - '+.hy-china.com'
   - '+.hy-express.com'
@@ -64502,6 +64506,7 @@ payload:
   - '+.mojitest.com'
   - '+.mojitok-c.com'
   - '+.mojocube.com'
+  - '+.mojuedu.com'
   - '+.mojusteel.com'
   - '+.mojy.xyz'
   - '+.mokahr.com'
@@ -99892,6 +99897,7 @@ payload:
   - '+.yc-petronas.com'
   - '+.yc-yinhe.com'
   - '+.yc-zj.com'
+  - '+.yc027.com'
   - '+.yc0917.com'
   - '+.yc123.com'
   - '+.yc123.net'
@@ -103780,6 +103786,7 @@ payload:
   - '+.yx-g.com'
   - '+.yx-s.com'
   - '+.yx-s.net'
+  - '+.yx007.com'
   - '+.yx090.com'
   - '+.yx12345.com'
   - '+.yx1312.com'

@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: mihomo-classical-yaml
-# RULES: 109137
+# RULES: 109144
 payload:
   - DOMAIN-SUFFIX,0.zone
   - DOMAIN-SUFFIX,00.net
@@ -395,6 +395,7 @@ payload:
   - DOMAIN-SUFFIX,0379wan.com
   - DOMAIN-SUFFIX,037lcq08115.xin
   - DOMAIN-SUFFIX,038d0addd10241.beer
+  - DOMAIN-SUFFIX,03917003.com
   - DOMAIN-SUFFIX,0391fc.com
   - DOMAIN-SUFFIX,03b2ef6fe1960045.com
   - DOMAIN-SUFFIX,03bcyh2069.xin
@@ -28522,6 +28523,7 @@ payload:
   - DOMAIN-SUFFIX,dobosc.com
   - DOMAIN-SUFFIX,dobunkan.com
   - DOMAIN-SUFFIX,doc-baidu.org
+  - DOMAIN-SUFFIX,doc110.com
   - DOMAIN-SUFFIX,doc163.com
   - DOMAIN-SUFFIX,doc361.net
   - DOMAIN-SUFFIX,doc88.com
@@ -35025,6 +35027,7 @@ payload:
   - DOMAIN-SUFFIX,g5h4.com
   - DOMAIN-SUFFIX,g5kj.com
   - DOMAIN-SUFFIX,g63.fun
+  - DOMAIN-SUFFIX,g74.com
   - DOMAIN-SUFFIX,g768r.com
   - DOMAIN-SUFFIX,g7c3wqc.cc
   - DOMAIN-SUFFIX,g80mx.com
@@ -47159,6 +47162,7 @@ payload:
   - DOMAIN-SUFFIX,hxyxt.com
   - DOMAIN-SUFFIX,hxz.ink
   - DOMAIN-SUFFIX,hxzf9.com
+  - DOMAIN-SUFFIX,hxzhyl.com
   - DOMAIN-SUFFIX,hxzlsgs.com
   - DOMAIN-SUFFIX,hy-china.com
   - DOMAIN-SUFFIX,hy-express.com
@@ -64502,6 +64506,7 @@ payload:
   - DOMAIN-SUFFIX,mojitest.com
   - DOMAIN-SUFFIX,mojitok-c.com
   - DOMAIN-SUFFIX,mojocube.com
+  - DOMAIN-SUFFIX,mojuedu.com
   - DOMAIN-SUFFIX,mojusteel.com
   - DOMAIN-SUFFIX,mojy.xyz
   - DOMAIN-SUFFIX,mokahr.com
@@ -99892,6 +99897,7 @@ payload:
   - DOMAIN-SUFFIX,yc-petronas.com
   - DOMAIN-SUFFIX,yc-yinhe.com
   - DOMAIN-SUFFIX,yc-zj.com
+  - DOMAIN-SUFFIX,yc027.com
   - DOMAIN-SUFFIX,yc0917.com
   - DOMAIN-SUFFIX,yc123.com
   - DOMAIN-SUFFIX,yc123.net
@@ -103780,6 +103786,7 @@ payload:
   - DOMAIN-SUFFIX,yx-g.com
   - DOMAIN-SUFFIX,yx-s.com
   - DOMAIN-SUFFIX,yx-s.net
+  - DOMAIN-SUFFIX,yx007.com
   - DOMAIN-SUFFIX,yx090.com
   - DOMAIN-SUFFIX,yx12345.com
   - DOMAIN-SUFFIX,yx1312.com
