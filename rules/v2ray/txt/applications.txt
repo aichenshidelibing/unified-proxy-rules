@@ -1,0 +1,9 @@
+# NAME: applications
+# FORMAT: v2ray-geosite-txt
+# RULES: 6
+qbittorrent.org
+keyword:aria2
+keyword:thunder
+keyword:xlliveud
+keyword:xunlei
+keyword:yunpan
