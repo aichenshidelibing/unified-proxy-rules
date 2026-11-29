@@ -2,7 +2,7 @@
 
 [![Build and Publish Unified Proxy Rules](https://github.com/aichenshidelibing/unified-proxy-rules/actions/workflows/build-rules.yml/badge.svg)](https://github.com/aichenshidelibing/unified-proxy-rules/actions/workflows/build-rules.yml)
 
-自动聚合、深度去重、防泄漏冲突消解并编译发布**全平台代理分流规则集**。通过 **GitHub Actions 每 8 小时自动拉取构建**，支持隐私安全地接入你的个人私有规则链接（日志与报告自动脱敏，永不泄露）。
+自动聚合、深度去重、防泄漏冲突消解并发布**全平台代理分流规则集**。所有合并后的规则文件直接存放在本仓库的 [`rules/`](rules/) 目录中，**Clash / Mihomo / OpenClash / Surge / Loon / Quantumult X / Shadowrocket 统一优先使用 `.list` 格式**，同时完整兼容 `.yaml`、sing-box `.json`/`.srs`、V2Ray `.txt`/`geosite.dat`/`geoip.dat` 及可选的 `.mrs`。
 
 ---
 
@@ -15,33 +15,90 @@
 | [DustinWin/ruleset_geodata](https://github.com/DustinWin/ruleset_geodata) | AI、流媒体（YouTube/Netflix/Disney+/Spotify/TikTok 等）、游戏、FakeIP 过滤、测速、BT Tracker 等精细分类 |
 | [Aethersailor/Custom_OpenClash_Rules](https://github.com/Aethersailor/Custom_OpenClash_Rules) | 防泄漏自定义代理/直连补充、Steam CDN、游戏下载 CDN、加密 DNS、Tailscale STUN、大陆 IPTV |
 
-> 共聚合 **40 个全量规则分类、89 个上游数据源**，并可随时通过 GitHub Secrets 或 `custom/` 叠加你自己的规则。
+> 共聚合 **40 个全量规则分类、90 个上游数据源**，原始总计 **132 万+ 条**，经四级去重折叠与防泄漏冲突消解后精简至 **51 万+ 条有效规则**（精简率约 **61.6%**），详细明细见 [`rules/REPORT.md`](rules/REPORT.md)。
 
 ---
 
-## 核心功能亮点
+## 仓库目录结构（直接打开 `rules/` 即可浏览全部规则）
 
-- **零依赖纯 Python 引擎**：仅使用 Python 3.10+ 标准库，本地与 GitHub Actions 开箱即用。
-- **全格式自动解析**：自动识别 `sing-box JSON`、`Clash/Mihomo YAML`、`Surge/Loon/QX/OpenClash .list`、`V2Ray .txt`（`full:`/`domain:`/`keyword:`/`regexp:`/`@attr`）、通配域名（如 `time.*.com`）、`AdGuard ||domain^`、`Hosts` 与纯 IP/CIDR，接入个人规则无需转格式。
-- **四级深度去重与优化**：
-  1. **归一化清洗**：统一小写、去尾点与注释、中文域名转 IDNA Punycode、过滤无效条目。
-  2. **精确去重**：消除多仓库完全重复的域名、IP、进程与端口规则。
-  3. **子域名树折叠**：已有 `+.google.com` 时自动剔除冗余的 `+.mail.google.com` 和 `www.google.com`。
-  4. **IPv4 / IPv6 网段合并**：自动合并相邻与重叠 CIDR（如 `1.0.0.0/24` + `1.0.1.0/24` → `1.0.0.0/23`）。
-- **去污染 / 防泄漏冲突裁决**：
-  - 默认优先级：`自定义强制覆盖 (force-*)` > `Reject（广告）` > `Proxy（代理）` > `Direct（直连）`
-  - 同一域名或其子域同时出现在直连与代理源时，自动从 `direct` 中移除，避免 DNS 污染与规则打架。
-- **全平台产物一键输出**：
-  - **Mihomo / Clash Meta / OpenClash**：`.mrs`（稳定文件名：`direct.mrs` / `proxy.mrs` / `reject.mrs` / `cnip.mrs` 等，混合分类额外生成 `*_ip.mrs`）、`.yaml`、`text/.list`
-  - **sing-box**：`.srs`（二进制）、`.json`（Rule-Set v2）
-  - **V2Ray / Xray**：内置纯 Python Protobuf 编译器生成 `geosite.dat`、`geoip.dat` 与 `.txt`
-  - **Surge / Loon / Quantumult X / Shadowrocket**：标准古典 `.list`（IP 规则自动附带 `,no-resolve`）
+```text
+unified-proxy-rules/
+├── rules/                      # ★ 自动生成的全部合并规则（每 8 小时自动同步更新）
+│   ├── clash/                  # ★ 主力推荐：通用古典 .list（Clash/Mihomo/OpenClash/Surge/Loon/QX/小火箭 全兼容）
+│   │   ├── direct.list         #   国内直连（~10.9 万条）
+│   │   ├── proxy.list          #   海外代理（~2.65 万条）
+│   │   ├── reject.list         #   广告拦截（~22.7 万条）
+│   │   ├── cnip.list           #   中国大陆 IP 段（~9,500+ 条）
+│   │   ├── private.list        #   局域网域名
+│   │   ├── privateip.list      #   局域网 IP 段
+│   │   ├── ai.list             #   主流 AI 服务
+│   │   ├── gfw.list            #   GFW & GreatFire
+│   │   └── ...                 #   共 40 个完整分类 .list
+│   ├── clash-domain/           # Clash / Mihomo 精简 text 格式 .list（+.example.com / CIDR，适合 domain/ipcidr 模式）
+│   ├── clash-yaml/             # Clash / Mihomo YAML 格式 .yaml（兼容旧版 Clash）
+│   ├── sing-box/               # sing-box Rule-Set JSON 格式 .json
+│   ├── v2ray/
+│   │   ├── txt/                # V2Ray / Xray 纯文本域名列表 .txt
+│   │   └── ip/                 # V2Ray / Xray 纯文本 IP 列表 .txt
+│   ├── REPORT.md               # 每次构建的去重、折叠、冲突统计明细表
+│   └── stats.json              # 机器可读统计数据
+├── config/sources.json         # 上游数据源清单与冲突优先级配置
+├── custom/                     # 个人补充规则与最高优先级强制覆盖规则（详见 custom/README.md）
+└── examples/                   # 开箱即用的各客户端配置模板
+```
+
+> **二进制格式兼容性**：如果你需要 `geosite.dat`、`geoip.dat`、sing-box `.srs` 或 Mihomo `.mrs`，每次自动构建也会同步发布到 [`release` 分支](https://github.com/aichenshidelibing/unified-proxy-rules/tree/release) 和 [GitHub Releases (`latest`)](https://github.com/aichenshidelibing/unified-proxy-rules/releases/tag/latest)。
 
 ---
 
-## 自动更新机制（每 8 小时一次）
+## 订阅直链地址（以 `.list` 为例）
 
-工作流文件 [`.github/workflows/build-rules.yml`](.github/workflows/build-rules.yml) 已配置为 **每 8 小时自动运行一次**：
+- **GitHub Raw（`main` 分支）**：
+  `https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/clash/<分类名>.list`
+- **jsDelivr CDN 加速（国内网络推荐）**：
+  `https://fastly.jsdelivr.net/gh/aichenshidelibing/unified-proxy-rules@main/rules/clash/<分类名>.list`
+- **Mihomo/Clash `domain`/`ipcidr` 精简 `.list`**：
+  `https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/clash-domain/<分类名>.list`
+- **二进制文件（`geosite.dat` / `geoip.dat` / `.srs` / `.mrs`）**：
+  `https://github.com/aichenshidelibing/unified-proxy-rules/releases/download/latest/<文件名>`
+
+### 常用 `.list` 直链速查
+
+| 分类 | 说明 | `rules/clash/*.list` 通用直链 |
+| :--- | :--- | :--- |
+| `direct` | 国内直连合集 | `.../main/rules/clash/direct.list` |
+| `proxy` | 海外代理合集 | `.../main/rules/clash/proxy.list` |
+| `reject` | 广告与隐私拦截 | `.../main/rules/clash/reject.list` |
+| `cnip` | 中国大陆 IPv4/IPv6 | `.../main/rules/clash/cnip.list` |
+| `private` | 局域网私有域名 | `.../main/rules/clash/private.list` |
+| `privateip` | 局域网保留 IP | `.../main/rules/clash/privateip.list` |
+| `ai` | OpenAI/Claude/Gemini 等 | `.../main/rules/clash/ai.list` |
+| `gfw` | GFW & GreatFire | `.../main/rules/clash/gfw.list` |
+| `telegramip` | Telegram IP 段 | `.../main/rules/clash/telegramip.list` |
+| `applications` | 本地直连进程名 | `.../main/rules/clash/applications.list` |
+
+完整客户端配置模板见 [`examples/`](examples/)：
+- Clash / Mihomo / OpenClash（`.list`）：[`examples/mihomo-rule-providers.yaml`](examples/mihomo-rule-providers.yaml)
+- Surge / Loon / Shadowrocket / Quantumult X（`.list`）：[`examples/surge-qx-snippet.conf`](examples/surge-qx-snippet.conf)
+- sing-box（`.srs` / `.json`）：[`examples/sing-box-route.json`](examples/sing-box-route.json)
+
+---
+
+## 核心去重与防泄漏能力
+
+- **全格式自动解析**：兼容 `sing-box JSON`、`Clash YAML`、`Surge/OpenClash .list`、`V2Ray .txt`、通配域名（`time.*.com`）、`AdGuard ||domain^` 与 `Hosts`。
+- **四级深度优化**：
+  1. 归一化清洗（小写、IDNA Punycode、去注释与脏数据）
+  2. 精确去重（跨 4 个仓库去重 80 万+ 条重复项）
+  3. 子域名树折叠（存在 `+.example.com` 时自动剔除冗余的 `+.a.example.com` 与 `www.example.com`）
+  4. IPv4 / IPv6 网段自动合并（折叠重叠与相邻 CIDR）
+- **防泄漏冲突裁决**：默认按 `自定义强制覆盖 (force-*)` > `reject` > `proxy` > `direct` 裁决，同一域名或其子域同时出现在上游直连与代理中时自动偏向走代理，防止 DNS 污染。
+
+---
+
+## 自动更新机制（每 8 小时自动更新）
+
+工作流 [`.github/workflows/build-rules.yml`](.github/workflows/build-rules.yml) 已配置每 8 小时自动拉取 4 个上游最新规则、重新合并去重并更新 `rules/` 目录与 Release：
 
 ```yaml
 on:
@@ -50,96 +107,37 @@ on:
     - cron: "0 */8 * * *"
 ```
 
-同时支持另外两种触发方式：
-- **推送触发**：向 `main` 分支修改 `config/`、`custom/`、`src/` 或工作流文件时自动重新构建。
-- **手动触发**：在 GitHub 仓库 **Actions → Build and Publish Unified Proxy Rules → Run workflow** 点击运行，还可临时切换冲突模式（`subdomain` / `exact` / `none`）。
-
-> 如需修改更新频率，直接编辑 [`.github/workflows/build-rules.yml`](.github/workflows/build-rules.yml) 中的 `cron` 表达式即可（例如每 6 小时改为 `0 */6 * * *`，每天一次改为 `0 20 * * *`）。注：GitHub Actions 定时任务高峰期可能有几分钟延迟，属平台正常现象。
+同时支持手动在 **Actions → Build and Publish Unified Proxy Rules → Run workflow** 立即触发构建。
 
 ---
 
 ## 接入你自己的私有分流规则（不泄露链接）
 
-无需把你的私有链接写进仓库代码！打开仓库 **Settings → Secrets and variables → Actions → New repository secret**，按需添加以下 Secret（支持多条 URL 换行或逗号分隔，自动识别任意规则格式）：
+打开仓库 **Settings → Secrets and variables → Actions → New repository secret**，按需添加以下 Secret（支持多条链接换行或逗号分隔，任意格式自动识别，日志与报告自动脱敏）：
 
-| Secret 名称 | 说明 |
+| Secret 名称 | 合并目标 |
 | :--- | :--- |
-| `PRIVATE_DIRECT_URLS` | 合并到 `direct`（直连） |
-| `PRIVATE_PROXY_URLS` | 合并到 `proxy`（代理） |
-| `PRIVATE_REJECT_URLS` | 合并到 `reject`（广告拦截） |
-| `PRIVATE_FORCE_DIRECT_URLS` | **最高优先级**强制直连（覆盖上游 `proxy`/`reject`） |
-| `PRIVATE_FORCE_PROXY_URLS` | **最高优先级**强制代理（覆盖上游 `direct`/`reject`） |
-| `PRIVATE_FORCE_REJECT_URLS` | **最高优先级**强制拦截 |
-| `PRIVATE_SOURCES_JSON` | 进阶：JSON 映射任意分类，如 `{"ai": ["https://..."], "proxy": ["https://..."]}` |
+| `PRIVATE_DIRECT_URLS` | 合并到 `direct` |
+| `PRIVATE_PROXY_URLS` | 合并到 `proxy` |
+| `PRIVATE_REJECT_URLS` | 合并到 `reject` |
+| `PRIVATE_FORCE_DIRECT_URLS` | 最高优先级强制直连 |
+| `PRIVATE_FORCE_PROXY_URLS` | 最高优先级强制代理 |
+| `PRIVATE_FORCE_REJECT_URLS` | 最高优先级强制拦截 |
+| `PRIVATE_SOURCES_JSON` | 进阶：JSON 映射任意分类 |
 
-> **脱敏保障**：运行日志、报错信息及 `REPORT.md` 均只显示 `[secret:PRIVATE_PROXY_URLS#1]`，绝不输出原始链接。更多本地自定义方式见 [`custom/README.md`](custom/README.md)。
-
----
-
-## 客户端订阅与直链地址
-
-每次构建会自动发布到干净的 **`release` 分支** 以及 **`latest` Release**（附带最新去重明细表 `REPORT.md` 与 `SHA256SUMS.txt`）。
-
-### 直链模板
-
-- **GitHub Raw**：`https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/release/<路径>`
-- **jsDelivr CDN 加速**：`https://fastly.jsdelivr.net/gh/aichenshidelibing/unified-proxy-rules@release/<路径>`
-- **GitHub Releases（二进制大文件推荐）**：`https://github.com/aichenshidelibing/unified-proxy-rules/releases/download/latest/<文件名>`
-
-### 产物目录结构（`release` 分支）
-
-```text
-release/
-├── mihomo/
-│   ├── mrs/          # 二进制 .mrs（推荐 Mihomo / OpenClash，含 direct.mrs / proxy.mrs / reject.mrs / cnip.mrs 等）
-│   ├── yaml/         # YAML 规则集（domain / ipcidr / classical）
-│   └── text/         # Mihomo text 格式
-├── sing-box/
-│   ├── srs/          # 二进制 .srs（推荐 sing-box）
-│   └── json/         # sing-box Rule-Set JSON (v2)
-├── v2ray/
-│   ├── geosite.dat   # V2Ray / Xray 域名数据库
-│   ├── geoip.dat     # V2Ray / Xray IP 数据库（含 CN / PRIVATE / TELEGRAM / NETFLIX 别名）
-│   ├── txt/          # V2Ray 纯文本域名列表
-│   └── ip/           # 纯文本 CIDR 列表
-├── surge/
-│   └── *.list        # Surge / Loon / Quantumult X / Shadowrocket 标准规则
-├── REPORT.md         # 每次构建的去重、折叠与冲突统计报告
-├── stats.json        # 机器可读构建统计
-└── SHA256SUMS.txt    # 二进制文件 SHA256 校验值
-```
-
-### 全量 40 个规则分类一览
-
-- **核心分流**：`reject`、`proxy`、`direct`、`gfw`、`cn`、`cn-lite`、`tld-not-cn`、`private`、`privateip`、`cnip`、`applications`
-- **常用服务与 AI**：`ai`、`telegramip`、`apple`、`apple-cn`、`google`、`google-cn`、`microsoft-cn`
-- **流媒体**：`youtube`、`netflix`、`netflixip`、`disney`、`appletv`、`primevideo`、`max`、`spotify`、`tiktok`、`bilibili`、`media`、`mediaip`
-- **游戏与网络工具**：`games`、`games-cn`、`steam-cdn`、`game-download-cdn`、`encrypted-dns`、`tailscale-stun`、`talkatone`、`fakeip-filter`、`networktest`、`trackerslist`
-
-开箱即用的客户端配置模板见 [`examples/`](examples/)：
-- Mihomo / OpenClash：[`examples/mihomo-rule-providers.yaml`](examples/mihomo-rule-providers.yaml)
-- sing-box：[`examples/sing-box-route.json`](examples/sing-box-route.json)
-- Surge / Loon / Shadowrocket / Quantumult X：[`examples/surge-qx-snippet.conf`](examples/surge-qx-snippet.conf)
+更多本地规则自定义方式见 [`custom/README.md`](custom/README.md)。
 
 ---
 
 ## 本地运行与测试
 
 ```bash
-# 运行全部单元测试（无需联网）
+# 运行单元测试（无需联网）
 PYTHONPATH=src python -m unittest discover -s tests -v
 
-# 仅构建本地 custom/ 规则（离线验证）
-PYTHONPATH=src python -m rule_merger build --local-only --output dist
-
-# 拉取全量上游规则并在本地构建（--cache-ttl 3600 缓存下载 1 小时）
+# 拉取全量上游并本地构建
 PYTHONPATH=src python -m rule_merger build --output dist --cache-ttl 3600
 
-# 仅构建指定分类
-PYTHONPATH=src python -m rule_merger build --categories direct,proxy,reject,cnip --output dist
-
-# 校验产物与 geosite.dat / geoip.dat 完整性
+# 校验构建结果
 PYTHONPATH=src python -m rule_merger verify --output dist
 ```
-
-> Windows PowerShell 下将 `PYTHONPATH=src` 替换为 `$env:PYTHONPATH="src";` 即可。

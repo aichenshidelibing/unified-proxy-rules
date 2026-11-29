@@ -43,7 +43,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install Mihomo binary (for .mrs compilation)
+      - name: Install Mihomo binary (for optional .mrs compilation)
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -131,13 +131,41 @@ jobs:
           PYTHONPATH: src
         run: python3 -m rule_merger verify --output dist
 
-      - name: Publish dist/ to clean release branch
+      - name: Sync rule files into repository rules/ folder on main
+        run: |
+          set -euo pipefail
+          rm -rf rules
+          mkdir -p rules/clash rules/clash-domain rules/clash-yaml rules/sing-box rules/v2ray/txt rules/v2ray/ip
+          cp -r dist/surge/. rules/clash/
+          cp -r dist/mihomo/text/. rules/clash-domain/
+          cp -r dist/mihomo/yaml/. rules/clash-yaml/
+          cp -r dist/sing-box/json/. rules/sing-box/
+          cp -r dist/v2ray/txt/. rules/v2ray/txt/
+          cp -r dist/v2ray/ip/. rules/v2ray/ip/
+          cp dist/REPORT.md rules/REPORT.md
+          cp dist/stats.json rules/stats.json
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add rules
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(rules): auto-update rulesets $(date -u +'%Y-%m-%d %H:%M UTC') [skip ci]"
+            git pull --rebase origin main || true
+            git push origin main
+          else
+            echo "No rule changes to commit on main."
+          fi
+
+      - name: Publish full artifacts (including binaries) to clean release branch
         run: |
           set -euo pipefail
           WORK=/tmp/release-branch
           rm -rf "$WORK"
           mkdir -p "$WORK"
           cp -r dist/. "$WORK/"
+          mkdir -p "$WORK/clash" "$WORK/clash-domain"
+          cp -r dist/surge/. "$WORK/clash/"
+          cp -r dist/mihomo/text/. "$WORK/clash-domain/"
           cd "$WORK"
           git init -b release
           git config user.name "github-actions[bot]"
@@ -157,16 +185,17 @@ jobs:
           cp dist/v2ray/geosite.dat /tmp/release-assets/geosite.dat
           cp dist/v2ray/geoip.dat /tmp/release-assets/geoip.dat
           cp dist/SHA256SUMS.txt /tmp/release-assets/SHA256SUMS.txt
+          [ -d dist/surge ] && tar -czf /tmp/release-assets/clash-list.tar.gz -C dist surge
+          [ -d dist/mihomo/text ] && tar -czf /tmp/release-assets/clash-domain-list.tar.gz -C dist/mihomo text
           [ -d dist/mihomo/mrs ] && tar -czf /tmp/release-assets/mihomo-mrs.tar.gz -C dist/mihomo mrs
           [ -d dist/sing-box/srs ] && tar -czf /tmp/release-assets/sing-box-srs.tar.gz -C dist/sing-box srs
-          [ -d dist/surge ] && tar -czf /tmp/release-assets/surge-list.tar.gz -C dist surge
           [ -d dist/v2ray/txt ] && tar -czf /tmp/release-assets/v2ray-txt.tar.gz -C dist/v2ray txt ip
 
-          # Attach core .mrs and .srs files directly for one-click URL download
-          for f in direct proxy reject gfw cn cnip private privateip ai telegramip; do
-            [ -f "dist/mihomo/mrs/${f}.mrs" ] && cp "dist/mihomo/mrs/${f}.mrs" "/tmp/release-assets/${f}.mrs"
-            [ -f "dist/mihomo/mrs/${f}_ip.mrs" ] && cp "dist/mihomo/mrs/${f}_ip.mrs" "/tmp/release-assets/${f}_ip.mrs"
+          # Attach core .list (Clash/Surge universal), .srs, and .mrs files directly
+          for f in direct proxy reject gfw cn cnip private privateip ai telegramip applications; do
+            [ -f "dist/surge/${f}.list" ] && cp "dist/surge/${f}.list" "/tmp/release-assets/${f}.list"
             [ -f "dist/sing-box/srs/${f}.srs" ] && cp "dist/sing-box/srs/${f}.srs" "/tmp/release-assets/${f}.srs"
+            [ -f "dist/mihomo/mrs/${f}.mrs" ] && cp "dist/mihomo/mrs/${f}.mrs" "/tmp/release-assets/${f}.mrs"
           done
 
           if gh release view latest >/dev/null 2>&1; then

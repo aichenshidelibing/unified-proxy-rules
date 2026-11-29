@@ -32,13 +32,16 @@ def _sorted_cidrs(cidrs: set[str], version: int) -> list[str]:
     return [str(n) for n in nets]
 
 
-def _header_lines(name: str, fmt_label: str, count: int, timestamp: str, prefix: str = "#") -> list[str]:
-    return [
+def _header_lines(name: str, fmt_label: str, count: int, timestamp: str = "", prefix: str = "#") -> list[str]:
+    """Build deterministic file headers (omitting volatile timestamps to keep git diffs minimal)."""
+    lines = [
         f"{prefix} NAME: {name}",
         f"{prefix} FORMAT: {fmt_label}",
         f"{prefix} RULES: {count}",
-        f"{prefix} UPDATED: {timestamp}",
     ]
+    if timestamp:
+        lines.append(f"{prefix} UPDATED: {timestamp}")
+    return lines
 
 
 def _write_yaml_payload(path: Path, header: list[str], items: list[str], quote: bool = True) -> None:
@@ -168,11 +171,11 @@ def export_mihomo(
                 quote=True,
             )
             _write_text_lines(
-                text_dir / f"{rs.name}_domain.list",
-                _header_lines(f"{rs.name}_domain", "mihomo-domain-text", len(domain_items), timestamp),
+                text_dir / f"{rs.name}.list",
+                _header_lines(rs.name, "mihomo-domain-text", len(domain_items), timestamp),
                 domain_items,
             )
-            # Always keep `<name>.mrs` stable for domain rules!
+            # Always keep `<name>.mrs` and `<name>.list` stable for domain rules!
             targets.append(MihomoCompileTarget(behavior="domain", yaml_path=dpath, mrs_name=rs.name))
         if ip_items:
             ipath = yaml_dir / f"{rs.name}_ip.yaml"
@@ -182,8 +185,9 @@ def export_mihomo(
                 ip_items,
                 quote=True,
             )
+            ip_text_name = f"{rs.name}_ip.list" if domain_items else f"{rs.name}.list"
             _write_text_lines(
-                text_dir / f"{rs.name}_ip.list",
+                text_dir / ip_text_name,
                 _header_lines(f"{rs.name}_ip", "mihomo-ipcidr-text", len(ip_items), timestamp),
                 ip_items,
             )
@@ -308,7 +312,8 @@ def export_all_formats(
     out_dir: Path,
 ) -> tuple[list[MihomoCompileTarget], list[Path]]:
     """Export all categories to all 4 ecosystems. Returns compile targets for binary compilers."""
-    timestamp = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC")
+    # Keep rule file headers deterministic (timestamp is recorded in REPORT.md and stats.json)
+    timestamp = ""
     mihomo_targets: list[MihomoCompileTarget] = []
     singbox_json_paths: list[Path] = []
 

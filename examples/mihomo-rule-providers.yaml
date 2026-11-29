@@ -1,58 +1,59 @@
-# Mihomo / Clash Meta / OpenClash 规则集配置示例
+# Clash / Mihomo / OpenClash 规则集配置示例（统一使用 .list 格式）
 # 仓库地址：https://github.com/aichenshidelibing/unified-proxy-rules
-# 国内网络不稳定时，可将 raw.githubusercontent.com/.../release 替换为：
-# https://fastly.jsdelivr.net/gh/aichenshidelibing/unified-proxy-rules@release
+# 国内网络不稳定时，可将 raw.githubusercontent.com/.../main 替换为：
+# https://fastly.jsdelivr.net/gh/aichenshidelibing/unified-proxy-rules@main
 
+# 写法一（推荐，全兼容）：使用 rules/clash/*.list（古典 .list，同时兼容 Clash/Mihomo/OpenClash/Surge/Loon/QX/小火箭）
 rule-anchor:
-  ip: &ip {type: http, interval: 28800, behavior: ipcidr, format: mrs}
-  domain: &domain {type: http, interval: 28800, behavior: domain, format: mrs}
-  classical: &classical {type: http, interval: 28800, behavior: classical, format: yaml}
+  classical: &classical {type: http, interval: 28800, behavior: classical, format: text}
+  domain: &domain {type: http, interval: 28800, behavior: domain, format: text}
+  ip: &ip {type: http, interval: 28800, behavior: ipcidr, format: text}
 
 rule-providers:
-  reject:
-    <<: *domain
-    url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/release/mihomo/mrs/reject.mrs"
-    path: ./ruleset/reject.mrs
-  private:
-    <<: *domain
-    url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/release/mihomo/mrs/private.mrs"
-    path: ./ruleset/private.mrs
-  privateip:
-    <<: *ip
-    url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/release/mihomo/mrs/privateip.mrs"
-    path: ./ruleset/privateip.mrs
-  ai:
-    <<: *domain
-    url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/release/mihomo/mrs/ai.mrs"
-    path: ./ruleset/ai.mrs
-  youtube:
-    <<: *domain
-    url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/release/mihomo/mrs/youtube.mrs"
-    path: ./ruleset/youtube.mrs
-  netflix:
-    <<: *domain
-    url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/release/mihomo/mrs/netflix.mrs"
-    path: ./ruleset/netflix.mrs
-  telegramip:
-    <<: *ip
-    url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/release/mihomo/mrs/telegramip.mrs"
-    path: ./ruleset/telegramip.mrs
-  proxy:
-    <<: *domain
-    url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/release/mihomo/mrs/proxy.mrs"
-    path: ./ruleset/proxy.mrs
-  direct:
-    <<: *domain
-    url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/release/mihomo/mrs/direct.mrs"
-    path: ./ruleset/direct.mrs
-  cnip:
-    <<: *ip
-    url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/release/mihomo/mrs/cnip.mrs"
-    path: ./ruleset/cnip.mrs
   applications:
     <<: *classical
-    url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/release/mihomo/yaml/applications.yaml"
-    path: ./ruleset/applications.yaml
+    url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/clash/applications.list"
+    path: ./ruleset/applications.list
+  private:
+    <<: *classical
+    url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/clash/private.list"
+    path: ./ruleset/private.list
+  privateip:
+    <<: *classical
+    url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/clash/privateip.list"
+    path: ./ruleset/privateip.list
+  reject:
+    <<: *domain
+    url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/clash-domain/reject.list"
+    path: ./ruleset/reject.list
+  ai:
+    <<: *classical
+    url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/clash/ai.list"
+    path: ./ruleset/ai.list
+  youtube:
+    <<: *classical
+    url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/clash/youtube.list"
+    path: ./ruleset/youtube.list
+  netflix:
+    <<: *classical
+    url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/clash/netflix.list"
+    path: ./ruleset/netflix.list
+  telegramip:
+    <<: *ip
+    url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/clash-domain/telegramip.list"
+    path: ./ruleset/telegramip.list
+  proxy:
+    <<: *classical
+    url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/clash/proxy.list"
+    path: ./ruleset/proxy.list
+  direct:
+    <<: *classical
+    url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/clash/direct.list"
+    path: ./ruleset/direct.list
+  cnip:
+    <<: *ip
+    url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/clash-domain/cnip.list"
+    path: ./ruleset/cnip.list
 
 rules:
   - RULE-SET,applications,DIRECT
