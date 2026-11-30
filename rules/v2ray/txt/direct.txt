@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: v2ray-geosite-txt
-# RULES: 109109
+# RULES: 109147
 0.zone
 00.net
 000.link
@@ -1073,6 +1073,7 @@
 10034.com
 100520.com
 100580.com
+100669.com
 1008120.com
 10086.com
 10086.games
@@ -1332,6 +1333,7 @@
 117y.com
 118114.net
 118360.com
+1188.com
 118cy.com
 118inns.com
 118pan.com
@@ -2543,6 +2545,7 @@
 2000new.com
 2000y.net
 20021002.xyz
+200218.com
 2003996ab2b800ac.com
 2003n.com
 2006q.com
@@ -2904,6 +2907,7 @@
 251400.com
 2523.com
 25285577.com
+2529.com
 253.com
 25395.vip
 253952.com
@@ -2922,6 +2926,7 @@
 258fuwu.com
 258jrs.com
 258sd.com
+258zw.com
 25992.com
 25az.com
 25dddaa6f10261.beer
@@ -3875,6 +3880,7 @@
 379.com
 37937.com
 3794b0fa67e5f83b.com
+3798.com
 379art.com
 379bst.com
 37a15fd3b16897ba.com
@@ -5258,6 +5264,7 @@
 51yanwang.com
 51yey.com
 51yhdai.com
+51yhzp.com
 51yidun.com
 51yilu.com
 51yip.com
@@ -5625,6 +5632,7 @@
 5385s.com
 53920.net
 539831.vip
+5399.com
 53af08566e5d84ef.com
 53ai.com
 53dns.com
@@ -6617,6 +6625,7 @@
 6787.com
 67876.com
 6788888.net
+6789.net
 6789g.com
 6789sm.com
 678cn.com
@@ -8332,6 +8341,7 @@
 9495.com
 94994.com
 949949.com
+94ab.com
 94ad.com
 94afx.com
 94cb.com
@@ -9319,6 +9329,7 @@ adbiding.com
 adbnjg.com
 adbrkwai.com
 adbvllc.cfd
+adbxb.com
 adcdn.com
 adcomeon.com
 adcotechina.com
@@ -9445,6 +9456,7 @@ adukwai.com
 adunicorn.com
 adunimax.com
 adunioncode.com
+adunite.com
 aduspot.com
 adutou.com
 advance.ai
@@ -13248,6 +13260,7 @@ baitomould.com
 baitongplastics.com
 baitongwang.com
 baitu.com
+baitugu.com
 baituibao.com
 baiu.com
 baiven.com
@@ -13298,6 +13311,7 @@ baizhanke.com
 baizhanlive.com
 baizhi.cloud
 baizhouniao.com
+baizhu.cc
 baizlink.com
 bajasaechina.com
 bajie.la
@@ -21519,6 +21533,7 @@ chunxudianqi.com
 chunyiscdk.com
 chunyu.me
 chunyu.mobi
+chunyuqiufeng.com
 chunyuyisheng.com
 chunzuo.com
 chuolitech.com
@@ -28009,6 +28024,7 @@ disimy.com
 dislux.com
 dislytegame.com
 dismall.com
+displink.com
 distantmeaning.com
 distinctclinic.com
 distinctech.com
@@ -30144,6 +30160,7 @@ easipay.net
 easitcn.com
 easiu.com
 easonad.com
+easou.com
 east-regis.com
 east.net
 east263.com
@@ -31440,6 +31457,7 @@ erentalcarpro.com
 ereter.com
 ereuiib.com
 erfang-ic.com
+ergeapp.com
 ergecdn.com
 ergedd.com
 ergediandian.com
@@ -35144,6 +35162,7 @@ gamebto.com
 gamecat.fun
 gamecatstudio.com
 gamecomb.com
+gamecps.com
 gamed9.com
 gamedachen.com
 gamedo.org
@@ -35981,6 +36000,7 @@ gdxmsx.com
 gdxscode.com
 gdxsn.com
 gdxueyin.com
+gdxxb.com
 gdxy.vip
 gdxych.com
 gdybkjjt.com
@@ -36256,6 +36276,7 @@ geometryauto.com
 geons.host
 geosheen.com
 geospatialsmart.com
+geotmt.com
 geovisearth.com
 gepcc.com
 gephb.com
@@ -37193,6 +37214,7 @@ gocdn.cc
 gocea.net
 goclee.com
 gocn.vip
+gocye.com
 godaily.org
 godasai.com
 godbiao.com
@@ -49026,6 +49048,7 @@ iks360.com
 ikuai8-wifi.com
 ikuai8.com
 ikuaicai.com
+ikuailian.com
 ikuaimi.com
 ikuaiyue.com
 ikuajing.com
@@ -51204,6 +51227,7 @@ jeejen.com
 jeepay.com
 jeepay.vip
 jeeplus.org
+jeepyy.com
 jeequan.com
 jeerun.com
 jeesci.com
@@ -54386,6 +54410,7 @@ ju53.com
 ju8811.com
 ju8856.com
 juaiyou.com
+juandou.com
 juangua.com
 juantui.com
 juanyunkeji.com
@@ -54608,6 +54633,7 @@ junshipharma.com
 junshis.com
 junshishu.com
 junshitt.com
+junshizhanlue.com
 juntec.com
 juntu.com
 junwu262.com
@@ -54839,6 +54865,7 @@ jxdiguo.com
 jxdinfo.com
 jxdlzy.com
 jxdouliang.com
+jxdown.com
 jxdx.com
 jxdxxt.com
 jxdyf.com
@@ -56647,6 +56674,7 @@ koikreative.com
 koinocn.com
 kojtech.com
 kok.plus
+kokojia.com
 kolarmy888.com
 kolcc.com
 kole8.com
@@ -59012,6 +59040,7 @@ liankebio.com
 liankenet.com
 lianku.xin
 liankuaiche.com
+lianle.com
 lianli168.com
 lianlian.com
 lianlianlvyou.com
@@ -61013,6 +61042,7 @@ luolai.tech
 luolaoguai.com
 luolatu.com
 luoli.net
+luolikong.net
 luomanxincai.com
 luomapan.com
 luomi.com
@@ -66875,6 +66905,7 @@ nivtc.com
 niwangwang.com
 niwodai.com
 niwodai.net
+niwota.com
 niwoxuexi.com
 nixi.win
 nixingtao.com
@@ -68952,6 +68983,7 @@ open-falcon.org
 open-open.com
 open-search.org
 open-verify.cc
+open.ad.jp
 open1024.com
 open147.com
 open189.net
@@ -76001,6 +76033,7 @@ s5ex.com
 s5s5.me
 s6uu.com
 s72c.com
+s8.pw
 s8dj.com
 s936.com
 s9377.com
@@ -81337,6 +81370,7 @@ snycloud.com
 snylex.com
 snynas.com
 snzedu.com
+snzfj.net
 snzhny.com
 snzsxh.com
 so.car
@@ -90532,6 +90566,7 @@ vizo-dns.com
 vjia.com
 vjianshen1688.com
 vjiazu.com
+vjie.com
 vjifen.com
 vjread.com
 vjshi.com
@@ -101868,6 +101903,7 @@ ynzrf.com
 ynzs.com
 ynztkj.com
 ynztrq.com
+ynztzh.com
 ynzy-tobacco.com
 yo4399.com
 yoagoa.com
@@ -106125,6 +106161,7 @@ zhongjunstone.com
 zhongkaiedu.com
 zhongkao.com
 zhongkaohelp.com
+zhongkaowu.com
 zhongkecn.com
 zhongkeguan.com
 zhongkekc.com
@@ -107605,6 +107642,7 @@ zllinks.com
 zlm4.com
 zlmlt.com
 zlnewlife.com
+zlongad.com
 zlongame.com
 zlook.com
 zlprc.com

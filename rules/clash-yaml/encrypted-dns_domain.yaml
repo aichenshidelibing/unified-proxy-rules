@@ -1,6 +1,6 @@
 # NAME: encrypted-dns_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 3569
+# RULES: 3567
 payload:
   - '+.003153.xyz'
   - '+.0815cloud.de'
@@ -1595,7 +1595,6 @@ payload:
   - '+.dns.skous.dedyn.io'
   - '+.dns.skrep.eu'
   - '+.dns.skrep.in'
-  - '+.dns.sktr.com.tr'
   - '+.dns.skuy.co.id'
   - '+.dns.sky-plex.com'
   - '+.dns.sledge.cc'
@@ -2740,7 +2739,6 @@ payload:
   - '+.n.5201344.xyz'
   - '+.n0.eu'
   - '+.n5.lsasss.com'
-  - '+.naganohara-yoimiya.momokko.moe'
   - '+.najiakeji.top'
   - '+.namdn.duckdns.org'
   - '+.nanopi.cybergroove.net'

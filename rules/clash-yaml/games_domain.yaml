@@ -1,6 +1,6 @@
 # NAME: games_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 922
+# RULES: 923
 payload:
   - '+.100classicbooks.com'
   - '+.2k.com'
@@ -652,6 +652,7 @@ payload:
   - '+.sledgehammergames.com'
   - '+.snk-corp.co.jp'
   - '+.snk-corp.info'
+  - '+.snkesports.com'
   - '+.snkplaymore.info'
   - '+.solidstate.com'
   - '+.sony.com'

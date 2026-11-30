@@ -93,10 +93,10 @@ full:tracker.renfei.net
 full:tracker.skynetcloud.site
 full:tracker.skyts.net
 full:tracker.t-rb.org
+full:tracker.theoks.net
 full:tracker.torrent.eu.org
 full:tracker.torrents.observer
 full:tracker.transfur.org
-full:tracker.tryhackx.org
 full:tracker.vectahosting.eu
 full:tracker.waaa.moe
 full:tracker.wildkat.net

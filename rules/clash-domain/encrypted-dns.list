@@ -1,6 +1,6 @@
 # NAME: encrypted-dns
 # FORMAT: mihomo-domain-text
-# RULES: 3569
+# RULES: 3567
 +.003153.xyz
 +.0815cloud.de
 +.0ms.dev
@@ -1594,7 +1594,6 @@
 +.dns.skous.dedyn.io
 +.dns.skrep.eu
 +.dns.skrep.in
-+.dns.sktr.com.tr
 +.dns.skuy.co.id
 +.dns.sky-plex.com
 +.dns.sledge.cc
@@ -2739,7 +2738,6 @@
 +.n.5201344.xyz
 +.n0.eu
 +.n5.lsasss.com
-+.naganohara-yoimiya.momokko.moe
 +.najiakeji.top
 +.namdn.duckdns.org
 +.nanopi.cybergroove.net

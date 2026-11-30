@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: mihomo-classical-yaml
-# RULES: 109144
+# RULES: 109182
 payload:
   - DOMAIN-SUFFIX,0.zone
   - DOMAIN-SUFFIX,00.net
@@ -1074,6 +1074,7 @@ payload:
   - DOMAIN-SUFFIX,10034.com
   - DOMAIN-SUFFIX,100520.com
   - DOMAIN-SUFFIX,100580.com
+  - DOMAIN-SUFFIX,100669.com
   - DOMAIN-SUFFIX,1008120.com
   - DOMAIN-SUFFIX,10086.com
   - DOMAIN-SUFFIX,10086.games
@@ -1333,6 +1334,7 @@ payload:
   - DOMAIN-SUFFIX,117y.com
   - DOMAIN-SUFFIX,118114.net
   - DOMAIN-SUFFIX,118360.com
+  - DOMAIN-SUFFIX,1188.com
   - DOMAIN-SUFFIX,118cy.com
   - DOMAIN-SUFFIX,118inns.com
   - DOMAIN-SUFFIX,118pan.com
@@ -2544,6 +2546,7 @@ payload:
   - DOMAIN-SUFFIX,2000new.com
   - DOMAIN-SUFFIX,2000y.net
   - DOMAIN-SUFFIX,20021002.xyz
+  - DOMAIN-SUFFIX,200218.com
   - DOMAIN-SUFFIX,2003996ab2b800ac.com
   - DOMAIN-SUFFIX,2003n.com
   - DOMAIN-SUFFIX,2006q.com
@@ -2905,6 +2908,7 @@ payload:
   - DOMAIN-SUFFIX,251400.com
   - DOMAIN-SUFFIX,2523.com
   - DOMAIN-SUFFIX,25285577.com
+  - DOMAIN-SUFFIX,2529.com
   - DOMAIN-SUFFIX,253.com
   - DOMAIN-SUFFIX,25395.vip
   - DOMAIN-SUFFIX,253952.com
@@ -2923,6 +2927,7 @@ payload:
   - DOMAIN-SUFFIX,258fuwu.com
   - DOMAIN-SUFFIX,258jrs.com
   - DOMAIN-SUFFIX,258sd.com
+  - DOMAIN-SUFFIX,258zw.com
   - DOMAIN-SUFFIX,25992.com
   - DOMAIN-SUFFIX,25az.com
   - DOMAIN-SUFFIX,25dddaa6f10261.beer
@@ -3876,6 +3881,7 @@ payload:
   - DOMAIN-SUFFIX,379.com
   - DOMAIN-SUFFIX,37937.com
   - DOMAIN-SUFFIX,3794b0fa67e5f83b.com
+  - DOMAIN-SUFFIX,3798.com
   - DOMAIN-SUFFIX,379art.com
   - DOMAIN-SUFFIX,379bst.com
   - DOMAIN-SUFFIX,37a15fd3b16897ba.com
@@ -5259,6 +5265,7 @@ payload:
   - DOMAIN-SUFFIX,51yanwang.com
   - DOMAIN-SUFFIX,51yey.com
   - DOMAIN-SUFFIX,51yhdai.com
+  - DOMAIN-SUFFIX,51yhzp.com
   - DOMAIN-SUFFIX,51yidun.com
   - DOMAIN-SUFFIX,51yilu.com
   - DOMAIN-SUFFIX,51yip.com
@@ -5626,6 +5633,7 @@ payload:
   - DOMAIN-SUFFIX,5385s.com
   - DOMAIN-SUFFIX,53920.net
   - DOMAIN-SUFFIX,539831.vip
+  - DOMAIN-SUFFIX,5399.com
   - DOMAIN-SUFFIX,53af08566e5d84ef.com
   - DOMAIN-SUFFIX,53ai.com
   - DOMAIN-SUFFIX,53dns.com
@@ -6618,6 +6626,7 @@ payload:
   - DOMAIN-SUFFIX,6787.com
   - DOMAIN-SUFFIX,67876.com
   - DOMAIN-SUFFIX,6788888.net
+  - DOMAIN-SUFFIX,6789.net
   - DOMAIN-SUFFIX,6789g.com
   - DOMAIN-SUFFIX,6789sm.com
   - DOMAIN-SUFFIX,678cn.com
@@ -8333,6 +8342,7 @@ payload:
   - DOMAIN-SUFFIX,9495.com
   - DOMAIN-SUFFIX,94994.com
   - DOMAIN-SUFFIX,949949.com
+  - DOMAIN-SUFFIX,94ab.com
   - DOMAIN-SUFFIX,94ad.com
   - DOMAIN-SUFFIX,94afx.com
   - DOMAIN-SUFFIX,94cb.com
@@ -9320,6 +9330,7 @@ payload:
   - DOMAIN-SUFFIX,adbnjg.com
   - DOMAIN-SUFFIX,adbrkwai.com
   - DOMAIN-SUFFIX,adbvllc.cfd
+  - DOMAIN-SUFFIX,adbxb.com
   - DOMAIN-SUFFIX,adcdn.com
   - DOMAIN-SUFFIX,adcomeon.com
   - DOMAIN-SUFFIX,adcotechina.com
@@ -9446,6 +9457,7 @@ payload:
   - DOMAIN-SUFFIX,adunicorn.com
   - DOMAIN-SUFFIX,adunimax.com
   - DOMAIN-SUFFIX,adunioncode.com
+  - DOMAIN-SUFFIX,adunite.com
   - DOMAIN-SUFFIX,aduspot.com
   - DOMAIN-SUFFIX,adutou.com
   - DOMAIN-SUFFIX,advance.ai
@@ -13249,6 +13261,7 @@ payload:
   - DOMAIN-SUFFIX,baitongplastics.com
   - DOMAIN-SUFFIX,baitongwang.com
   - DOMAIN-SUFFIX,baitu.com
+  - DOMAIN-SUFFIX,baitugu.com
   - DOMAIN-SUFFIX,baituibao.com
   - DOMAIN-SUFFIX,baiu.com
   - DOMAIN-SUFFIX,baiven.com
@@ -13299,6 +13312,7 @@ payload:
   - DOMAIN-SUFFIX,baizhanlive.com
   - DOMAIN-SUFFIX,baizhi.cloud
   - DOMAIN-SUFFIX,baizhouniao.com
+  - DOMAIN-SUFFIX,baizhu.cc
   - DOMAIN-SUFFIX,baizlink.com
   - DOMAIN-SUFFIX,bajasaechina.com
   - DOMAIN-SUFFIX,bajie.la
@@ -21520,6 +21534,7 @@ payload:
   - DOMAIN-SUFFIX,chunyiscdk.com
   - DOMAIN-SUFFIX,chunyu.me
   - DOMAIN-SUFFIX,chunyu.mobi
+  - DOMAIN-SUFFIX,chunyuqiufeng.com
   - DOMAIN-SUFFIX,chunyuyisheng.com
   - DOMAIN-SUFFIX,chunzuo.com
   - DOMAIN-SUFFIX,chuolitech.com
@@ -28010,6 +28025,7 @@ payload:
   - DOMAIN-SUFFIX,dislux.com
   - DOMAIN-SUFFIX,dislytegame.com
   - DOMAIN-SUFFIX,dismall.com
+  - DOMAIN-SUFFIX,displink.com
   - DOMAIN-SUFFIX,distantmeaning.com
   - DOMAIN-SUFFIX,distinctclinic.com
   - DOMAIN-SUFFIX,distinctech.com
@@ -30145,6 +30161,7 @@ payload:
   - DOMAIN-SUFFIX,easitcn.com
   - DOMAIN-SUFFIX,easiu.com
   - DOMAIN-SUFFIX,easonad.com
+  - DOMAIN-SUFFIX,easou.com
   - DOMAIN-SUFFIX,east-regis.com
   - DOMAIN-SUFFIX,east.net
   - DOMAIN-SUFFIX,east263.com
@@ -31441,6 +31458,7 @@ payload:
   - DOMAIN-SUFFIX,ereter.com
   - DOMAIN-SUFFIX,ereuiib.com
   - DOMAIN-SUFFIX,erfang-ic.com
+  - DOMAIN-SUFFIX,ergeapp.com
   - DOMAIN-SUFFIX,ergecdn.com
   - DOMAIN-SUFFIX,ergedd.com
   - DOMAIN-SUFFIX,ergediandian.com
@@ -35145,6 +35163,7 @@ payload:
   - DOMAIN-SUFFIX,gamecat.fun
   - DOMAIN-SUFFIX,gamecatstudio.com
   - DOMAIN-SUFFIX,gamecomb.com
+  - DOMAIN-SUFFIX,gamecps.com
   - DOMAIN-SUFFIX,gamed9.com
   - DOMAIN-SUFFIX,gamedachen.com
   - DOMAIN-SUFFIX,gamedo.org
@@ -35982,6 +36001,7 @@ payload:
   - DOMAIN-SUFFIX,gdxscode.com
   - DOMAIN-SUFFIX,gdxsn.com
   - DOMAIN-SUFFIX,gdxueyin.com
+  - DOMAIN-SUFFIX,gdxxb.com
   - DOMAIN-SUFFIX,gdxy.vip
   - DOMAIN-SUFFIX,gdxych.com
   - DOMAIN-SUFFIX,gdybkjjt.com
@@ -36257,6 +36277,7 @@ payload:
   - DOMAIN-SUFFIX,geons.host
   - DOMAIN-SUFFIX,geosheen.com
   - DOMAIN-SUFFIX,geospatialsmart.com
+  - DOMAIN-SUFFIX,geotmt.com
   - DOMAIN-SUFFIX,geovisearth.com
   - DOMAIN-SUFFIX,gepcc.com
   - DOMAIN-SUFFIX,gephb.com
@@ -37194,6 +37215,7 @@ payload:
   - DOMAIN-SUFFIX,gocea.net
   - DOMAIN-SUFFIX,goclee.com
   - DOMAIN-SUFFIX,gocn.vip
+  - DOMAIN-SUFFIX,gocye.com
   - DOMAIN-SUFFIX,godaily.org
   - DOMAIN-SUFFIX,godasai.com
   - DOMAIN-SUFFIX,godbiao.com
@@ -49027,6 +49049,7 @@ payload:
   - DOMAIN-SUFFIX,ikuai8-wifi.com
   - DOMAIN-SUFFIX,ikuai8.com
   - DOMAIN-SUFFIX,ikuaicai.com
+  - DOMAIN-SUFFIX,ikuailian.com
   - DOMAIN-SUFFIX,ikuaimi.com
   - DOMAIN-SUFFIX,ikuaiyue.com
   - DOMAIN-SUFFIX,ikuajing.com
@@ -51205,6 +51228,7 @@ payload:
   - DOMAIN-SUFFIX,jeepay.com
   - DOMAIN-SUFFIX,jeepay.vip
   - DOMAIN-SUFFIX,jeeplus.org
+  - DOMAIN-SUFFIX,jeepyy.com
   - DOMAIN-SUFFIX,jeequan.com
   - DOMAIN-SUFFIX,jeerun.com
   - DOMAIN-SUFFIX,jeesci.com
@@ -54387,6 +54411,7 @@ payload:
   - DOMAIN-SUFFIX,ju8811.com
   - DOMAIN-SUFFIX,ju8856.com
   - DOMAIN-SUFFIX,juaiyou.com
+  - DOMAIN-SUFFIX,juandou.com
   - DOMAIN-SUFFIX,juangua.com
   - DOMAIN-SUFFIX,juantui.com
   - DOMAIN-SUFFIX,juanyunkeji.com
@@ -54609,6 +54634,7 @@ payload:
   - DOMAIN-SUFFIX,junshis.com
   - DOMAIN-SUFFIX,junshishu.com
   - DOMAIN-SUFFIX,junshitt.com
+  - DOMAIN-SUFFIX,junshizhanlue.com
   - DOMAIN-SUFFIX,juntec.com
   - DOMAIN-SUFFIX,juntu.com
   - DOMAIN-SUFFIX,junwu262.com
@@ -54840,6 +54866,7 @@ payload:
   - DOMAIN-SUFFIX,jxdinfo.com
   - DOMAIN-SUFFIX,jxdlzy.com
   - DOMAIN-SUFFIX,jxdouliang.com
+  - DOMAIN-SUFFIX,jxdown.com
   - DOMAIN-SUFFIX,jxdx.com
   - DOMAIN-SUFFIX,jxdxxt.com
   - DOMAIN-SUFFIX,jxdyf.com
@@ -56648,6 +56675,7 @@ payload:
   - DOMAIN-SUFFIX,koinocn.com
   - DOMAIN-SUFFIX,kojtech.com
   - DOMAIN-SUFFIX,kok.plus
+  - DOMAIN-SUFFIX,kokojia.com
   - DOMAIN-SUFFIX,kolarmy888.com
   - DOMAIN-SUFFIX,kolcc.com
   - DOMAIN-SUFFIX,kole8.com
@@ -59013,6 +59041,7 @@ payload:
   - DOMAIN-SUFFIX,liankenet.com
   - DOMAIN-SUFFIX,lianku.xin
   - DOMAIN-SUFFIX,liankuaiche.com
+  - DOMAIN-SUFFIX,lianle.com
   - DOMAIN-SUFFIX,lianli168.com
   - DOMAIN-SUFFIX,lianlian.com
   - DOMAIN-SUFFIX,lianlianlvyou.com
@@ -61014,6 +61043,7 @@ payload:
   - DOMAIN-SUFFIX,luolaoguai.com
   - DOMAIN-SUFFIX,luolatu.com
   - DOMAIN-SUFFIX,luoli.net
+  - DOMAIN-SUFFIX,luolikong.net
   - DOMAIN-SUFFIX,luomanxincai.com
   - DOMAIN-SUFFIX,luomapan.com
   - DOMAIN-SUFFIX,luomi.com
@@ -66876,6 +66906,7 @@ payload:
   - DOMAIN-SUFFIX,niwangwang.com
   - DOMAIN-SUFFIX,niwodai.com
   - DOMAIN-SUFFIX,niwodai.net
+  - DOMAIN-SUFFIX,niwota.com
   - DOMAIN-SUFFIX,niwoxuexi.com
   - DOMAIN-SUFFIX,nixi.win
   - DOMAIN-SUFFIX,nixingtao.com
@@ -68953,6 +68984,7 @@ payload:
   - DOMAIN-SUFFIX,open-open.com
   - DOMAIN-SUFFIX,open-search.org
   - DOMAIN-SUFFIX,open-verify.cc
+  - DOMAIN-SUFFIX,open.ad.jp
   - DOMAIN-SUFFIX,open1024.com
   - DOMAIN-SUFFIX,open147.com
   - DOMAIN-SUFFIX,open189.net
@@ -76002,6 +76034,7 @@ payload:
   - DOMAIN-SUFFIX,s5s5.me
   - DOMAIN-SUFFIX,s6uu.com
   - DOMAIN-SUFFIX,s72c.com
+  - DOMAIN-SUFFIX,s8.pw
   - DOMAIN-SUFFIX,s8dj.com
   - DOMAIN-SUFFIX,s936.com
   - DOMAIN-SUFFIX,s9377.com
@@ -81338,6 +81371,7 @@ payload:
   - DOMAIN-SUFFIX,snylex.com
   - DOMAIN-SUFFIX,snynas.com
   - DOMAIN-SUFFIX,snzedu.com
+  - DOMAIN-SUFFIX,snzfj.net
   - DOMAIN-SUFFIX,snzhny.com
   - DOMAIN-SUFFIX,snzsxh.com
   - DOMAIN-SUFFIX,so.car
@@ -90533,6 +90567,7 @@ payload:
   - DOMAIN-SUFFIX,vjia.com
   - DOMAIN-SUFFIX,vjianshen1688.com
   - DOMAIN-SUFFIX,vjiazu.com
+  - DOMAIN-SUFFIX,vjie.com
   - DOMAIN-SUFFIX,vjifen.com
   - DOMAIN-SUFFIX,vjread.com
   - DOMAIN-SUFFIX,vjshi.com
@@ -101869,6 +101904,7 @@ payload:
   - DOMAIN-SUFFIX,ynzs.com
   - DOMAIN-SUFFIX,ynztkj.com
   - DOMAIN-SUFFIX,ynztrq.com
+  - DOMAIN-SUFFIX,ynztzh.com
   - DOMAIN-SUFFIX,ynzy-tobacco.com
   - DOMAIN-SUFFIX,yo4399.com
   - DOMAIN-SUFFIX,yoagoa.com
@@ -106126,6 +106162,7 @@ payload:
   - DOMAIN-SUFFIX,zhongkaiedu.com
   - DOMAIN-SUFFIX,zhongkao.com
   - DOMAIN-SUFFIX,zhongkaohelp.com
+  - DOMAIN-SUFFIX,zhongkaowu.com
   - DOMAIN-SUFFIX,zhongkecn.com
   - DOMAIN-SUFFIX,zhongkeguan.com
   - DOMAIN-SUFFIX,zhongkekc.com
@@ -107606,6 +107643,7 @@ payload:
   - DOMAIN-SUFFIX,zlm4.com
   - DOMAIN-SUFFIX,zlmlt.com
   - DOMAIN-SUFFIX,zlnewlife.com
+  - DOMAIN-SUFFIX,zlongad.com
   - DOMAIN-SUFFIX,zlongame.com
   - DOMAIN-SUFFIX,zlook.com
   - DOMAIN-SUFFIX,zlprc.com

@@ -1,6 +1,6 @@
 # NAME: proxy_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 26424
+# RULES: 26425
 payload:
   - '+.000webhost.com'
   - '+.01.org'
@@ -20818,6 +20818,7 @@ payload:
   - '+.snjulebu.com'
   - '+.snk-corp.co.jp'
   - '+.snk-corp.info'
+  - '+.snkesports.com'
   - '+.snkplaymore.info'
   - '+.snmc.io'
   - '+.snow.me'

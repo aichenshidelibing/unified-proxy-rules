@@ -1,6 +1,6 @@
 # NAME: proxy
 # FORMAT: v2ray-geosite-txt
-# RULES: 26575
+# RULES: 26576
 000webhost.com
 01.org
 02weqj32.com
@@ -20817,6 +20817,7 @@ sngb.ru
 snjulebu.com
 snk-corp.co.jp
 snk-corp.info
+snkesports.com
 snkplaymore.info
 snmc.io
 snow.me

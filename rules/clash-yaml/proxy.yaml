@@ -1,6 +1,6 @@
 # NAME: proxy
 # FORMAT: mihomo-classical-yaml
-# RULES: 26576
+# RULES: 26577
 payload:
   - DOMAIN-SUFFIX,000webhost.com
   - DOMAIN-SUFFIX,01.org
@@ -20818,6 +20818,7 @@ payload:
   - DOMAIN-SUFFIX,snjulebu.com
   - DOMAIN-SUFFIX,snk-corp.co.jp
   - DOMAIN-SUFFIX,snk-corp.info
+  - DOMAIN-SUFFIX,snkesports.com
   - DOMAIN-SUFFIX,snkplaymore.info
   - DOMAIN-SUFFIX,snmc.io
   - DOMAIN-SUFFIX,snow.me

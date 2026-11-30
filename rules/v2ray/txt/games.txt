@@ -1,6 +1,6 @@
 # NAME: games
 # FORMAT: v2ray-geosite-txt
-# RULES: 926
+# RULES: 927
 100classicbooks.com
 2k.com
 2kcoretech.online
@@ -651,6 +651,7 @@ skylanders.com
 sledgehammergames.com
 snk-corp.co.jp
 snk-corp.info
+snkesports.com
 snkplaymore.info
 solidstate.com
 sony.com
