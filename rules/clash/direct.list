@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: surge-classical-list
-# RULES: 109182
+# RULES: 109187
 DOMAIN-SUFFIX,0.zone
 DOMAIN-SUFFIX,00.net
 DOMAIN-SUFFIX,000.link
@@ -1816,6 +1816,7 @@ DOMAIN-SUFFIX,166161.com
 DOMAIN-SUFFIX,166511.com
 DOMAIN-SUFFIX,1666.com
 DOMAIN-SUFFIX,1668.net
+DOMAIN-SUFFIX,16688.store
 DOMAIN-SUFFIX,1668hk.com
 DOMAIN-SUFFIX,166cai.com
 DOMAIN-SUFFIX,166cdn.com
@@ -19497,6 +19498,8 @@ DOMAIN-SUFFIX,chao-fan.com
 DOMAIN-SUFFIX,chaobohui.com
 DOMAIN-SUFFIX,chaodamould.com
 DOMAIN-SUFFIX,chaodavalves.com
+DOMAIN-SUFFIX,chaodingjizhi.com
+DOMAIN-SUFFIX,chaodingroi.com
 DOMAIN-SUFFIX,chaodu123.com
 DOMAIN-SUFFIX,chaofan.com
 DOMAIN-SUFFIX,chaofanlin.com
@@ -51721,6 +51724,7 @@ DOMAIN-SUFFIX,jianpu8.com
 DOMAIN-SUFFIX,jianpu99.net
 DOMAIN-SUFFIX,jianq.com
 DOMAIN-SUFFIX,jianqiaochina.com
+DOMAIN-SUFFIX,jianqingtech.com
 DOMAIN-SUFFIX,jianqiyl.com
 DOMAIN-SUFFIX,jianshe99.com
 DOMAIN-SUFFIX,jiansheku.com
@@ -103303,6 +103307,7 @@ DOMAIN-SUFFIX,yunce.work
 DOMAIN-SUFFIX,yuncechina.com
 DOMAIN-SUFFIX,yunceng.com
 DOMAIN-SUFFIX,yunchelogistics.com
+DOMAIN-SUFFIX,yunchen888.com
 DOMAIN-SUFFIX,yuncheng.com
 DOMAIN-SUFFIX,yunchexing.com
 DOMAIN-SUFFIX,yunchip.com

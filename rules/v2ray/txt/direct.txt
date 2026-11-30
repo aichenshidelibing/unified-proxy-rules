@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: v2ray-geosite-txt
-# RULES: 109147
+# RULES: 109152
 0.zone
 00.net
 000.link
@@ -1816,6 +1816,7 @@
 166511.com
 1666.com
 1668.net
+16688.store
 1668hk.com
 166cai.com
 166cdn.com
@@ -19497,6 +19498,8 @@ chao-fan.com
 chaobohui.com
 chaodamould.com
 chaodavalves.com
+chaodingjizhi.com
+chaodingroi.com
 chaodu123.com
 chaofan.com
 chaofanlin.com
@@ -51721,6 +51724,7 @@ jianpu8.com
 jianpu99.net
 jianq.com
 jianqiaochina.com
+jianqingtech.com
 jianqiyl.com
 jianshe99.com
 jiansheku.com
@@ -103303,6 +103307,7 @@ yunce.work
 yuncechina.com
 yunceng.com
 yunchelogistics.com
+yunchen888.com
 yuncheng.com
 yunchexing.com
 yunchip.com

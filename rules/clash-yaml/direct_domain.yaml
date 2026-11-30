@@ -1,6 +1,6 @@
 # NAME: direct_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 109136
+# RULES: 109141
 payload:
   - '+.0.zone'
   - '+.00.net'
@@ -1817,6 +1817,7 @@ payload:
   - '+.166511.com'
   - '+.1666.com'
   - '+.1668.net'
+  - '+.16688.store'
   - '+.1668hk.com'
   - '+.166cai.com'
   - '+.166cdn.com'
@@ -19498,6 +19499,8 @@ payload:
   - '+.chaobohui.com'
   - '+.chaodamould.com'
   - '+.chaodavalves.com'
+  - '+.chaodingjizhi.com'
+  - '+.chaodingroi.com'
   - '+.chaodu123.com'
   - '+.chaofan.com'
   - '+.chaofanlin.com'
@@ -51722,6 +51725,7 @@ payload:
   - '+.jianpu99.net'
   - '+.jianq.com'
   - '+.jianqiaochina.com'
+  - '+.jianqingtech.com'
   - '+.jianqiyl.com'
   - '+.jianshe99.com'
   - '+.jiansheku.com'
@@ -103304,6 +103308,7 @@ payload:
   - '+.yuncechina.com'
   - '+.yunceng.com'
   - '+.yunchelogistics.com'
+  - '+.yunchen888.com'
   - '+.yuncheng.com'
   - '+.yunchexing.com'
   - '+.yunchip.com'
