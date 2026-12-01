@@ -1,10 +1,11 @@
 # NAME: trackerslist
 # FORMAT: v2ray-geosite-txt
-# RULES: 113
+# RULES: 114
 full:004430.xyz
 full:1.tracker.eu.org
 full:1337.abcvg.info
 full:admin.52ywp.com
+full:anime-tracker.aruku.kro.kr
 full:announce.augrains.com
 full:archive.torrentonline.cc
 full:bittorrent-tracker.e-n-c-r-y-p-t.net
@@ -14,9 +15,9 @@ full:discover.curiousfacts.blog
 full:evan.im
 full:exodus.desync.com
 full:explodie.org
-full:hidden.torrentonline.cc
 full:ht.therarbg.to
 full:ipv4announce.sktorrent.eu
+full:ipv6.govt.hu
 full:kolankoalastree.newtrackon.co.nz
 full:mail.segso.net
 full:martin-gebhardt.eu
@@ -68,13 +69,16 @@ full:tracker.dler.org
 full:tracker.ducks.party
 full:tracker.edkj.club
 full:tracker.evergarden.uk
+full:tracker.farted.net
 full:tracker.filemail.com
 full:tracker.flatuslifir.is
+full:tracker.fnix.net
 full:tracker.foreverpirates.co
 full:tracker.gmi.gd
 full:tracker.ilibr.org
-full:tracker.internetwarriors.net
 full:tracker.ixuexi.click
+full:tracker.jdx3.org
+full:tracker.k.vu
 full:tracker.kuroy.me
 full:tracker.mywaifu.best
 full:tracker.nekomi.cn
@@ -93,7 +97,6 @@ full:tracker.renfei.net
 full:tracker.skynetcloud.site
 full:tracker.skyts.net
 full:tracker.t-rb.org
-full:tracker.theoks.net
 full:tracker.torrent.eu.org
 full:tracker.torrents.observer
 full:tracker.transfur.org
@@ -102,7 +105,6 @@ full:tracker.waaa.moe
 full:tracker.wildkat.net
 full:tracker.willy.pro
 full:tracker.xn--djrq4gl4hvoi.top
-full:tracker.yume-hatsuyuki.moe
 full:tracker.zhuqiy.com
 full:tracker.zhuqiy.dgj055.icu
 full:tracker1.520.jp
@@ -112,5 +114,4 @@ full:tracker2.itzmx.com
 full:tracker3.itzmx.com
 full:tracker4.itzmx.com
 full:v2.iperson.xyz
-full:whybother.torrentonline.cc
 full:www.wareztorrent.com

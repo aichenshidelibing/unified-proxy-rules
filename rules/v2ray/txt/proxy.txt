@@ -1,6 +1,6 @@
 # NAME: proxy
 # FORMAT: v2ray-geosite-txt
-# RULES: 26576
+# RULES: 26577
 000webhost.com
 01.org
 02weqj32.com
@@ -1325,6 +1325,7 @@ alibabacloud.com.hk
 alibabacloud.com.my
 alibabacloud.com.sg
 alibabacloud.com.tw
+alibabacloudsso.com
 alicloud.com
 alienware.ae
 alienware.at

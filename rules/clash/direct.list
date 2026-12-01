@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: surge-classical-list
-# RULES: 109187
+# RULES: 109189
 DOMAIN-SUFFIX,0.zone
 DOMAIN-SUFFIX,00.net
 DOMAIN-SUFFIX,000.link
@@ -19593,6 +19593,7 @@ DOMAIN-SUFFIX,chatnos.com
 DOMAIN-SUFFIX,chatopera.com
 DOMAIN-SUFFIX,chatppt.com
 DOMAIN-SUFFIX,chatqp.net
+DOMAIN-SUFFIX,chatterflycdn.com
 DOMAIN-SUFFIX,chatvgx.com
 DOMAIN-SUFFIX,chatyygpt.com
 DOMAIN-SUFFIX,chawo.com
@@ -45278,6 +45279,7 @@ DOMAIN-SUFFIX,house86.com
 DOMAIN-SUFFIX,houseimg.com
 DOMAIN-SUFFIX,houshaoan.com
 DOMAIN-SUFFIX,housoo.com
+DOMAIN-SUFFIX,houwei-tech.com
 DOMAIN-SUFFIX,houwuedu.com
 DOMAIN-SUFFIX,houxue.com
 DOMAIN-SUFFIX,houyicaiji.com

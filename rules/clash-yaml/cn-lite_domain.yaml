@@ -1,6 +1,6 @@
 # NAME: cn-lite_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 5707
+# RULES: 5710
 payload:
   - '+.00cdn.com'
   - '+.0123456789.com'
@@ -1037,6 +1037,7 @@ payload:
   - '+.chaoxingv.com'
   - '+.chashebao.com'
   - '+.chat.top'
+  - '+.chatterflycdn.com'
   - '+.chaz.fun'
   - '+.chazhengla.com'
   - '+.chazidian.com'
@@ -2122,6 +2123,7 @@ payload:
   - '+.gitcode.net'
   - '+.gitee.com'
   - '+.gitee.io'
+  - '+.giteeusercontent.com'
   - '+.gitv.tv'
   - '+.gk100.com'
   - '+.globrand.com'
@@ -5047,6 +5049,7 @@ payload:
   - '+.wonnder.com'
   - '+.wooyun.org'
   - '+.woozooo.com'
+  - '+.workbuddy.host'
   - '+.worktile.com'
   - '+.worldbank.org'
   - '+.wosaimg.com'

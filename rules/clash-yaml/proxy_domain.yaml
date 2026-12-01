@@ -1,6 +1,6 @@
 # NAME: proxy_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 26425
+# RULES: 26426
 payload:
   - '+.000webhost.com'
   - '+.01.org'
@@ -1326,6 +1326,7 @@ payload:
   - '+.alibabacloud.com.my'
   - '+.alibabacloud.com.sg'
   - '+.alibabacloud.com.tw'
+  - '+.alibabacloudsso.com'
   - '+.alicloud.com'
   - '+.alienware.ae'
   - '+.alienware.at'

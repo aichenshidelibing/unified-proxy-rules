@@ -1,6 +1,6 @@
 # NAME: cn
 # FORMAT: mihomo-domain-text
-# RULES: 109739
+# RULES: 109738
 +.0.zone
 +.00.net
 +.000.link
@@ -1500,8 +1500,6 @@
 +.123hala.com
 +.123hao.com
 +.123huaiyun.com
-+.123juzi.com
-+.123juzi.net
 +.123kanfang.com
 +.123langlang.com
 +.123lm.com
@@ -19775,6 +19773,7 @@
 +.chatopera.com
 +.chatppt.com
 +.chatqp.net
++.chatterflycdn.com
 +.chatvgx.com
 +.chatyygpt.com
 +.chawo.com

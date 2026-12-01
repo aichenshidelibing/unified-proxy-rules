@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: mihomo-classical-yaml
-# RULES: 109187
+# RULES: 109189
 payload:
   - DOMAIN-SUFFIX,0.zone
   - DOMAIN-SUFFIX,00.net
@@ -19594,6 +19594,7 @@ payload:
   - DOMAIN-SUFFIX,chatopera.com
   - DOMAIN-SUFFIX,chatppt.com
   - DOMAIN-SUFFIX,chatqp.net
+  - DOMAIN-SUFFIX,chatterflycdn.com
   - DOMAIN-SUFFIX,chatvgx.com
   - DOMAIN-SUFFIX,chatyygpt.com
   - DOMAIN-SUFFIX,chawo.com
@@ -45279,6 +45280,7 @@ payload:
   - DOMAIN-SUFFIX,houseimg.com
   - DOMAIN-SUFFIX,houshaoan.com
   - DOMAIN-SUFFIX,housoo.com
+  - DOMAIN-SUFFIX,houwei-tech.com
   - DOMAIN-SUFFIX,houwuedu.com
   - DOMAIN-SUFFIX,houxue.com
   - DOMAIN-SUFFIX,houyicaiji.com

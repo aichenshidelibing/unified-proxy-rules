@@ -1,6 +1,6 @@
 # NAME: cn-lite
 # FORMAT: mihomo-domain-text
-# RULES: 5707
+# RULES: 5710
 +.00cdn.com
 +.0123456789.com
 +.0379home.com
@@ -1036,6 +1036,7 @@
 +.chaoxingv.com
 +.chashebao.com
 +.chat.top
++.chatterflycdn.com
 +.chaz.fun
 +.chazhengla.com
 +.chazidian.com
@@ -2121,6 +2122,7 @@
 +.gitcode.net
 +.gitee.com
 +.gitee.io
++.giteeusercontent.com
 +.gitv.tv
 +.gk100.com
 +.globrand.com
@@ -5046,6 +5048,7 @@
 +.wonnder.com
 +.wooyun.org
 +.woozooo.com
++.workbuddy.host
 +.worktile.com
 +.worldbank.org
 +.wosaimg.com

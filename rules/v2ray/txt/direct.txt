@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: v2ray-geosite-txt
-# RULES: 109152
+# RULES: 109154
 0.zone
 00.net
 000.link
@@ -19593,6 +19593,7 @@ chatnos.com
 chatopera.com
 chatppt.com
 chatqp.net
+chatterflycdn.com
 chatvgx.com
 chatyygpt.com
 chawo.com
@@ -45278,6 +45279,7 @@ house86.com
 houseimg.com
 houshaoan.com
 housoo.com
+houwei-tech.com
 houwuedu.com
 houxue.com
 houyicaiji.com

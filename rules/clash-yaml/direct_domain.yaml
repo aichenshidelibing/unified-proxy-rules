@@ -1,6 +1,6 @@
 # NAME: direct_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 109141
+# RULES: 109143
 payload:
   - '+.0.zone'
   - '+.00.net'
@@ -19594,6 +19594,7 @@ payload:
   - '+.chatopera.com'
   - '+.chatppt.com'
   - '+.chatqp.net'
+  - '+.chatterflycdn.com'
   - '+.chatvgx.com'
   - '+.chatyygpt.com'
   - '+.chawo.com'
@@ -45279,6 +45280,7 @@ payload:
   - '+.houseimg.com'
   - '+.houshaoan.com'
   - '+.housoo.com'
+  - '+.houwei-tech.com'
   - '+.houwuedu.com'
   - '+.houxue.com'
   - '+.houyicaiji.com'
