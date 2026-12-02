@@ -1,8 +1,7 @@
 # NAME: ai
 # FORMAT: v2ray-geosite-txt
-# RULES: 229
+# RULES: 211
 agentclientprotocol.com
-ai.azure.com
 ai.studio
 aicode.googleapis.com
 aida.googleapis.com
@@ -17,7 +16,6 @@ antspace.dev
 anythingllm.com
 arena.ai
 artificialanalysis.ai
-auth0.com
 bard.google.com
 cerebras.ai
 chat.com
@@ -43,7 +41,6 @@ claudepages.dev
 claudestudio.com
 claudeusercontent.com
 clawhub.ai
-client-api.arkoselabs.com
 cline.bot
 clipdrop.co
 codeium.com
@@ -86,8 +83,6 @@ elevenlabsusercontent.com
 envato-static.com
 envato.com
 envatousercontent.com
-events.statsigapi.net
-featuregates.org
 flow.google
 flow.google.com
 gateway.ai.cloudflare.com
@@ -111,9 +106,6 @@ hf.co
 hf.space
 host.livekit.cloud
 huggingface.co
-identrust.com
-intercom.io
-intercomcdn.com
 jasper.ai
 jetbrains.ai
 jules.google
@@ -158,7 +150,6 @@ opal.google.com
 openai.com
 openai.com.cdn.cloudflare.net
 openai.org
-openaiapi-site.azureedge.net
 openart.ai
 openclaw.ai
 opencode.ai
@@ -197,24 +188,20 @@ full:alkalicore-pa.clients6.google.com
 full:alkalimakersuite-pa.clients6.google.com
 full:antigravity-pa.googleapis.com
 full:antigravity.googleapis.com
-full:api.together.xyz
 full:appsgenaiserver-pa.clients.google.com
 full:appsgenaiserver-pa.clients6.google.com
 full:appsgenaiserver-pa.googleapis.com
 full:cloudaicompanion.googleapis.com
 full:cloudcode-pa.googleapis.com
 full:copilot-proxy.githubusercontent.com
-full:copilot-telemetry-service.githubusercontent.com
-full:copilot-telemetry.githubusercontent.com
 full:copilot-workspace.githubnext.com
 full:copilotprodattachments.blob.core.windows.net
 full:daily-cloudcode-pa.googleapis.com
 full:geminiweb-pa.clients.google.com
 full:geminiweb-pa.clients6.google.com
-full:http-intake.logs.us5.datadoghq.com
 full:notebooklm-pa.googleapis.com
 full:notebooklm.googleapis.com
-full:o1158394.ingest.us.sentry.io
+full:openaiapi-site.azureedge.net
 full:openaiassets.blob.core.windows.net
 full:openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 full:openaicom.imgix.net
@@ -224,9 +211,4 @@ full:pplx-res.cloudinary.com
 full:production-copilot-host-westus.webpubsub.azure.com
 full:production-openaicom-storage.azureedge.net
 full:servd-anthropic-website.b-cdn.net
-full:sydney.bing.com
 full:webchannel-alkalimakersuite-pa.clients6.google.com
-keyword:anthropic
-keyword:antigravity
-keyword:claude
-keyword:openai

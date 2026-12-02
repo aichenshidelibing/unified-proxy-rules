@@ -1,6 +1,6 @@
 # NAME: private
 # FORMAT: v2ray-geosite-txt
-# RULES: 142
+# RULES: 140
 1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa
 10.in-addr.arpa
 100.100.in-addr.arpa
@@ -128,7 +128,6 @@ ts.net
 wifi.cmcc
 zte.home
 full:asusrouter.com
-full:board.zash.run.place
 full:dash.sing-box.app
 full:instant.arubanetworks.com
 full:local.adguard.org
@@ -142,4 +141,3 @@ full:setmeup.arubanetworks.com
 full:sing-box-dashboard.sagernet.org
 full:www.asusrouter.com
 full:yacd.metacubex.one
-full:zephyruso.github.io

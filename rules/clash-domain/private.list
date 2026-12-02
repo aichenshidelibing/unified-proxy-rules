@@ -1,6 +1,6 @@
 # NAME: private
 # FORMAT: mihomo-domain-text
-# RULES: 142
+# RULES: 140
 +.1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa
 +.10.in-addr.arpa
 +.100.100.in-addr.arpa
@@ -128,7 +128,6 @@
 +.wifi.cmcc
 +.zte.home
 asusrouter.com
-board.zash.run.place
 dash.sing-box.app
 instant.arubanetworks.com
 local.adguard.org
@@ -142,4 +141,3 @@ setmeup.arubanetworks.com
 sing-box-dashboard.sagernet.org
 www.asusrouter.com
 yacd.metacubex.one
-zephyruso.github.io

@@ -1,5 +1,0 @@
-# NAME: applications_domain
-# FORMAT: mihomo-domain-yaml
-# RULES: 1
-payload:
-  - '+.qbittorrent.org'

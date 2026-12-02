@@ -1,6 +1,6 @@
 # NAME: disney
 # FORMAT: v2ray-geosite-txt
-# RULES: 234
+# RULES: 221
 112263.com
 20thcenturystudios.com
 20thcenturystudios.com.au
@@ -9,20 +9,13 @@
 abc-studios.com
 abc.com
 abcnews.com
-abcnews.edgesuite.net
-adobedtm.com
 adventuresbydisney.com
 babble.com
 babyzone.com
-bam.nr-data.net
 bamgrid.com
 bamtech.net
 beautyandthebeastmusical.co.uk
-braze.com
 callhulu.com
-cdn.optimizely.com
-conviva.com
-d9.flashtalking.com
 detpress.com
 dilcdn.com
 disney-asia.com
@@ -49,7 +42,6 @@ disney.com.hk
 disney.com.tw
 disney.cz
 disney.de
-disney.demdex.net
 disney.dk
 disney.es
 disney.fi
@@ -61,7 +53,6 @@ disney.in
 disney.io
 disney.it
 disney.my
-disney.my.sentry.io
 disney.nl
 disney.no
 disney.ph
@@ -110,7 +101,6 @@ disneynow.com
 disneypeoplesurveys.com
 disneyplus.bn5x.net
 disneyplus.com
-disneyplus.com.ssl.sc.omtrdc.net
 disneyprivacycenter.com
 disneyredirects.com
 disneysrivieraresort.com
@@ -122,21 +112,16 @@ disneytickets.co.uk
 disneyturkiye.com.tr
 disneytvajobs.com
 disneyworld-go.com
-dlp-media.com
 dmed.technology
-dssedge.com
 dssott.com
 dtci.co
 dtci.technology
 edgedatg.com
 espn.co.uk
 espn.com
-espn.hb.omtrdc.net
 espn.net
 espncdn.com
-espndotcom.tt.omtrdc.net
 espnqa.com
-execute-api.us-east-1.amazonaws.com
 findyourlimits.com
 freeform.com
 freehulu.com
@@ -186,7 +171,6 @@ huluteam.com
 hulutv.com
 huluusa.com
 joinmaidez.com
-js-agent.newrelic.com
 lucasfilm.com
 marvel.com
 marvel10thanniversary.com
@@ -235,3 +219,6 @@ waltdisneystudios.com
 watchdisneyfe.com
 watchespn.com
 wwwhuluplus.com
+full:disneyplus.com.ssl.sc.omtrdc.net
+full:espn.hb.omtrdc.net
+full:espndotcom.tt.omtrdc.net

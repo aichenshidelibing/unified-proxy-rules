@@ -1,6 +1,6 @@
 # NAME: private
 # FORMAT: surge-classical-list
-# RULES: 142
+# RULES: 140
 DOMAIN-SUFFIX,1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa
 DOMAIN-SUFFIX,10.in-addr.arpa
 DOMAIN-SUFFIX,100.100.in-addr.arpa
@@ -128,7 +128,6 @@ DOMAIN-SUFFIX,ts.net
 DOMAIN-SUFFIX,wifi.cmcc
 DOMAIN-SUFFIX,zte.home
 DOMAIN,asusrouter.com
-DOMAIN,board.zash.run.place
 DOMAIN,dash.sing-box.app
 DOMAIN,instant.arubanetworks.com
 DOMAIN,local.adguard.org
@@ -142,4 +141,3 @@ DOMAIN,setmeup.arubanetworks.com
 DOMAIN,sing-box-dashboard.sagernet.org
 DOMAIN,www.asusrouter.com
 DOMAIN,yacd.metacubex.one
-DOMAIN,zephyruso.github.io

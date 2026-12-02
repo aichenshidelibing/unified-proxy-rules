@@ -1,6 +1,6 @@
 # NAME: networktest
 # FORMAT: surge-classical-list
-# RULES: 1960
+# RULES: 1959
 DOMAIN-SUFFIX,02ip.ru
 DOMAIN-SUFFIX,101ip.ru
 DOMAIN-SUFFIX,1ip.fr
@@ -1960,4 +1960,3 @@ DOMAIN,whatismyip.akamai.com
 DOMAIN,whatismyip.unc.edu
 DOMAIN,whatsmyip.mw-rmm.barracudamsp.com
 DOMAIN,www.speedtest.net.cdn.cloudflare.net
-DOMAIN-KEYWORD,speedtest

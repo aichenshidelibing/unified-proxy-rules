@@ -1,12 +1,9 @@
 # NAME: youtube
 # FORMAT: v2ray-geosite-txt
-# RULES: 181
+# RULES: 177
 ggpht.cn
 ggpht.com
 googlevideo.com
-gvt1.com
-gvt2.com
-video.google.com
 wide-youtube.l.google.com
 withyoutube.com
 youtu.be
@@ -181,4 +178,3 @@ youtubemobilesupport.com
 yt.be
 ytimg.com
 full:yt3.googleusercontent.com
-keyword:youtube

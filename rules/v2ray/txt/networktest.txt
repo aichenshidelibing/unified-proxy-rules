@@ -1,6 +1,6 @@
 # NAME: networktest
 # FORMAT: v2ray-geosite-txt
-# RULES: 1960
+# RULES: 1959
 02ip.ru
 101ip.ru
 1ip.fr
@@ -1960,4 +1960,3 @@ full:whatismyip.akamai.com
 full:whatismyip.unc.edu
 full:whatsmyip.mw-rmm.barracudamsp.com
 full:www.speedtest.net.cdn.cloudflare.net
-keyword:speedtest

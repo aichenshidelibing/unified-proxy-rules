@@ -1,6 +1,6 @@
 # NAME: apple
 # FORMAT: v2ray-geosite-txt
-# RULES: 214
+# RULES: 215
 a1.mzstatic.com
 a2.mzstatic.com
 a3.mzstatic.com
@@ -88,7 +88,9 @@ icloud-isupport.com
 icloud-sandbox.com
 icloud.ch
 icloud.com
+icloud.com.akadns.net
 icloud.com.cn
+icloud.com.edgekey.net
 icloud.de
 icloud.ee
 icloud.fi
@@ -210,7 +212,6 @@ weather-data.apple.com.akadns.net
 weather-map.apple.com
 weather-map2.apple.com
 weatherkit.apple.com
-www-cdn.icloud.com.akadns.net
 www.apple.com
 www.apple.com.edgekey.net.globalredir.akadns.net
 wwwicloud.com

@@ -1,6 +1,6 @@
 # NAME: private
 # FORMAT: mihomo-domain-yaml
-# RULES: 142
+# RULES: 140
 payload:
   - '+.1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa'
   - '+.10.in-addr.arpa'
@@ -129,7 +129,6 @@ payload:
   - '+.wifi.cmcc'
   - '+.zte.home'
   - 'asusrouter.com'
-  - 'board.zash.run.place'
   - 'dash.sing-box.app'
   - 'instant.arubanetworks.com'
   - 'local.adguard.org'
@@ -143,4 +142,3 @@ payload:
   - 'sing-box-dashboard.sagernet.org'
   - 'www.asusrouter.com'
   - 'yacd.metacubex.one'
-  - 'zephyruso.github.io'

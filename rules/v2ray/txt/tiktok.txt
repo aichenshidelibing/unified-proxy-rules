@@ -1,23 +1,9 @@
 # NAME: tiktok
 # FORMAT: v2ray-geosite-txt
-# RULES: 60
+# RULES: 39
 bytedapm.com
-bytegecko-i18n.com
-byteintlapi.com
-byteoversea.com
-capcut.com
-capcutapi.com
-capcutapi.us
-capcutstatic.com
-ibytedtos.com
-ibyteimg.com
-ipstatp.com
-isnssdk.com
-marscode.com
 muscdn.com
 musical.ly
-sgpstatp.com
-snssdk.com
 tik-tokapi.com
 tiktok-minis.com
 tiktok-row.net
@@ -33,7 +19,6 @@ tiktokd.org
 tiktokeu-cdn.com
 tiktokglobalshopv.com
 tiktokminis.us
-tiktokmusic.app
 tiktokrow-cdn.com
 tiktokshop.com
 tiktokstaticb.com
@@ -45,19 +30,13 @@ tiktokv.us
 tiktokvapp.com
 tiktokw.eu
 tiktokw.us
-trae.ai
 ttcdn-us.com
 ttlivecdn.com
 ttoverseaus.net
-ttwebview.com
 ttwstatic.com
-full:lf16-effectcdn.byteeffecttos-g.com
-full:lf16-pkgcdn.pitaya-clientai.com
+full:p16-tiktok-dm-sticker-sign-sg.ibyteimg.com
 full:p16-tiktokcdn-com.akamaized.net
 full:roovza-launches.appsflyersdk.com
 full:roovza.inapps.appsflyersdk.com
 full:roovza.launches.appsflyersdk.com
 full:roovza.skadsdk.appsflyersdk.com
-full:trae-api-sg.mchost.guru
-keyword:musical.ly
-keyword:tiktok

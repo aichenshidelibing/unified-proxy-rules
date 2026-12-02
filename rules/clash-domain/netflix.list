@@ -1,12 +1,9 @@
 # NAME: netflix
 # FORMAT: mihomo-domain-text
-# RULES: 32
-+.cookielaw.org
+# RULES: 24
 +.fast.com
-+.flxvpn.net
 +.netflix.ca
 +.netflix.com
-+.netflix.com.au
 +.netflix.com.edgesuite.net
 +.netflix.net
 +.netflixdnstest0.com
@@ -21,7 +18,6 @@
 +.netflixdnstest8.com
 +.netflixdnstest9.com
 +.netflixinvestor.com
-+.netflixstudios.com
 +.netflixtechblog.com
 +.nflxext.com
 +.nflximg.com
@@ -29,7 +25,3 @@
 +.nflxsearch.net
 +.nflxso.net
 +.nflxvideo.net
-+.onetrust.com
-+.us-west-2.amazonaws.com
-e13252.dscg.akamaiedge.net
-h-netflix.online-metrix.net

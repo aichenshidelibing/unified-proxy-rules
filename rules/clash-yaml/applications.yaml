@@ -1,21 +1,13 @@
 # NAME: applications
 # FORMAT: mihomo-classical-yaml
-# RULES: 113
+# RULES: 98
 payload:
-  - DOMAIN-SUFFIX,qbittorrent.org
-  - DOMAIN-KEYWORD,aria2
-  - DOMAIN-KEYWORD,thunder
-  - DOMAIN-KEYWORD,xlliveud
-  - DOMAIN-KEYWORD,xunlei
-  - DOMAIN-KEYWORD,yunpan
   - PROCESS-NAME,BitComet
   - PROCESS-NAME,BitComet.exe
   - PROCESS-NAME,BitComet_x64.exe
   - PROCESS-NAME,DownloadSDKServer.exe
   - PROCESS-NAME,DownloadService
-  - PROCESS-NAME,DownloadService.exe
   - PROCESS-NAME,Folx
-  - PROCESS-NAME,Folx.exe
   - PROCESS-NAME,NeatDM
   - PROCESS-NAME,NeatDM.exe
   - PROCESS-NAME,NetTransport
@@ -33,18 +25,12 @@ payload:
   - PROCESS-NAME,Thunder.exe
   - PROCESS-NAME,ThunderVIP.exe
   - PROCESS-NAME,Transmission
-  - PROCESS-NAME,Transmission.exe
   - PROCESS-NAME,WebTorrent
   - PROCESS-NAME,WebTorrent.exe
-  - PROCESS-NAME,WebTorrentHelper
-  - PROCESS-NAME,WebTorrentHelper.exe
-  - PROCESS-NAME,Weiyun
-  - PROCESS-NAME,Weiyun.exe
   - PROCESS-NAME,aria2
   - PROCESS-NAME,aria2.exe
   - PROCESS-NAME,aria2c
   - PROCESS-NAME,aria2c.exe
-  - PROCESS-NAME,baidunetdisk.exe
   - PROCESS-NAME,fdm
   - PROCESS-NAME,fdm.exe
   - PROCESS-NAME,frpc
@@ -64,7 +50,6 @@ payload:
   - PROCESS-NAME,proxifier
   - PROCESS-NAME,proxifier.exe
   - PROCESS-NAME,qBittorrent
-  - PROCESS-NAME,qbittorrent
   - PROCESS-NAME,qbittorrent-nox
   - PROCESS-NAME,qbittorrent.exe
   - PROCESS-NAME,shadowsocks
