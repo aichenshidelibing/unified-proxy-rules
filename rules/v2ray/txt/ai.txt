@@ -1,10 +1,12 @@
 # NAME: ai
 # FORMAT: v2ray-geosite-txt
-# RULES: 211
+# RULES: 215
 agentclientprotocol.com
+ai.meta.com
 ai.studio
 aicode.googleapis.com
 aida.googleapis.com
+aidemos.meta.com
 aisandbox-pa.googleapis.com
 aistudio.google.com
 ant.dev
@@ -117,6 +119,7 @@ labs.google.com
 labstailwind.pa.googleapis.com
 langchain.com
 liveperson.net
+llama.com
 lmstudio.ai
 lovart.ai
 lpsnmedia.net
@@ -177,6 +180,7 @@ trae.ai
 tripo3d.ai
 turn.livekit.cloud
 typesafe.ai
+vibes.ai
 windsurf.build
 windsurf.com
 x.ai

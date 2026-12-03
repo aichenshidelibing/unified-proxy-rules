@@ -1,6 +1,7 @@
 # NAME: games-cn
 # FORMAT: v2ray-geosite-txt
-# RULES: 726
+# RULES: 739
+123u.com
 17173.com
 17173cdn.com
 1y.com
@@ -48,6 +49,7 @@
 71acg.com
 71acg.net
 7k7k.com
+7road.com
 99jiasu.net
 9game.cn
 9xgame.com
@@ -114,6 +116,7 @@ heroesports.com
 herogame.com
 htjsq.com
 htjsq.mobi
+huanle.com
 i3839.com
 ihykb.com
 img4399.com
@@ -121,7 +124,9 @@ jiaoyimao.cn
 jiaoyimao.com
 jiasu.bohe.com
 juequling.com
+juwan.com
 kk1.vip
+ku25.com
 langrenclub.com
 laohu.com
 ldmnq.com
@@ -130,10 +135,12 @@ leigod.cn
 leigod.com
 leigodjsq.com
 leyuansu.com
+lezi.com
 lingxigames.com
 liuxing.com
 longtugame.com
 lorhf.com
+lovengame.com
 ls66.cn
 lsplayer.com
 lxjiasu.com
@@ -169,6 +176,8 @@ qq163.com
 qq163.net
 rmbgame.net
 rpglogs.cn
+ruyi.cn
+sanguosha.cn
 sanguosha.com
 sdo.com
 seasungames.cn
@@ -201,6 +210,7 @@ vrzwk.net
 vrzwk.top
 wahlap.net
 waifushangcheng.com
+wan.com
 wanmei.com
 wanwan4399.com
 we4399.com
@@ -225,6 +235,7 @@ yeyoucdn.com
 ygduoyi.com
 yingxiong.com
 yjwujian.cn
+yokagames.com
 yokaverse.com
 youba.com
 yuanshen.com
@@ -235,6 +246,8 @@ yxhimg.com
 yysls.cn
 zhuoyou.com
 zjshulong.com
+zt-g.com
+ztgame.com
 zx.com
 full:akamai.cdn.steampipe.steamcontent.com
 full:alibaba.cdn.steampipe.steamcontent.com

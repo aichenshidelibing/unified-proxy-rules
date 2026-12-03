@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: v2ray-geosite-txt
-# RULES: 109169
+# RULES: 109181
 0.zone
 00.net
 000.link
@@ -5673,6 +5673,7 @@
 545c.com
 546709.cc
 5467b.vip
+54684661.com
 5499.com
 5499ok.com
 54ak.com
@@ -35860,6 +35861,7 @@ gdokpackaging.com
 gdolai.com
 gdou.com
 gdpace.com
+gdpass.com
 gdpcdz.com
 gdpdd.com
 gdpengquan.com
@@ -40836,6 +40838,7 @@ gzmould.com
 gzmpc.com
 gzmri.com
 gzmstech.com
+gzmtr.cc
 gzmtr.com
 gzmtrticket.com
 gzmylike.com
@@ -41811,6 +41814,7 @@ hao774.com
 hao86.com
 haoad.org
 haoamc.com
+haoappa.com
 haoayi.xyz
 haobangni.com
 haobangscm.com
@@ -43599,6 +43603,7 @@ hgitv.com
 hgj.com
 hgj668.com
 hgjart.com
+hgjjgl.com
 hgjl.net
 hgjob.com
 hglaser.com
@@ -63791,6 +63796,7 @@ mimi123.vip
 mimi518.com
 mimidi.com
 mimimeu.com
+mimipow.com
 mimiyc.net
 mimo51.com
 mimomim.com
@@ -72352,6 +72358,7 @@ qianyikeji.com
 qianyinedu.com
 qianyingzhi.com
 qianyuangx.com
+qianyuanshutou.com
 qianyuewenhua.xyz
 qianyuncare.com
 qianyuwang.com
@@ -78851,6 +78858,7 @@ shenzheninvestment.com
 shenzhenjgw.com
 shenzhenlianhua.com
 shenzhenmakerfaire.com
+shenzhenmc.com
 shenzhenshouxin.com
 shenzhenshuixie.com
 shenzhentong.com
@@ -88589,6 +88597,7 @@ tvhf.com
 tvhuan.com
 tvjianshen.com
 tvkuai.com
+tvlumi.com
 tvmao.com
 tvoao.com
 tvodapi.com
@@ -98109,6 +98118,7 @@ xn--n6qy1xeobw60f.net
 xn--ncym25ahib.net
 xn--nlya.cc
 xn--nmqp78hmufjwu.com
+xn--nsr30b.cc
 xn--ntso8dsz1borbzvfm5h.com
 xn--ntsp37j.net
 xn--nyqx2gbsm8u0b.com
@@ -102551,6 +102561,7 @@ yoyojlb.com
 yoyokko.com
 yoyoogo.com
 yoyosc.com
+yoyoticket.com
 yoyotown.com
 yoyou.com
 yoytang.com
@@ -104061,6 +104072,7 @@ yykj2003.com
 yykj8775.com
 yykpx.com
 yylending.com
+yylit.com
 yylivens.com
 yylm.org
 yymedias.com

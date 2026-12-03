@@ -1,6 +1,6 @@
 # NAME: encrypted-dns
 # FORMAT: v2ray-geosite-txt
-# RULES: 3602
+# RULES: 3597
 003153.xyz
 0815cloud.de
 0ms.dev
@@ -902,7 +902,6 @@ dns.api.test.globuscs.info
 dns.apigw.online
 dns.applewebkit.dev
 dns.aquilenet.fr
-dns.arapurayil.com
 dns.area2.com
 dns.ares-taiwan.com
 dns.arkbotech.com
@@ -1275,7 +1274,6 @@ dns.juancamos.com
 dns.jucker.engineering
 dns.jundev.org
 dns.jungle-im.ir
-dns.jupitrdns.com
 dns.justinnetworkingsolutions.com
 dns.k3nny.fr
 dns.kamilszczepanski.com
@@ -1389,8 +1387,6 @@ dns.mikeliu.org
 dns.mikopono.nl
 dns.mikrotikrumahan.my.id
 dns.millernetwork.uk
-dns.mipauns.com
-dns.miyun1.com
 dns.mnet-online.de
 dns.mni.li
 dns.mochalka.com
@@ -1439,7 +1435,6 @@ dns.netraptor.com.au
 dns.netrve.net
 dns.netvpn.net
 dns.neubsi.at
-dns.neutopia.org
 dns.nguyendn.com
 dns.nhtsky.com
 dns.nic.in
@@ -2020,7 +2015,6 @@ doh.funil.de
 doh.funtopia.tv
 doh.futa.app
 doh.futa.gg
-doh.gcp.pathofgrace.com
 doh.greenwood.eu.org
 doh.hosterra.tech
 doh.hshkf.com
@@ -2257,7 +2251,6 @@ fr37c1.ovh
 fra-dns.bitdefender.net
 fra01.dnscry.pt
 fra02.dnscry.pt
-fra1.eyecay.xyz
 frank-web.dedyn.io
 fredic.us
 free.shecan.ir
@@ -2275,7 +2268,6 @@ funti.cc
 funtikspb.ru
 furrytech.io
 futurearts.cc
-futuredns.eu.org
 fvpn.jarvishome.ru
 fwgw.orangepipc.mywire.org
 gaia.plonknet.com
@@ -2766,7 +2758,6 @@ myvps69hrw.duckdns.org
 mzs1.ddns.net
 n.3363.net
 n.5201344.xyz
-n0.eu
 n5.lsasss.com
 najiakeji.top
 namdn.duckdns.org
@@ -3110,7 +3101,6 @@ roadesdyn.go.ro
 rockstars.netphoenix.ru
 rockwell.website
 roelgianotten.ddnsfree.com
-roma.vpn.geshido.ru
 romania.privacy-dns.pw
 ronaldvkrueger.ddns.net
 rootdns.anir0y.in
@@ -3594,12 +3584,17 @@ zuhause.webteufel.net
 zuk.freemyip.com
 zulkas.top
 zxcvb.pp.ua
+full:dns.arapurayil.com
 full:dns.astracat.ru
 full:dns.cfiec.net
+full:dns.de.futuredns.eu.org
+full:dns.jupitrdns.com
 full:dns.mafioznik.xyz
 full:dns.malw.link
 full:dns.oszx.co
 full:dns.shaw.ca
+full:dns.us.futuredns.eu.org
 full:doh.qis.io
+full:futuredns.eu.org
 full:kaitain.restena.lu
 full:resolver.dnsprivacy.org.uk

@@ -1,6 +1,6 @@
 # NAME: proxy_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 26426
+# RULES: 26428
 payload:
   - '+.000webhost.com'
   - '+.01.org'
@@ -23510,6 +23510,7 @@ payload:
   - '+.viber.co'
   - '+.viber.com'
   - '+.viber.me'
+  - '+.vibes.ai'
   - '+.victimsofcommunism.org'
   - '+.vidble.com'
   - '+.video-jav.net'
@@ -25744,6 +25745,7 @@ payload:
   - '+.yb-payment.ru'
   - '+.yccdn.ru'
   - '+.yclients.com'
+  - '+.yclients.ru'
   - '+.ycombinator.com'
   - '+.ydb.tech'
   - '+.ydn.com.tw'

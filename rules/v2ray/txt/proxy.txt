@@ -1,6 +1,6 @@
 # NAME: proxy
 # FORMAT: v2ray-geosite-txt
-# RULES: 26577
+# RULES: 26579
 000webhost.com
 01.org
 02weqj32.com
@@ -23509,6 +23509,7 @@ viacomcbspressexpress.com
 viber.co
 viber.com
 viber.me
+vibes.ai
 victimsofcommunism.org
 vidble.com
 video-jav.net
@@ -25743,6 +25744,7 @@ yazhouse8.com
 yb-payment.ru
 yccdn.ru
 yclients.com
+yclients.ru
 ycombinator.com
 ydb.tech
 ydn.com.tw
