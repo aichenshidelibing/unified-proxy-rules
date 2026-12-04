@@ -1,6 +1,6 @@
 # NAME: tld-not-cn
 # FORMAT: mihomo-domain-text
-# RULES: 829
+# RULES: 817
 +.aaa
 +.aarp
 +.abb
@@ -83,7 +83,6 @@
 +.bd
 +.be
 +.beats
-+.bentley
 +.berlin
 +.bestbuy
 +.bf
@@ -167,7 +166,6 @@
 +.cy
 +.cymru
 +.cz
-+.dabur
 +.dad
 +.dating
 +.datsun
@@ -190,7 +188,6 @@
 +.domains
 +.dtv
 +.dubai
-+.dunlop
 +.dupont
 +.durban
 +.dvag
@@ -288,7 +285,6 @@
 +.hbo
 +.hdfc
 +.hdfcbank
-+.helsinki
 +.hermes
 +.hisamitsu
 +.hitachi
@@ -350,7 +346,6 @@
 +.joburg
 +.jp
 +.jprs
-+.juniper
 +.kddi
 +.ke
 +.kerryhotels
@@ -380,7 +375,6 @@
 +.lacaixa
 +.lamborghini
 +.lamer
-+.lancaster
 +.landrover
 +.lanxess
 +.lasalle
@@ -397,7 +391,6 @@
 +.lidl
 +.lilly
 +.lincoln
-+.lipsy
 +.lk
 +.locker
 +.locus
@@ -463,7 +456,6 @@
 +.na
 +.nab
 +.nagoya
-+.natura
 +.nba
 +.nc
 +.ne
@@ -536,7 +528,6 @@
 +.pohl
 +.porn
 +.pr
-+.pramerica
 +.praxi
 +.prof
 +.progressive
@@ -549,7 +540,6 @@
 +.qa
 +.quebec
 +.re
-+.redstone
 +.redumbrella
 +.reliance
 +.rexroth
@@ -599,7 +589,6 @@
 +.sh
 +.shangrila
 +.sharp
-+.shaw
 +.shell
 +.shia
 +.si
@@ -721,7 +710,6 @@
 +.windows
 +.wine
 +.wme
-+.wolterskluwer
 +.woodside
 +.ws
 +.wtc
