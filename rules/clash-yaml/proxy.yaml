@@ -1,6 +1,6 @@
 # NAME: proxy
 # FORMAT: mihomo-classical-yaml
-# RULES: 26581
+# RULES: 26586
 payload:
   - DOMAIN-SUFFIX,000webhost.com
   - DOMAIN-SUFFIX,01.org
@@ -17387,6 +17387,7 @@ payload:
   - DOMAIN-SUFFIX,open.firstory.me
   - DOMAIN-SUFFIX,openai.com
   - DOMAIN-SUFFIX,openai.org
+  - DOMAIN-SUFFIX,openaimerge.com
   - DOMAIN-SUFFIX,openamt.com
   - DOMAIN-SUFFIX,openapiplatform.com
   - DOMAIN-SUFFIX,openapiservice.com
@@ -19020,6 +19021,7 @@ payload:
   - DOMAIN-SUFFIX,qcomgeo2.com
   - DOMAIN-SUFFIX,qctconnect.com
   - DOMAIN-SUFFIX,qdiehzz7.me
+  - DOMAIN-SUFFIX,qgcmz.com
   - DOMAIN-SUFFIX,qgirl.com.tw
   - DOMAIN-SUFFIX,qi-gong.me
   - DOMAIN-SUFFIX,qianbai.tw
@@ -20069,6 +20071,7 @@ payload:
   - DOMAIN-SUFFIX,search.aol.com
   - DOMAIN-SUFFIX,search.com
   - DOMAIN-SUFFIX,search.xxx
+  - DOMAIN-SUFFIX,searchgpt.com
   - DOMAIN-SUFFIX,searchlightpictures.com
   - DOMAIN-SUFFIX,searx.me
   - DOMAIN-SUFFIX,seasidestory.tokyo
@@ -24200,6 +24203,7 @@ payload:
   - DOMAIN-SUFFIX,waccas.com
   - DOMAIN-SUFFIX,wadax.ne.jp
   - DOMAIN-SUFFIX,waffle1999.com
+  - DOMAIN-SUFFIX,waifulabs.com
   - DOMAIN-SUFFIX,waildberies.ru
   - DOMAIN-SUFFIX,wainao.me
   - DOMAIN-SUFFIX,waisongcha.com
@@ -25174,6 +25178,7 @@ payload:
   - DOMAIN-SUFFIX,xn--ruq8a011kt6y.xn--hxt814e
   - DOMAIN-SUFFIX,xn--sgt856gbjl.cc
   - DOMAIN-SUFFIX,xn--sjqr38j.com
+  - DOMAIN-SUFFIX,xn--tiq30f9x7a5ym3tz.com
   - DOMAIN-SUFFIX,xn--tkry91n.com
   - DOMAIN-SUFFIX,xn--u2u927b.com
   - DOMAIN-SUFFIX,xn--ubt498knmf.com

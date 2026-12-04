@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: v2ray-geosite-txt
-# RULES: 109093
+# RULES: 109094
 0.zone
 00.net
 000.link
@@ -37386,6 +37386,7 @@ gongzufudinzu.com
 gongzuobaogao.xyz
 gongzuoshouji.net
 gongzuoyun.org
+gonkamasn.com
 gonsun.com
 gonvvama.net
 gonxt.com

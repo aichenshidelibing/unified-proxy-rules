@@ -1,6 +1,6 @@
 # NAME: direct_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 109082
+# RULES: 109083
 payload:
   - '+.0.zone'
   - '+.00.net'
@@ -37387,6 +37387,7 @@ payload:
   - '+.gongzuobaogao.xyz'
   - '+.gongzuoshouji.net'
   - '+.gongzuoyun.org'
+  - '+.gonkamasn.com'
   - '+.gonsun.com'
   - '+.gonvvama.net'
   - '+.gonxt.com'

@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: surge-classical-list
-# RULES: 109316
+# RULES: 109317
 DOMAIN-SUFFIX,0.zone
 DOMAIN-SUFFIX,00.net
 DOMAIN-SUFFIX,000.link
@@ -37386,6 +37386,7 @@ DOMAIN-SUFFIX,gongzufudinzu.com
 DOMAIN-SUFFIX,gongzuobaogao.xyz
 DOMAIN-SUFFIX,gongzuoshouji.net
 DOMAIN-SUFFIX,gongzuoyun.org
+DOMAIN-SUFFIX,gonkamasn.com
 DOMAIN-SUFFIX,gonsun.com
 DOMAIN-SUFFIX,gonvvama.net
 DOMAIN-SUFFIX,gonxt.com

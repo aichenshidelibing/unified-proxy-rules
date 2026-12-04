@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: mihomo-classical-yaml
-# RULES: 109316
+# RULES: 109317
 payload:
   - DOMAIN-SUFFIX,0.zone
   - DOMAIN-SUFFIX,00.net
@@ -37387,6 +37387,7 @@ payload:
   - DOMAIN-SUFFIX,gongzuobaogao.xyz
   - DOMAIN-SUFFIX,gongzuoshouji.net
   - DOMAIN-SUFFIX,gongzuoyun.org
+  - DOMAIN-SUFFIX,gonkamasn.com
   - DOMAIN-SUFFIX,gonsun.com
   - DOMAIN-SUFFIX,gonvvama.net
   - DOMAIN-SUFFIX,gonxt.com
