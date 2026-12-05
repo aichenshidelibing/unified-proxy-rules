@@ -1,6 +1,6 @@
 # NAME: trackerslist
 # FORMAT: v2ray-geosite-txt
-# RULES: 119
+# RULES: 118
 full:004430.xyz
 full:1.tracker.eu.org
 full:1337.abcvg.info
@@ -15,7 +15,6 @@ full:discover.curiousfacts.blog
 full:evan.im
 full:exodus.desync.com
 full:explodie.org
-full:hidden.torrentonline.cc
 full:ht.therarbg.to
 full:ipv4announce.sktorrent.eu
 full:ipv6.govt.hu
@@ -46,7 +45,6 @@ full:t2.itrus.su
 full:torrent.tracker.durukanbal.com
 full:torrentsmd.com
 full:tr.abiir.top
-full:tr.abir.ga
 full:tr.burnabyhighstar.com
 full:tr.highstar.shop
 full:tr.nyacat.pw
@@ -80,6 +78,7 @@ full:tracker.gmi.gd
 full:tracker.ilibr.org
 full:tracker.internetwarriors.net
 full:tracker.ixuexi.click
+full:tracker.jdx3.org
 full:tracker.k.vu
 full:tracker.kuroy.me
 full:tracker.mywaifu.best
@@ -98,6 +97,7 @@ full:tracker.qu.ax
 full:tracker.renfei.net
 full:tracker.skynetcloud.site
 full:tracker.skyts.net
+full:tracker.startwork.cv
 full:tracker.t-rb.org
 full:tracker.theoks.net
 full:tracker.torrent.eu.org
@@ -105,10 +105,8 @@ full:tracker.torrents.observer
 full:tracker.transfur.org
 full:tracker.tryhackx.org
 full:tracker.vectahosting.eu
-full:tracker.waaa.moe
 full:tracker.wildkat.net
 full:tracker.willy.pro
-full:tracker.xn--djrq4gl4hvoi.top
 full:tracker.yume-hatsuyuki.moe
 full:tracker.zhuqiy.com
 full:tracker.zhuqiy.dgj055.icu
@@ -119,4 +117,5 @@ full:tracker2.itzmx.com
 full:tracker3.itzmx.com
 full:tracker4.itzmx.com
 full:v2.iperson.xyz
+full:whybother.torrentonline.cc
 full:www.wareztorrent.com

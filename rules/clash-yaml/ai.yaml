@@ -1,6 +1,6 @@
 # NAME: ai
 # FORMAT: mihomo-domain-yaml
-# RULES: 215
+# RULES: 217
 payload:
   - '+.agentclientprotocol.com'
   - '+.ai.meta.com'
@@ -154,6 +154,7 @@ payload:
   - '+.openai.com'
   - '+.openai.com.cdn.cloudflare.net'
   - '+.openai.org'
+  - '+.openaimerge.com'
   - '+.openart.ai'
   - '+.openclaw.ai'
   - '+.opencode.ai'
@@ -169,6 +170,7 @@ payload:
   - '+.proactivebackend-pa.googleapis.com'
   - '+.qoder.com'
   - '+.robinfrontend-pa.googleapis.com'
+  - '+.searchgpt.com'
   - '+.sider.ai'
   - '+.sora.com'
   - '+.spicywriter.com'

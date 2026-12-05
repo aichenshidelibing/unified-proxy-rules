@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: surge-classical-list
-# RULES: 109317
+# RULES: 109320
 DOMAIN-SUFFIX,0.zone
 DOMAIN-SUFFIX,00.net
 DOMAIN-SUFFIX,000.link
@@ -4003,6 +4003,7 @@ DOMAIN-SUFFIX,3c3t.com
 DOMAIN-SUFFIX,3c5a7b25910281.beer
 DOMAIN-SUFFIX,3c9035c3bd9e7599.com
 DOMAIN-SUFFIX,3cf6c871511032.beer
+DOMAIN-SUFFIX,3cfood.com
 DOMAIN-SUFFIX,3chongmen.com
 DOMAIN-SUFFIX,3conline.com
 DOMAIN-SUFFIX,3cpp.org
@@ -56225,6 +56226,7 @@ DOMAIN-SUFFIX,kingdomsolar.net
 DOMAIN-SUFFIX,kingdraw.com
 DOMAIN-SUFFIX,kingdun.net
 DOMAIN-SUFFIX,kingexplorer.com
+DOMAIN-SUFFIX,kingfeer.com
 DOMAIN-SUFFIX,kingfu-china.com
 DOMAIN-SUFFIX,kingfulai.com
 DOMAIN-SUFFIX,kinggoo.com
@@ -81606,6 +81608,7 @@ DOMAIN-SUFFIX,soochowchem.com
 DOMAIN-SUFFIX,soocor.com
 DOMAIN-SUFFIX,sood6.com
 DOMAIN-SUFFIX,soofel.com
+DOMAIN-SUFFIX,soofun.online
 DOMAIN-SUFFIX,soogf.com
 DOMAIN-SUFFIX,soogif.com
 DOMAIN-SUFFIX,soohaid.com

@@ -1,6 +1,6 @@
 # NAME: ai
 # FORMAT: v2ray-geosite-txt
-# RULES: 215
+# RULES: 217
 agentclientprotocol.com
 ai.meta.com
 ai.studio
@@ -153,6 +153,7 @@ opal.google.com
 openai.com
 openai.com.cdn.cloudflare.net
 openai.org
+openaimerge.com
 openart.ai
 openclaw.ai
 opencode.ai
@@ -168,6 +169,7 @@ pplx.ai
 proactivebackend-pa.googleapis.com
 qoder.com
 robinfrontend-pa.googleapis.com
+searchgpt.com
 sider.ai
 sora.com
 spicywriter.com
