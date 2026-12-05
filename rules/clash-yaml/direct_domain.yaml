@@ -1,6 +1,6 @@
 # NAME: direct_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 109086
+# RULES: 109091
 payload:
   - '+.0.zone'
   - '+.00.net'
@@ -22411,6 +22411,7 @@ payload:
   - '+.cmr-co.com'
   - '+.cmread.com'
   - '+.cmreltd.com'
+  - '+.cmrh.com'
   - '+.cmri.cc'
   - '+.cmrid.com'
   - '+.cms1924.org'
@@ -24845,6 +24846,7 @@ payload:
   - '+.csairshop.com'
   - '+.csapa.org'
   - '+.csarw.org'
+  - '+.csasnet.net'
   - '+.csaspx.com'
   - '+.csau.com'
   - '+.csbes.com'
@@ -65460,6 +65462,7 @@ payload:
   - '+.mynb8.com'
   - '+.myndj.com'
   - '+.mynee.com'
+  - '+.mynocode.host'
   - '+.myo.ink'
   - '+.myoas.com'
   - '+.myoas.net'
@@ -101080,6 +101083,7 @@ payload:
   - '+.yinuobeidiao.com'
   - '+.yinuochina.com'
   - '+.yinuoedu.net'
+  - '+.yinuofuli.com'
   - '+.yinuotech.com'
   - '+.yinvmh.com'
   - '+.yinxiang.com'
@@ -102026,6 +102030,7 @@ payload:
   - '+.yoooooooooo.com'
   - '+.yoopu.me'
   - '+.yooquma.com'
+  - '+.yoouxuan.com'
   - '+.yooxlife.com'
   - '+.yooxun.com'
   - '+.yooyo.com'

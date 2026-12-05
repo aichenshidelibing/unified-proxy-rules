@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: v2ray-geosite-txt
-# RULES: 109097
+# RULES: 109102
 0.zone
 00.net
 000.link
@@ -22410,6 +22410,7 @@ cmpo1914.com
 cmr-co.com
 cmread.com
 cmreltd.com
+cmrh.com
 cmri.cc
 cmrid.com
 cms1924.org
@@ -24844,6 +24845,7 @@ csairholiday.com
 csairshop.com
 csapa.org
 csarw.org
+csasnet.net
 csaspx.com
 csau.com
 csbes.com
@@ -65459,6 +65461,7 @@ mynatapp.cc
 mynb8.com
 myndj.com
 mynee.com
+mynocode.host
 myo.ink
 myoas.com
 myoas.net
@@ -101079,6 +101082,7 @@ yinuo1000.com
 yinuobeidiao.com
 yinuochina.com
 yinuoedu.net
+yinuofuli.com
 yinuotech.com
 yinvmh.com
 yinxiang.com
@@ -102025,6 +102029,7 @@ yooknet.com
 yoooooooooo.com
 yoopu.me
 yooquma.com
+yoouxuan.com
 yooxlife.com
 yooxun.com
 yooyo.com
