@@ -1,0 +1,7 @@
+# NAME: steam-cdn_domain
+# FORMAT: mihomo-domain-yaml
+# RULES: 3
+payload:
+  - '+.cm.steampowered.com'
+  - '+.steamcdn-a.akamaihd.net'
+  - '+.steamserver.net'
