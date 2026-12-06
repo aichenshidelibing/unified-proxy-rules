@@ -1,6 +1,6 @@
 # NAME: proxy_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 26434
+# RULES: 26438
 payload:
   - '+.000webhost.com'
   - '+.01.org'
@@ -4731,6 +4731,9 @@ payload:
   - '+.bybit.biz'
   - '+.bybit.cloud'
   - '+.bybit.com'
+  - '+.bybit.eu'
+  - '+.bybit.kz'
+  - '+.bybit.org'
   - '+.bybitglobal.com'
   - '+.bycbe.com'
   - '+.bycsi.com'
@@ -24806,6 +24809,7 @@ payload:
   - '+.wsjplus.com'
   - '+.wsjshop.com'
   - '+.wsjwine.com'
+  - '+.wsot2022.com'
   - '+.wtfpass.com'
   - '+.wtfpeople.com'
   - '+.wtmobile.com'

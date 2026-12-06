@@ -1,6 +1,6 @@
 # NAME: trackerslist
 # FORMAT: v2ray-geosite-txt
-# RULES: 118
+# RULES: 119
 full:004430.xyz
 full:1.tracker.eu.org
 full:1337.abcvg.info
@@ -74,6 +74,7 @@ full:tracker.filemail.com
 full:tracker.flatuslifir.is
 full:tracker.fnix.net
 full:tracker.foreverpirates.co
+full:tracker.gcrenwp.top
 full:tracker.gmi.gd
 full:tracker.ilibr.org
 full:tracker.internetwarriors.net

@@ -1,6 +1,6 @@
 # NAME: encrypted-dns
 # FORMAT: v2ray-geosite-txt
-# RULES: 3626
+# RULES: 3629
 003153.xyz
 0815cloud.de
 0ms.dev
@@ -147,7 +147,6 @@ adg.twilightparadox.com
 adg.yybyy.wiki
 adg5yvi.ngatngay.net
 adgaurd.kazhdom.ir
-adgaurd.lingmont.net
 adgh-fj73eq29hrgf37278.peterge.de
 adgh.imtsui.com
 adghome.charleschan.net
@@ -1026,6 +1025,7 @@ dns.connect.fail
 dns.consoro.eu
 dns.containerpi.com
 dns.controld.com
+dns.conversoempire.tech
 dns.cooluc.com
 dns.corefusion.xyz
 dns.cryptomize.com
@@ -2040,6 +2040,7 @@ doh.funtopia.tv
 doh.futa.app
 doh.futa.gg
 doh.greenwood.eu.org
+doh.haus
 doh.hosterra.tech
 doh.hshkf.com
 doh.hugang8.cn
@@ -2204,6 +2205,7 @@ dus02.dnscry.pt
 dus03.dnscry.pt
 duyyen.tk
 dvgarm.com
+dyne.org
 e23a.mooo.com
 e5v4.duckdns.org
 ea-dns.rubyfish.cn
@@ -2504,6 +2506,7 @@ ihctw.synology.me
 iij.jp
 ikarosalpha.xyz
 iki.at9.eu
+imaal.byu.edu
 immich.rokian.net
 inadsware.ddns.net
 incaseineeditoneday.com
@@ -2673,7 +2676,6 @@ lothuscorp.com.br
 lslnyjq.uk
 luba.vpn.i81.ru
 lukscasino-542-tr.xyz
-lukscasino-929-tr.xyz
 lunar-dns.de
 luxembourg.privacy-dns.pw
 mabuktogel.builders
@@ -3558,6 +3560,7 @@ xn--80aecoigf4aatn.xn--p1ai
 xn--durhre-yxa.de
 xpen.ns01.info
 xray.krnl.eu
+xyz01-srv.unrulycitizen.com
 xyz2.zmjflow.com
 xyz3.zmjflow.com
 y3suyx0cg2lewi2dmn.advaitghaisas.in

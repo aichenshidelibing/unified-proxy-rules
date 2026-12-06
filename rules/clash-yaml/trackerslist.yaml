@@ -1,6 +1,6 @@
 # NAME: trackerslist
 # FORMAT: mihomo-domain-yaml
-# RULES: 118
+# RULES: 119
 payload:
   - '004430.xyz'
   - '1.tracker.eu.org'
@@ -75,6 +75,7 @@ payload:
   - 'tracker.flatuslifir.is'
   - 'tracker.fnix.net'
   - 'tracker.foreverpirates.co'
+  - 'tracker.gcrenwp.top'
   - 'tracker.gmi.gd'
   - 'tracker.ilibr.org'
   - 'tracker.internetwarriors.net'
