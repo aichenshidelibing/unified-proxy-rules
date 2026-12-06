@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: surge-classical-list
-# RULES: 109325
+# RULES: 109329
 DOMAIN-SUFFIX,0.zone
 DOMAIN-SUFFIX,00.net
 DOMAIN-SUFFIX,000.link
@@ -9463,6 +9463,7 @@ DOMAIN-SUFFIX,adxyun.com
 DOMAIN-SUFFIX,adyoc.com
 DOMAIN-SUFFIX,adyounger.com
 DOMAIN-SUFFIX,adyuedong.com
+DOMAIN-SUFFIX,adyunyi.com
 DOMAIN-SUFFIX,adzhp.cc
 DOMAIN-SUFFIX,adzhp.net
 DOMAIN-SUFFIX,adzhp.site
@@ -54419,6 +54420,7 @@ DOMAIN-SUFFIX,jufa-composite.com
 DOMAIN-SUFFIX,jufa.vip
 DOMAIN-SUFFIX,jufaanli.com
 DOMAIN-SUFFIX,jufair.com
+DOMAIN-SUFFIX,jufenba.com
 DOMAIN-SUFFIX,jufeng313.com
 DOMAIN-SUFFIX,jufengcap.com
 DOMAIN-SUFFIX,jufengcompany.com
@@ -84477,6 +84479,7 @@ DOMAIN-SUFFIX,szydxx.net
 DOMAIN-SUFFIX,szydyy.com
 DOMAIN-SUFFIX,szyfai.com
 DOMAIN-SUFFIX,szyfdz.net
+DOMAIN-SUFFIX,szyfyy.com
 DOMAIN-SUFFIX,szygcgpt.com
 DOMAIN-SUFFIX,szyh.org
 DOMAIN-SUFFIX,szyhja.com
@@ -97632,6 +97635,7 @@ DOMAIN-SUFFIX,xkbbtang.com
 DOMAIN-SUFFIX,xkbjm.com
 DOMAIN-SUFFIX,xkcd.in
 DOMAIN-SUFFIX,xkcun.com
+DOMAIN-SUFFIX,xkdaili.com
 DOMAIN-SUFFIX,xkdywl.com
 DOMAIN-SUFFIX,xkeirofiowef.com
 DOMAIN-SUFFIX,xker.com

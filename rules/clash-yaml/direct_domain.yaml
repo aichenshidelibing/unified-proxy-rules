@@ -1,6 +1,6 @@
 # NAME: direct_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 109091
+# RULES: 109095
 payload:
   - '+.0.zone'
   - '+.00.net'
@@ -9464,6 +9464,7 @@ payload:
   - '+.adyoc.com'
   - '+.adyounger.com'
   - '+.adyuedong.com'
+  - '+.adyunyi.com'
   - '+.adzhp.cc'
   - '+.adzhp.net'
   - '+.adzhp.site'
@@ -54420,6 +54421,7 @@ payload:
   - '+.jufa.vip'
   - '+.jufaanli.com'
   - '+.jufair.com'
+  - '+.jufenba.com'
   - '+.jufeng313.com'
   - '+.jufengcap.com'
   - '+.jufengcompany.com'
@@ -84478,6 +84480,7 @@ payload:
   - '+.szydyy.com'
   - '+.szyfai.com'
   - '+.szyfdz.net'
+  - '+.szyfyy.com'
   - '+.szygcgpt.com'
   - '+.szyh.org'
   - '+.szyhja.com'
@@ -97633,6 +97636,7 @@ payload:
   - '+.xkbjm.com'
   - '+.xkcd.in'
   - '+.xkcun.com'
+  - '+.xkdaili.com'
   - '+.xkdywl.com'
   - '+.xkeirofiowef.com'
   - '+.xker.com'

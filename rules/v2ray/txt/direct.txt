@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: v2ray-geosite-txt
-# RULES: 109102
+# RULES: 109106
 0.zone
 00.net
 000.link
@@ -9463,6 +9463,7 @@ adxyun.com
 adyoc.com
 adyounger.com
 adyuedong.com
+adyunyi.com
 adzhp.cc
 adzhp.net
 adzhp.site
@@ -54419,6 +54420,7 @@ jufa-composite.com
 jufa.vip
 jufaanli.com
 jufair.com
+jufenba.com
 jufeng313.com
 jufengcap.com
 jufengcompany.com
@@ -84477,6 +84479,7 @@ szydxx.net
 szydyy.com
 szyfai.com
 szyfdz.net
+szyfyy.com
 szygcgpt.com
 szyh.org
 szyhja.com
@@ -97632,6 +97635,7 @@ xkbbtang.com
 xkbjm.com
 xkcd.in
 xkcun.com
+xkdaili.com
 xkdywl.com
 xkeirofiowef.com
 xker.com

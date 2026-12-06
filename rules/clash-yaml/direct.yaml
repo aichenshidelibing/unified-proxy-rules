@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: mihomo-classical-yaml
-# RULES: 109325
+# RULES: 109329
 payload:
   - DOMAIN-SUFFIX,0.zone
   - DOMAIN-SUFFIX,00.net
@@ -9464,6 +9464,7 @@ payload:
   - DOMAIN-SUFFIX,adyoc.com
   - DOMAIN-SUFFIX,adyounger.com
   - DOMAIN-SUFFIX,adyuedong.com
+  - DOMAIN-SUFFIX,adyunyi.com
   - DOMAIN-SUFFIX,adzhp.cc
   - DOMAIN-SUFFIX,adzhp.net
   - DOMAIN-SUFFIX,adzhp.site
@@ -54420,6 +54421,7 @@ payload:
   - DOMAIN-SUFFIX,jufa.vip
   - DOMAIN-SUFFIX,jufaanli.com
   - DOMAIN-SUFFIX,jufair.com
+  - DOMAIN-SUFFIX,jufenba.com
   - DOMAIN-SUFFIX,jufeng313.com
   - DOMAIN-SUFFIX,jufengcap.com
   - DOMAIN-SUFFIX,jufengcompany.com
@@ -84478,6 +84480,7 @@ payload:
   - DOMAIN-SUFFIX,szydyy.com
   - DOMAIN-SUFFIX,szyfai.com
   - DOMAIN-SUFFIX,szyfdz.net
+  - DOMAIN-SUFFIX,szyfyy.com
   - DOMAIN-SUFFIX,szygcgpt.com
   - DOMAIN-SUFFIX,szyh.org
   - DOMAIN-SUFFIX,szyhja.com
@@ -97633,6 +97636,7 @@ payload:
   - DOMAIN-SUFFIX,xkbjm.com
   - DOMAIN-SUFFIX,xkcd.in
   - DOMAIN-SUFFIX,xkcun.com
+  - DOMAIN-SUFFIX,xkdaili.com
   - DOMAIN-SUFFIX,xkdywl.com
   - DOMAIN-SUFFIX,xkeirofiowef.com
   - DOMAIN-SUFFIX,xker.com
