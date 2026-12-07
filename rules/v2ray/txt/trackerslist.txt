@@ -1,6 +1,6 @@
 # NAME: trackerslist
 # FORMAT: v2ray-geosite-txt
-# RULES: 119
+# RULES: 122
 full:004430.xyz
 full:1.tracker.eu.org
 full:1337.abcvg.info
@@ -36,6 +36,7 @@ full:retracker.hotplug.ru
 full:retracker01-msk-virt.corbina.net
 full:seedpeer.net
 full:stairs.lat
+full:static.nyap2p.com
 full:su-data.com
 full:t.213891.xyz
 full:t.overflow.biz
@@ -45,6 +46,8 @@ full:t2.itrus.su
 full:torrent.tracker.durukanbal.com
 full:torrentsmd.com
 full:tr.abiir.top
+full:tr.abir.ga
+full:tr.btube3.com
 full:tr.burnabyhighstar.com
 full:tr.highstar.shop
 full:tr.nyacat.pw
@@ -70,8 +73,8 @@ full:tracker.ducks.party
 full:tracker.edkj.club
 full:tracker.evergarden.uk
 full:tracker.farted.net
+full:tracker.fastpeer.top
 full:tracker.filemail.com
-full:tracker.flatuslifir.is
 full:tracker.fnix.net
 full:tracker.foreverpirates.co
 full:tracker.gcrenwp.top
@@ -100,7 +103,6 @@ full:tracker.skynetcloud.site
 full:tracker.skyts.net
 full:tracker.startwork.cv
 full:tracker.t-rb.org
-full:tracker.theoks.net
 full:tracker.torrent.eu.org
 full:tracker.torrents.observer
 full:tracker.transfur.org
@@ -117,6 +119,7 @@ full:tracker2.dler.org
 full:tracker2.itzmx.com
 full:tracker3.itzmx.com
 full:tracker4.itzmx.com
+full:tycho.sytes.net
 full:v2.iperson.xyz
 full:whybother.torrentonline.cc
 full:www.wareztorrent.com
