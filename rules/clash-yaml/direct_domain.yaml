@@ -1,6 +1,6 @@
 # NAME: direct_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 108624
+# RULES: 108631
 payload:
   - '+.0.zone'
   - '+.00.net'
@@ -8931,6 +8931,7 @@ payload:
   - '+.abcs8.com'
   - '+.abcsbank.com'
   - '+.abctime.com'
+  - '+.abctimecdn.com'
   - '+.abctougu.com'
   - '+.abcve.com'
   - '+.abcydia.com'
@@ -30501,6 +30502,7 @@ payload:
   - '+.eeskill.com'
   - '+.eeso.net'
   - '+.eestar.com'
+  - '+.eetfo.com'
   - '+.eetoday.com'
   - '+.eetop.com'
   - '+.eetrend.com'
@@ -48960,6 +48962,7 @@ payload:
   - '+.imgzy360.com'
   - '+.imhan.com'
   - '+.imhdr.com'
+  - '+.imhu.ink'
   - '+.imhuchao.com'
   - '+.imiaomeng.com'
   - '+.imibaby.net'
@@ -70295,6 +70298,7 @@ payload:
   - '+.pipuda.com'
   - '+.piqs.com'
   - '+.piscesys.com'
+  - '+.pistag.com'
   - '+.pisx.com'
   - '+.piuqiupia.com'
   - '+.pivotacp.com'
@@ -79467,6 +79471,7 @@ payload:
   - '+.shumayin.com'
   - '+.shumazhaopian.com'
   - '+.shumeipai.net'
+  - '+.shumengsomate.com'
   - '+.shumenol.com'
   - '+.shumensy.com'
   - '+.shumiao.com'
@@ -84251,6 +84256,7 @@ payload:
   - '+.tachangxing.com'
   - '+.tacool.com'
   - '+.tactan.net'
+  - '+.tadelove.com'
   - '+.tadiao365.com'
   - '+.tadsim.com'
   - '+.tadsim.net'
@@ -91479,6 +91485,7 @@ payload:
   - '+.webankwyd.com'
   - '+.webarcx.com'
   - '+.webcamx666.com'
+  - '+.webchecks.site'
   - '+.webclose-whatsapp.com'
   - '+.webetter-ad.com'
   - '+.webfalse.com'

@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: mihomo-classical-yaml
-# RULES: 108858
+# RULES: 108865
 payload:
   - DOMAIN-SUFFIX,0.zone
   - DOMAIN-SUFFIX,00.net
@@ -8931,6 +8931,7 @@ payload:
   - DOMAIN-SUFFIX,abcs8.com
   - DOMAIN-SUFFIX,abcsbank.com
   - DOMAIN-SUFFIX,abctime.com
+  - DOMAIN-SUFFIX,abctimecdn.com
   - DOMAIN-SUFFIX,abctougu.com
   - DOMAIN-SUFFIX,abcve.com
   - DOMAIN-SUFFIX,abcydia.com
@@ -30501,6 +30502,7 @@ payload:
   - DOMAIN-SUFFIX,eeskill.com
   - DOMAIN-SUFFIX,eeso.net
   - DOMAIN-SUFFIX,eestar.com
+  - DOMAIN-SUFFIX,eetfo.com
   - DOMAIN-SUFFIX,eetoday.com
   - DOMAIN-SUFFIX,eetop.com
   - DOMAIN-SUFFIX,eetrend.com
@@ -48960,6 +48962,7 @@ payload:
   - DOMAIN-SUFFIX,imgzy360.com
   - DOMAIN-SUFFIX,imhan.com
   - DOMAIN-SUFFIX,imhdr.com
+  - DOMAIN-SUFFIX,imhu.ink
   - DOMAIN-SUFFIX,imhuchao.com
   - DOMAIN-SUFFIX,imiaomeng.com
   - DOMAIN-SUFFIX,imibaby.net
@@ -70295,6 +70298,7 @@ payload:
   - DOMAIN-SUFFIX,pipuda.com
   - DOMAIN-SUFFIX,piqs.com
   - DOMAIN-SUFFIX,piscesys.com
+  - DOMAIN-SUFFIX,pistag.com
   - DOMAIN-SUFFIX,pisx.com
   - DOMAIN-SUFFIX,piuqiupia.com
   - DOMAIN-SUFFIX,pivotacp.com
@@ -79467,6 +79471,7 @@ payload:
   - DOMAIN-SUFFIX,shumayin.com
   - DOMAIN-SUFFIX,shumazhaopian.com
   - DOMAIN-SUFFIX,shumeipai.net
+  - DOMAIN-SUFFIX,shumengsomate.com
   - DOMAIN-SUFFIX,shumenol.com
   - DOMAIN-SUFFIX,shumensy.com
   - DOMAIN-SUFFIX,shumiao.com
@@ -84251,6 +84256,7 @@ payload:
   - DOMAIN-SUFFIX,tachangxing.com
   - DOMAIN-SUFFIX,tacool.com
   - DOMAIN-SUFFIX,tactan.net
+  - DOMAIN-SUFFIX,tadelove.com
   - DOMAIN-SUFFIX,tadiao365.com
   - DOMAIN-SUFFIX,tadsim.com
   - DOMAIN-SUFFIX,tadsim.net
@@ -91479,6 +91485,7 @@ payload:
   - DOMAIN-SUFFIX,webankwyd.com
   - DOMAIN-SUFFIX,webarcx.com
   - DOMAIN-SUFFIX,webcamx666.com
+  - DOMAIN-SUFFIX,webchecks.site
   - DOMAIN-SUFFIX,webclose-whatsapp.com
   - DOMAIN-SUFFIX,webetter-ad.com
   - DOMAIN-SUFFIX,webfalse.com

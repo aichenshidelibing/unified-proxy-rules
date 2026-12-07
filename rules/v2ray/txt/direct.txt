@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: v2ray-geosite-txt
-# RULES: 108635
+# RULES: 108642
 0.zone
 00.net
 000.link
@@ -8930,6 +8930,7 @@ abcpost.com.au
 abcs8.com
 abcsbank.com
 abctime.com
+abctimecdn.com
 abctougu.com
 abcve.com
 abcydia.com
@@ -30500,6 +30501,7 @@ eeqiu.com
 eeskill.com
 eeso.net
 eestar.com
+eetfo.com
 eetoday.com
 eetop.com
 eetrend.com
@@ -48959,6 +48961,7 @@ imgurl.org
 imgzy360.com
 imhan.com
 imhdr.com
+imhu.ink
 imhuchao.com
 imiaomeng.com
 imibaby.net
@@ -70294,6 +70297,7 @@ pipsemi.com
 pipuda.com
 piqs.com
 piscesys.com
+pistag.com
 pisx.com
 piuqiupia.com
 pivotacp.com
@@ -79466,6 +79470,7 @@ shumaidata.com
 shumayin.com
 shumazhaopian.com
 shumeipai.net
+shumengsomate.com
 shumenol.com
 shumensy.com
 shumiao.com
@@ -84250,6 +84255,7 @@ tabxexplorer.com
 tachangxing.com
 tacool.com
 tactan.net
+tadelove.com
 tadiao365.com
 tadsim.com
 tadsim.net
@@ -91478,6 +91484,7 @@ webankwld.com
 webankwyd.com
 webarcx.com
 webcamx666.com
+webchecks.site
 webclose-whatsapp.com
 webetter-ad.com
 webfalse.com
