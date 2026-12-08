@@ -1,6 +1,6 @@
 # NAME: direct_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 108631
+# RULES: 108632
 payload:
   - '+.0.zone'
   - '+.00.net'
@@ -85864,6 +85864,7 @@ payload:
   - '+.thunlp.org'
   - '+.thupdi.com'
   - '+.thvow.com'
+  - '+.thw8p8.com'
   - '+.thwater.com'
   - '+.thwgetsy.com'
   - '+.thwiki.cc'

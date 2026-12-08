@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: mihomo-classical-yaml
-# RULES: 108865
+# RULES: 108866
 payload:
   - DOMAIN-SUFFIX,0.zone
   - DOMAIN-SUFFIX,00.net
@@ -85864,6 +85864,7 @@ payload:
   - DOMAIN-SUFFIX,thunlp.org
   - DOMAIN-SUFFIX,thupdi.com
   - DOMAIN-SUFFIX,thvow.com
+  - DOMAIN-SUFFIX,thw8p8.com
   - DOMAIN-SUFFIX,thwater.com
   - DOMAIN-SUFFIX,thwgetsy.com
   - DOMAIN-SUFFIX,thwiki.cc

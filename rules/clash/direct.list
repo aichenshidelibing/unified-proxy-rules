@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: surge-classical-list
-# RULES: 108865
+# RULES: 108866
 DOMAIN-SUFFIX,0.zone
 DOMAIN-SUFFIX,00.net
 DOMAIN-SUFFIX,000.link
@@ -85863,6 +85863,7 @@ DOMAIN-SUFFIX,thunisoft.com
 DOMAIN-SUFFIX,thunlp.org
 DOMAIN-SUFFIX,thupdi.com
 DOMAIN-SUFFIX,thvow.com
+DOMAIN-SUFFIX,thw8p8.com
 DOMAIN-SUFFIX,thwater.com
 DOMAIN-SUFFIX,thwgetsy.com
 DOMAIN-SUFFIX,thwiki.cc

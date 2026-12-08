@@ -1,6 +1,6 @@
 # NAME: trackerslist
 # FORMAT: v2ray-geosite-txt
-# RULES: 122
+# RULES: 123
 full:004430.xyz
 full:1.tracker.eu.org
 full:1337.abcvg.info
@@ -51,7 +51,6 @@ full:tr.btube3.com
 full:tr.burnabyhighstar.com
 full:tr.highstar.shop
 full:tr.nyacat.pw
-full:tr3.ysagin.top
 full:tr4ck3r.duckdns.org
 full:track3r.site
 full:tracker-udp.gbitt.info
@@ -75,6 +74,7 @@ full:tracker.evergarden.uk
 full:tracker.farted.net
 full:tracker.fastpeer.top
 full:tracker.filemail.com
+full:tracker.flatuslifir.is
 full:tracker.fnix.net
 full:tracker.foreverpirates.co
 full:tracker.gcrenwp.top
@@ -103,6 +103,7 @@ full:tracker.skynetcloud.site
 full:tracker.skyts.net
 full:tracker.startwork.cv
 full:tracker.t-rb.org
+full:tracker.theoks.net
 full:tracker.torrent.eu.org
 full:tracker.torrents.observer
 full:tracker.transfur.org
