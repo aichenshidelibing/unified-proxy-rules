@@ -1,6 +1,6 @@
 # NAME: encrypted-dns
 # FORMAT: v2ray-geosite-txt
-# RULES: 3590
+# RULES: 3588
 003153.xyz
 0815cloud.de
 0ms.dev
@@ -537,7 +537,6 @@ archie-vps.ddns.net
 arcticstorm.ru
 area51.mywire.org
 argus1.jcconnell.com
-aridia.ru
 arm.adblocker.eu.org
 armjp.chungyu.com
 armm.duckdns.org
@@ -1566,7 +1565,6 @@ dns.rkjha.com.np
 dns.rl-analytix.de
 dns.roedel.cloud
 dns.rogpurs.com
-dns.romain.tech
 dns.ronc.ru
 dns.rotunneling.net
 dns.rubyfish.cn

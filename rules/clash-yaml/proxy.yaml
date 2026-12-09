@@ -1,6 +1,6 @@
 # NAME: proxy
 # FORMAT: mihomo-classical-yaml
-# RULES: 26590
+# RULES: 26597
 payload:
   - DOMAIN-SUFFIX,000webhost.com
   - DOMAIN-SUFFIX,01.org
@@ -19140,6 +19140,8 @@ payload:
   - DOMAIN-SUFFIX,qwant.de
   - DOMAIN-SUFFIX,qwant.fr
   - DOMAIN-SUFFIX,qwant.it
+  - DOMAIN-SUFFIX,qwen.ai
+  - DOMAIN-SUFFIX,qwenlm.ai
   - DOMAIN-SUFFIX,qysg.cc
   - DOMAIN-SUFFIX,qysg7.buzz
   - DOMAIN-SUFFIX,qysg8.buzz
@@ -26429,8 +26431,13 @@ payload:
   - DOMAIN,rsshub.umzzz.com
   - DOMAIN,rsshub.woodland.cafe
   - DOMAIN,rsshub2.asailor.org
+  - DOMAIN,stdtime.gov.hk
   - DOMAIN,straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
   - DOMAIN,supercell.helpshift.com
+  - DOMAIN,time.chu.nrc.ca
+  - DOMAIN,time.hko.hk
+  - DOMAIN,time.smg.gov.mo
+  - DOMAIN,time.ufe.cz
   - DOMAIN,ut1-time.colorado.edu
   - DOMAIN,utcnist.colorado.edu
   - DOMAIN,utcnist2.colorado.edu

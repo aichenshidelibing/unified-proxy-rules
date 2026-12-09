@@ -1,6 +1,6 @@
 # NAME: proxy
 # FORMAT: v2ray-geosite-txt
-# RULES: 26589
+# RULES: 26596
 000webhost.com
 01.org
 02weqj32.com
@@ -19139,6 +19139,8 @@ qwant.com
 qwant.de
 qwant.fr
 qwant.it
+qwen.ai
+qwenlm.ai
 qysg.cc
 qysg7.buzz
 qysg8.buzz
@@ -26428,8 +26430,13 @@ full:rsshub.rssforever.com
 full:rsshub.umzzz.com
 full:rsshub.woodland.cafe
 full:rsshub2.asailor.org
+full:stdtime.gov.hk
 full:straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
 full:supercell.helpshift.com
+full:time.chu.nrc.ca
+full:time.hko.hk
+full:time.smg.gov.mo
+full:time.ufe.cz
 full:ut1-time.colorado.edu
 full:utcnist.colorado.edu
 full:utcnist2.colorado.edu

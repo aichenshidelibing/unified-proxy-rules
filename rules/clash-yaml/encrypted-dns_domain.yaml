@@ -1,6 +1,6 @@
 # NAME: encrypted-dns_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 3590
+# RULES: 3588
 payload:
   - '+.003153.xyz'
   - '+.0815cloud.de'
@@ -538,7 +538,6 @@ payload:
   - '+.arcticstorm.ru'
   - '+.area51.mywire.org'
   - '+.argus1.jcconnell.com'
-  - '+.aridia.ru'
   - '+.arm.adblocker.eu.org'
   - '+.armjp.chungyu.com'
   - '+.armm.duckdns.org'
@@ -1567,7 +1566,6 @@ payload:
   - '+.dns.rl-analytix.de'
   - '+.dns.roedel.cloud'
   - '+.dns.rogpurs.com'
-  - '+.dns.romain.tech'
   - '+.dns.ronc.ru'
   - '+.dns.rotunneling.net'
   - '+.dns.rubyfish.cn'
