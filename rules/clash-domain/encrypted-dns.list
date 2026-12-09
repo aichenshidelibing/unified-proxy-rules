@@ -1,6 +1,6 @@
 # NAME: encrypted-dns
 # FORMAT: mihomo-domain-text
-# RULES: 3618
+# RULES: 3590
 +.003153.xyz
 +.0815cloud.de
 +.0ms.dev
@@ -44,7 +44,6 @@
 +.3dns.eu
 +.3jjxxl.tech
 +.45-33-113-218.ip.linodeusercontent.com
-+.45.32.17.58.vultrusercontent.com
 +.51576162.ru
 +.5g.o0o.re
 +.6301s.dangkiem.com
@@ -139,7 +138,6 @@
 +.adg.khon.dev
 +.adg.lintasjrg.xyz
 +.adg.proprietarypenguin.com
-+.adg.rokh.biz
 +.adg.rueiliu.space
 +.adg.spacework.com.mx
 +.adg.tshost.no
@@ -185,7 +183,6 @@
 +.adguard.baltes.info
 +.adguard.beliefanx.cn
 +.adguard.bitteeinbyte.de
-+.adguard.blogssl.com
 +.adguard.bonis.de
 +.adguard.bonsirven.eu
 +.adguard.boykevanvugt.nl
@@ -225,7 +222,6 @@
 +.adguard.frece.de
 +.adguard.gambini.org
 +.adguard.gattow.com
-+.adguard.gbrossi.com.br
 +.adguard.ghkyzz.us
 +.adguard.glbd.fr
 +.adguard.gonzcid.com
@@ -243,7 +239,6 @@
 +.adguard.infrapod.nl
 +.adguard.itclogic.cloud
 +.adguard.jaydub.cloud
-+.adguard.jfchenier.ca
 +.adguard.jodatacenter.com
 +.adguard.jvpatel.com
 +.adguard.k-likhachev.ru
@@ -274,7 +269,6 @@
 +.adguard.niko-sem.com
 +.adguard.nocnik.org
 +.adguard.nostaloogia.ir
-+.adguard.npglocal.com
 +.adguard.odysseusnetwork.com
 +.adguard.ohmhv57.org
 +.adguard.onlyfriends.info
@@ -458,7 +452,6 @@
 +.agh.mihanentalpo.me
 +.agh.nonocan.com
 +.agh.printk.info
-+.agh.srv.tenete.net
 +.agh.techsakh.ru
 +.agh.workfordemo.co.in
 +.agh.xinfeng16m.top
@@ -689,7 +682,6 @@
 +.cloudflare-gateway.com
 +.cloudflaredns.com
 +.cloudflareresolve.com
-+.cloudflares.ddns.net
 +.cloudns.bosco.ovh
 +.cloudsrv.charitosnet.de
 +.cluster-0.gac.edu
@@ -1012,7 +1004,6 @@
 +.dns.cloud.ionutl.ro
 +.dns.cloudfiction.eu
 +.dns.cloudflare.com
-+.dns.cloudseriousshit.com
 +.dns.cloudtrust.solutions
 +.dns.cmrg.net
 +.dns.codarbyte.de
@@ -1033,7 +1024,6 @@
 +.dns.csa-rz.de
 +.dns.csaonline.de
 +.dns.csswg.org
-+.dns.cwlys.com
 +.dns.cybertonic.tech
 +.dns.cynthialabs.net
 +.dns.d365.in
@@ -1077,7 +1067,6 @@
 +.dns.dns.asovarenko.ru
 +.dns.dns.tbnk.ca
 +.dns.dnshome.de
-+.dns.dnsoverhttps.net
 +.dns.dnswarden.com
 +.dns.dobre.pt
 +.dns.doserver.top
@@ -1354,7 +1343,6 @@
 +.dns.liaozuheng.asia
 +.dns.liberador.net
 +.dns.libost.xyz
-+.dns.lihj.me
 +.dns.lildinosaur.com
 +.dns.lilith.cloud
 +.dns.limitlessas.no
@@ -1423,7 +1411,6 @@
 +.dns.moraes.tech
 +.dns.moraru.net
 +.dns.motazhakim.com
-+.dns.mrkaran.dev
 +.dns.mstolik.org
 +.dns.msxnet.ru
 +.dns.mtoo.vip
@@ -1438,7 +1425,6 @@
 +.dns.mydas.online
 +.dns.myhomeassistant.ru
 +.dns.myhomezoo.com
-+.dns.mymachinepanda.online
 +.dns.mytest.cc
 +.dns.mzjtechnology.com
 +.dns.mzrme.cn
@@ -1478,7 +1464,6 @@
 +.dns.ntr.lol
 +.dns.nubecita.biz
 +.dns.nullgate.net
-+.dns.nullrecon.com
 +.dns.numerus.com
 +.dns.nxsyspro.com
 +.dns.nzxti5.co.uk
@@ -1587,7 +1572,6 @@
 +.dns.rubyfish.cn
 +.dns.rusmila.top
 +.dns.safesurfer.co.nz
-+.dns.safko.eu
 +.dns.sainternet.xyz
 +.dns.sales-kbr.online
 +.dns.saneaki.com
@@ -1700,7 +1684,6 @@
 +.dns.tooizi.eu
 +.dns.tracker.ink
 +.dns.truong.fi
-+.dns.trust404.win
 +.dns.tryk.app
 +.dns.tuankhaiit.com
 +.dns.tuna.tsinghua.edu.cn
@@ -1714,7 +1697,6 @@
 +.dns.unknown-universe.co.uk
 +.dns.unpak.ac.id
 +.dns.unx.io
-+.dns.uplenk.com
 +.dns.us-ashburn-1.oraclecloud.com
 +.dns.us-phoenix-1.oraclecloud.com
 +.dns.usualposts.xyz
@@ -1913,6 +1895,7 @@
 +.dnscdn.bai0012.com
 +.dnscloud.pp.ua
 +.dnsdoh.art
++.dnsenc.com
 +.dnses.alekberg.net
 +.dnsforfamily.com
 +.dnsforge.de
@@ -2020,7 +2003,6 @@
 +.doh.dnscrypt.uk
 +.doh.dnswarden.com
 +.doh.domreg.lt
-+.doh.e7.work
 +.doh.eastas.pi-dns.com
 +.doh.eastau.pi-dns.com
 +.doh.eastus.pi-dns.com
@@ -2050,7 +2032,6 @@
 +.doh.kekew.info
 +.doh.kekew.racing
 +.doh.kidzonet.io
-+.doh.killtw.im
 +.doh.koduarve.ee
 +.doh.kooman.org
 +.doh.kosein.dev
@@ -2297,7 +2278,6 @@
 +.gailhermes.duckdns.org
 +.galileo.math.unipd.it
 +.gamdns.duckdns.org
-+.gammesfeld.eu
 +.gatepro.duckdns.org
 +.gateway.fomichev.cloud
 +.gb-cov-w-f-1.nashkan.net
@@ -2435,7 +2415,6 @@
 +.homeguard.sleziona.org
 +.homejerem.duckdns.org
 +.homelab.terabit.net.id
-+.homenet.telecomitalia.it
 +.homita.id.vn
 +.hope.wozcom.ru
 +.horus-team.com
@@ -2785,8 +2764,6 @@
 +.nas-fusion.loisy.it
 +.nas-scheiben34.myasustor.com
 +.nas.delage.li
-+.nas.embraced.co
-+.nas.guyifei.cn
 +.nas.patrick-antoine.fr
 +.nas.stefanoperna.it
 +.nas1403.duckdns.org
@@ -2918,7 +2895,6 @@
 +.opennic.i2pd.xyz
 +.opennic1.eth-services.de
 +.opennic2.i2pd.xyz
-+.oracle.q66z.com
 +.oracle001.330k.biz
 +.oraclejp01.zerotorez.com
 +.oraclejp2.chungyu.com
@@ -2972,7 +2948,6 @@
 +.performance.gosami.xyz
 +.pers-dns.com
 +.personal-proj-by-me.eu
-+.petinom.online
 +.phantom3c.net
 +.philqoo.com
 +.phonedns.dr3ff1c13nt.com
@@ -3282,7 +3257,6 @@
 +.syd.adfilter.net
 +.syd.core.access.zznet.fun
 +.syd02.dnscry.pt
-+.sync.rokian.net
 +.sysdev4.duckdns.org
 +.szyrzyk.pl
 +.t2c.240130034.xyz
@@ -3341,7 +3315,6 @@
 +.tpe01.dnscry.pt
 +.tr-ist-w-p-2.nashkan.net
 +.tr.league1.xyz
-+.tran.net.vn
 +.travis90x.ddns.net
 +.trf01.dnscry.pt
 +.tri-dns.net
@@ -3546,7 +3519,6 @@
 +.xkit.eu.org
 +.xlmhzs.com
 +.xm.ln7371.top
-+.xn--80aecoigf4aatn.xn--p1ai
 +.xn--durhre-yxa.de
 +.xpen.ns01.info
 +.xray.krnl.eu
