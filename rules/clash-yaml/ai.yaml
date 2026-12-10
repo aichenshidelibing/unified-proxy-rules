@@ -1,6 +1,6 @@
 # NAME: ai
 # FORMAT: mihomo-domain-yaml
-# RULES: 217
+# RULES: 219
 payload:
   - '+.agentclientprotocol.com'
   - '+.ai.meta.com'
@@ -169,6 +169,8 @@ payload:
   - '+.pplx.ai'
   - '+.proactivebackend-pa.googleapis.com'
   - '+.qoder.com'
+  - '+.qwen.ai'
+  - '+.qwenlm.ai'
   - '+.robinfrontend-pa.googleapis.com'
   - '+.searchgpt.com'
   - '+.sider.ai'

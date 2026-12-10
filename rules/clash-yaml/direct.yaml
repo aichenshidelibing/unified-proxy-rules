@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: mihomo-classical-yaml
-# RULES: 108015
+# RULES: 108019
 payload:
   - DOMAIN-SUFFIX,0.zone
   - DOMAIN-SUFFIX,00.net
@@ -33171,6 +33171,7 @@ payload:
   - DOMAIN-SUFFIX,fosunmetal.com
   - DOMAIN-SUFFIX,fosunpharma.com
   - DOMAIN-SUFFIX,fosunwanbang.com
+  - DOMAIN-SUFFIX,fosunxcz.com
   - DOMAIN-SUFFIX,fotile.com
   - DOMAIN-SUFFIX,fotileglobal.com
   - DOMAIN-SUFFIX,fotilestyle.com
@@ -36698,6 +36699,7 @@ payload:
   - DOMAIN-SUFFIX,gotozhuan.com
   - DOMAIN-SUFFIX,gotran.com
   - DOMAIN-SUFFIX,gotvg.com
+  - DOMAIN-SUFFIX,gou.fan
   - DOMAIN-SUFFIX,goubrand.com
   - DOMAIN-SUFFIX,gouchezj.com
   - DOMAIN-SUFFIX,goufang.com
@@ -72272,6 +72274,7 @@ payload:
   - DOMAIN-SUFFIX,qqywf.com
   - DOMAIN-SUFFIX,qqyy.com
   - DOMAIN-SUFFIX,qqzby.net
+  - DOMAIN-SUFFIX,qqzeng.com
   - DOMAIN-SUFFIX,qqzhi.com
   - DOMAIN-SUFFIX,qqzi.net
   - DOMAIN-SUFFIX,qqzimu.com
@@ -81975,6 +81978,7 @@ payload:
   - DOMAIN-SUFFIX,sveir.xyz
   - DOMAIN-SUFFIX,svell.net
   - DOMAIN-SUFFIX,svenhetin.com
+  - DOMAIN-SUFFIX,svenson.vip
   - DOMAIN-SUFFIX,svfrrg.com
   - DOMAIN-SUFFIX,svgoptronics.com
   - DOMAIN-SUFFIX,svimeng.com

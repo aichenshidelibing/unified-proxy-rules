@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: v2ray-geosite-txt
-# RULES: 107792
+# RULES: 107796
 0.zone
 00.net
 000.link
@@ -33170,6 +33170,7 @@ fosunholiday.com
 fosunmetal.com
 fosunpharma.com
 fosunwanbang.com
+fosunxcz.com
 fotile.com
 fotileglobal.com
 fotilestyle.com
@@ -36697,6 +36698,7 @@ gotoubi.com
 gotozhuan.com
 gotran.com
 gotvg.com
+gou.fan
 goubrand.com
 gouchezj.com
 goufang.com
@@ -72271,6 +72273,7 @@ qqyouju.com
 qqywf.com
 qqyy.com
 qqzby.net
+qqzeng.com
 qqzhi.com
 qqzi.net
 qqzimu.com
@@ -81974,6 +81977,7 @@ sve.cc
 sveir.xyz
 svell.net
 svenhetin.com
+svenson.vip
 svfrrg.com
 svgoptronics.com
 svimeng.com

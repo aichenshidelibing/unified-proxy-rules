@@ -1,6 +1,6 @@
 # NAME: proxy
 # FORMAT: v2ray-geosite-txt
-# RULES: 26596
+# RULES: 26591
 000webhost.com
 01.org
 02weqj32.com
@@ -16940,7 +16940,6 @@ ntp.se
 ntp.t.ring.gr.jp
 ntp.tohoku.ac.jp
 ntp.tut.ac.jp
-ntp.ufe.cz
 ntp0.ring.gr.jp
 ntp1.jst.mfeed.ad.jp
 ntp1.plala.or.jp
@@ -22334,7 +22333,6 @@ timdir.com
 time-messenger.ru
 time.com
 time.gov
-time.nrc.ca
 timefxapp.com
 timelinestoryteller.com
 timerbank.ru
@@ -26395,8 +26393,8 @@ full:live-patreon-marketing.pantheonsite.io
 full:medone-education.thieme.com
 full:muse.jhu.edu
 full:nbbb1bb7.pmhcjk.com
-full:ntp-c.colorado.edu
 full:ntp.time.nl
+full:ntp.ufe.cz
 full:ntp0.ntp-servers.net
 full:ntp1.ntp-servers.net
 full:ntp1.time.nl
@@ -26435,12 +26433,9 @@ full:straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
 full:supercell.helpshift.com
 full:time.chu.nrc.ca
 full:time.hko.hk
+full:time.nrc.ca
 full:time.smg.gov.mo
 full:time.ufe.cz
-full:ut1-time.colorado.edu
-full:utcnist.colorado.edu
-full:utcnist2.colorado.edu
-full:utcnist3.colorado.edu
 full:vsmarketplacebadge.apphb.com
 full:widgets.stripst.com
 full:wrds-www.wharton.upenn.edu

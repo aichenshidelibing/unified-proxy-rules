@@ -1,6 +1,6 @@
 # NAME: cn-lite
 # FORMAT: v2ray-geosite-txt
-# RULES: 6908
+# RULES: 6907
 00cdn.com
 0123456789.com
 0379home.com
@@ -4410,6 +4410,7 @@ qingsongchou.com
 qingstor.com
 qingting.fm
 qingtingai.net
+qingtingfm.com
 qingtingtrip.com
 qingzhouip.com
 qiniu.com
@@ -4476,8 +4477,6 @@ qwdjapp.com
 qweather.com
 qweather.net
 qweatherapi.com
-qwen.ai
-qwenlm.ai
 qy.net
 qyer.com
 qyerstatic.com

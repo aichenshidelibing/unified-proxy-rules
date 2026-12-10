@@ -1,6 +1,6 @@
 # NAME: direct_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 107781
+# RULES: 107785
 payload:
   - '+.0.zone'
   - '+.00.net'
@@ -33171,6 +33171,7 @@ payload:
   - '+.fosunmetal.com'
   - '+.fosunpharma.com'
   - '+.fosunwanbang.com'
+  - '+.fosunxcz.com'
   - '+.fotile.com'
   - '+.fotileglobal.com'
   - '+.fotilestyle.com'
@@ -36698,6 +36699,7 @@ payload:
   - '+.gotozhuan.com'
   - '+.gotran.com'
   - '+.gotvg.com'
+  - '+.gou.fan'
   - '+.goubrand.com'
   - '+.gouchezj.com'
   - '+.goufang.com'
@@ -72272,6 +72274,7 @@ payload:
   - '+.qqywf.com'
   - '+.qqyy.com'
   - '+.qqzby.net'
+  - '+.qqzeng.com'
   - '+.qqzhi.com'
   - '+.qqzi.net'
   - '+.qqzimu.com'
@@ -81975,6 +81978,7 @@ payload:
   - '+.sveir.xyz'
   - '+.svell.net'
   - '+.svenhetin.com'
+  - '+.svenson.vip'
   - '+.svfrrg.com'
   - '+.svgoptronics.com'
   - '+.svimeng.com'

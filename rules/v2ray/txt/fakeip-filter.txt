@@ -1,6 +1,6 @@
 # NAME: fakeip-filter
 # FORMAT: v2ray-geosite-txt
-# RULES: 557
+# RULES: 554
 126.net
 3gppnetwork.org
 ats1.e-timing.ne.jp
@@ -56,7 +56,6 @@ ntp.se
 ntp.t.ring.gr.jp
 ntp.tohoku.ac.jp
 ntp.tut.ac.jp
-ntp.ufe.cz
 ntp0.ring.gr.jp
 ntp1.jst.mfeed.ad.jp
 ntp1.plala.or.jp
@@ -83,7 +82,6 @@ srv.nintendo.net
 steamcontent.com
 test
 time.edu.cn
-time.nrc.ca
 uu.163.com
 wargaming.net
 wggames.cn
@@ -114,14 +112,11 @@ full:mobileoc.music.tc.qq.com
 full:music.taihe.com
 full:musicapi.taihe.com
 full:na.b.g-tun.com
-full:ntp-b.nist.gov
-full:ntp-c.colorado.edu
-full:ntp-d.nist.gov
-full:ntp-wwv.nist.gov
 full:ntp.aliyun.com
 full:ntp.tencent.com
 full:ntp.time.nl
 full:ntp.ubuntu.com
+full:ntp.ufe.cz
 full:ntp0.ntp-servers.net
 full:ntp1.aliyun.com
 full:ntp1.ntp-servers.net
@@ -158,6 +153,7 @@ full:shark007.net
 full:songsearch.kugou.com
 full:static.adtidy.org
 full:staticauth.openrelay.metered.ca
+full:stdtime.gov.hk
 full:streamoc.music.tc.qq.com
 full:stun.12connect.com
 full:stun.12voip.com
@@ -533,12 +529,17 @@ full:time.amazonaws.cn
 full:time.apple.com
 full:time.asia.apple.com
 full:time.aws.com
+full:time.chu.nrc.ca
 full:time.cloudflare.com
 full:time.euro.apple.com
 full:time.facebook.com
 full:time.google.com
+full:time.hko.hk
 full:time.izatcloud.net
 full:time.nist.gov
+full:time.nrc.ca
+full:time.smg.gov.mo
+full:time.ufe.cz
 full:time.windows.com
 full:time.xtracloud.net
 full:time1.facebook.com
@@ -551,10 +552,6 @@ full:time4.facebook.com
 full:time4.google.com
 full:time5.facebook.com
 full:trackercdn.kugou.com
-full:ut1-time.colorado.edu
 full:ut1-wwv.nist.gov
-full:utcnist.colorado.edu
-full:utcnist2.colorado.edu
-full:utcnist3.colorado.edu
 full:xnotify.xboxlive.com
 full:xtratime.qcomgeo2.com

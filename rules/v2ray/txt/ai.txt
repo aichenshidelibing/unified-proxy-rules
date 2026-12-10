@@ -1,6 +1,6 @@
 # NAME: ai
 # FORMAT: v2ray-geosite-txt
-# RULES: 217
+# RULES: 219
 agentclientprotocol.com
 ai.meta.com
 ai.studio
@@ -168,6 +168,8 @@ poecdn.net
 pplx.ai
 proactivebackend-pa.googleapis.com
 qoder.com
+qwen.ai
+qwenlm.ai
 robinfrontend-pa.googleapis.com
 searchgpt.com
 sider.ai

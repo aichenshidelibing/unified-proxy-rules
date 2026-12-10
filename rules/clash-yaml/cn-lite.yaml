@@ -1,6 +1,6 @@
 # NAME: cn-lite
 # FORMAT: mihomo-domain-yaml
-# RULES: 6908
+# RULES: 6907
 payload:
   - '+.00cdn.com'
   - '+.0123456789.com'
@@ -4411,6 +4411,7 @@ payload:
   - '+.qingstor.com'
   - '+.qingting.fm'
   - '+.qingtingai.net'
+  - '+.qingtingfm.com'
   - '+.qingtingtrip.com'
   - '+.qingzhouip.com'
   - '+.qiniu.com'
@@ -4477,8 +4478,6 @@ payload:
   - '+.qweather.com'
   - '+.qweather.net'
   - '+.qweatherapi.com'
-  - '+.qwen.ai'
-  - '+.qwenlm.ai'
   - '+.qy.net'
   - '+.qyer.com'
   - '+.qyerstatic.com'
