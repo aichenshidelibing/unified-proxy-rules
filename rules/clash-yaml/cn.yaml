@@ -1,6 +1,6 @@
 # NAME: cn
 # FORMAT: mihomo-domain-yaml
-# RULES: 108865
+# RULES: 108867
 payload:
   - '+.0.zone'
   - '+.00.net'
@@ -27542,6 +27542,7 @@ payload:
   - '+.discuzfans.net'
   - '+.discuzlab.com'
   - '+.disenjn.com'
+  - '+.dishang.com'
   - '+.dishen.com'
   - '+.dishu3.com'
   - '+.dishuge.com'
@@ -57079,6 +57080,7 @@ payload:
   - '+.laizi.net'
   - '+.lajoson.com'
   - '+.lakala.com'
+  - '+.lakecn.com'
   - '+.lalaba.com'
   - '+.lalavision.com'
   - '+.lalawaimai.com'

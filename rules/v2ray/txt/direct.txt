@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: v2ray-geosite-txt
-# RULES: 107796
+# RULES: 107798
 0.zone
 00.net
 000.link
@@ -27281,6 +27281,7 @@ discuz.vip
 discuzfans.net
 discuzlab.com
 disenjn.com
+dishang.com
 dishen.com
 dishu3.com
 dishuge.com
@@ -56662,6 +56663,7 @@ laizhoujob.com
 laizi.net
 lajoson.com
 lakala.com
+lakecn.com
 lalaba.com
 lalavision.com
 lalawaimai.com

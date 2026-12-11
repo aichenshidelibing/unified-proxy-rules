@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: surge-classical-list
-# RULES: 108019
+# RULES: 108021
 DOMAIN-SUFFIX,0.zone
 DOMAIN-SUFFIX,00.net
 DOMAIN-SUFFIX,000.link
@@ -27281,6 +27281,7 @@ DOMAIN-SUFFIX,discuz.vip
 DOMAIN-SUFFIX,discuzfans.net
 DOMAIN-SUFFIX,discuzlab.com
 DOMAIN-SUFFIX,disenjn.com
+DOMAIN-SUFFIX,dishang.com
 DOMAIN-SUFFIX,dishen.com
 DOMAIN-SUFFIX,dishu3.com
 DOMAIN-SUFFIX,dishuge.com
@@ -56662,6 +56663,7 @@ DOMAIN-SUFFIX,laizhoujob.com
 DOMAIN-SUFFIX,laizi.net
 DOMAIN-SUFFIX,lajoson.com
 DOMAIN-SUFFIX,lakala.com
+DOMAIN-SUFFIX,lakecn.com
 DOMAIN-SUFFIX,lalaba.com
 DOMAIN-SUFFIX,lalavision.com
 DOMAIN-SUFFIX,lalawaimai.com
