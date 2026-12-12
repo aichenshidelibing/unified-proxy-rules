@@ -1,6 +1,6 @@
 # NAME: proxy
 # FORMAT: v2ray-geosite-txt
-# RULES: 26591
+# RULES: 26592
 000webhost.com
 01.org
 02weqj32.com
@@ -4689,6 +4689,7 @@ buycheapbeatsbydreshop.com
 buycheapbeatsdreuk.com
 buydrdrebeatbox.com
 buyfast-paysmart.net
+buygpt.pro
 buyingfacebooklikes.com
 buyitnow.com
 buyitnow.net

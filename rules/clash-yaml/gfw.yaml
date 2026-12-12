@@ -1,6 +1,6 @@
 # NAME: gfw
 # FORMAT: mihomo-domain-yaml
-# RULES: 4471
+# RULES: 4473
 payload:
   - '+.000webhost.com'
   - '+.0rz.tw'
@@ -613,6 +613,7 @@ payload:
   - '+.businessinsider.com'
   - '+.businesstoday.com.tw'
   - '+.busu.org'
+  - '+.buygpt.pro'
   - '+.buzzorange.com'
   - '+.buzzsprout.com'
   - '+.bvpn.com'
@@ -852,6 +853,7 @@ payload:
   - '+.codeskulptor.org'
   - '+.cofacts.tw'
   - '+.coffeemanga.to'
+  - '+.cohere.com'
   - '+.coinbase.com'
   - '+.coinbene.com'
   - '+.coinex.com'

@@ -1,6 +1,6 @@
 # NAME: proxy
 # FORMAT: mihomo-classical-yaml
-# RULES: 26592
+# RULES: 26593
 payload:
   - DOMAIN-SUFFIX,000webhost.com
   - DOMAIN-SUFFIX,01.org
@@ -4690,6 +4690,7 @@ payload:
   - DOMAIN-SUFFIX,buycheapbeatsdreuk.com
   - DOMAIN-SUFFIX,buydrdrebeatbox.com
   - DOMAIN-SUFFIX,buyfast-paysmart.net
+  - DOMAIN-SUFFIX,buygpt.pro
   - DOMAIN-SUFFIX,buyingfacebooklikes.com
   - DOMAIN-SUFFIX,buyitnow.com
   - DOMAIN-SUFFIX,buyitnow.net

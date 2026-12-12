@@ -1,6 +1,6 @@
 # NAME: proxy_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 26440
+# RULES: 26441
 payload:
   - '+.000webhost.com'
   - '+.01.org'
@@ -4690,6 +4690,7 @@ payload:
   - '+.buycheapbeatsdreuk.com'
   - '+.buydrdrebeatbox.com'
   - '+.buyfast-paysmart.net'
+  - '+.buygpt.pro'
   - '+.buyingfacebooklikes.com'
   - '+.buyitnow.com'
   - '+.buyitnow.net'

@@ -1,6 +1,6 @@
 # NAME: cn
 # FORMAT: mihomo-domain-yaml
-# RULES: 108867
+# RULES: 108870
 payload:
   - '+.0.zone'
   - '+.00.net'
@@ -15342,6 +15342,7 @@ payload:
   - '+.bjxzlou.com'
   - '+.bjyah.com'
   - '+.bjyald.com'
+  - '+.bjybzjx.com'
   - '+.bjyc.online'
   - '+.bjycwa.com'
   - '+.bjycxh.com'
@@ -15603,6 +15604,7 @@ payload:
   - '+.bluetowngroup.com'
   - '+.bluetrum.com'
   - '+.bluewhaleremote.com'
+  - '+.blueyeeeee.xyz'
   - '+.bluezz.net'
   - '+.blurdev.com'
   - '+.blwire.com'
@@ -83826,6 +83828,7 @@ payload:
   - '+.sztalent.org'
   - '+.sztanzo.com'
   - '+.sztara.com'
+  - '+.sztbkj.com'
   - '+.sztc.com'
   - '+.sztd123.com'
   - '+.szte.com'
