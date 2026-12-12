@@ -1,6 +1,6 @@
 # NAME: proxy
 # FORMAT: mihomo-classical-yaml
-# RULES: 26593
+# RULES: 26594
 payload:
   - DOMAIN-SUFFIX,000webhost.com
   - DOMAIN-SUFFIX,01.org
@@ -19141,6 +19141,7 @@ payload:
   - DOMAIN-SUFFIX,qwant.fr
   - DOMAIN-SUFFIX,qwant.it
   - DOMAIN-SUFFIX,qwen.ai
+  - DOMAIN-SUFFIX,qwen.com
   - DOMAIN-SUFFIX,qwenlm.ai
   - DOMAIN-SUFFIX,qysg.cc
   - DOMAIN-SUFFIX,qysg7.buzz

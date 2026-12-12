@@ -1,6 +1,6 @@
 # NAME: encrypted-dns_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 3593
+# RULES: 3592
 payload:
   - '+.003153.xyz'
   - '+.0815cloud.de'
@@ -709,7 +709,6 @@ payload:
   - '+.cryptostorm.is'
   - '+.cryptroute.com'
   - '+.cube.neubsi.at'
-  - '+.cubedns.com'
   - '+.curser.dev'
   - '+.cvt-ic-us-adns-001.clearviewtechnology.net'
   - '+.cvt01.dnscry.pt'

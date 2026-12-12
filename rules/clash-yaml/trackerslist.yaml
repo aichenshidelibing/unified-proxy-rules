@@ -1,6 +1,6 @@
 # NAME: trackerslist
 # FORMAT: mihomo-domain-yaml
-# RULES: 123
+# RULES: 119
 payload:
   - '004430.xyz'
   - '1.tracker.eu.org'
@@ -19,7 +19,6 @@ payload:
   - 'hidden.torrentonline.cc'
   - 'ht.therarbg.to'
   - 'ipv4announce.sktorrent.eu'
-  - 'ipv6.govt.hu'
   - 'kolankoalastree.newtrackon.co.nz'
   - 'mail.segso.net'
   - 'martin-gebhardt.eu'
@@ -52,6 +51,7 @@ payload:
   - 'tr.burnabyhighstar.com'
   - 'tr.highstar.shop'
   - 'tr.nyacat.pw'
+  - 'tr3.ysagin.top'
   - 'tr4ck3r.duckdns.org'
   - 'track3r.site'
   - 'tracker-udp.gbitt.info'
@@ -71,10 +71,8 @@ payload:
   - 'tracker.ducks.party'
   - 'tracker.edkj.club'
   - 'tracker.evergarden.uk'
-  - 'tracker.farted.net'
   - 'tracker.fastpeer.top'
   - 'tracker.filemail.com'
-  - 'tracker.flatuslifir.is'
   - 'tracker.fnix.net'
   - 'tracker.foreverpirates.co'
   - 'tracker.gcrenwp.top'
@@ -83,7 +81,6 @@ payload:
   - 'tracker.internetwarriors.net'
   - 'tracker.ixuexi.click'
   - 'tracker.jdx3.org'
-  - 'tracker.k.vu'
   - 'tracker.kuroy.me'
   - 'tracker.mywaifu.best'
   - 'tracker.nekomi.cn'
@@ -123,5 +120,4 @@ payload:
   - 'tycho.sytes.net'
   - 'v2.iperson.xyz'
   - 'whybother.torrentonline.cc'
-  - 'www.all4nothin.net'
   - 'www.wareztorrent.com'

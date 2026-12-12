@@ -1,6 +1,6 @@
 # NAME: ai
 # FORMAT: v2ray-geosite-txt
-# RULES: 219
+# RULES: 227
 agentclientprotocol.com
 ai.meta.com
 ai.studio
@@ -14,6 +14,7 @@ anthropic.com
 anthropic.team
 antigravity-unleash.goog
 antigravity.google
+antigravity.google.com
 antspace.dev
 anythingllm.com
 arena.ai
@@ -169,6 +170,7 @@ pplx.ai
 proactivebackend-pa.googleapis.com
 qoder.com
 qwen.ai
+qwen.com
 qwenlm.ai
 robinfrontend-pa.googleapis.com
 searchgpt.com
@@ -192,10 +194,15 @@ youmind.ai
 youmind.com
 youmind.site
 full:ai.google.dev
+full:aicode.clients.google.com
+full:aicode.clients6.google.com
+full:alkalicore-pa.clients.google.com
 full:alkalicore-pa.clients6.google.com
+full:alkalimakersuite-pa.clients.google.com
 full:alkalimakersuite-pa.clients6.google.com
 full:antigravity-pa.googleapis.com
 full:antigravity.googleapis.com
+full:antigravity.static.usercontent.goog
 full:appsgenaiserver-pa.clients.google.com
 full:appsgenaiserver-pa.clients6.google.com
 full:appsgenaiserver-pa.googleapis.com
@@ -219,4 +226,5 @@ full:pplx-res.cloudinary.com
 full:production-copilot-host-westus.webpubsub.azure.com
 full:production-openaicom-storage.azureedge.net
 full:servd-anthropic-website.b-cdn.net
+full:webchannel-alkalimakersuite-pa.clients.google.com
 full:webchannel-alkalimakersuite-pa.clients6.google.com

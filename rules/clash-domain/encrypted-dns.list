@@ -1,6 +1,6 @@
 # NAME: encrypted-dns
 # FORMAT: mihomo-domain-text
-# RULES: 3593
+# RULES: 3592
 +.003153.xyz
 +.0815cloud.de
 +.0ms.dev
@@ -708,7 +708,6 @@
 +.cryptostorm.is
 +.cryptroute.com
 +.cube.neubsi.at
-+.cubedns.com
 +.curser.dev
 +.cvt-ic-us-adns-001.clearviewtechnology.net
 +.cvt01.dnscry.pt

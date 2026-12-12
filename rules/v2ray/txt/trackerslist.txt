@@ -1,6 +1,6 @@
 # NAME: trackerslist
 # FORMAT: v2ray-geosite-txt
-# RULES: 123
+# RULES: 119
 full:004430.xyz
 full:1.tracker.eu.org
 full:1337.abcvg.info
@@ -18,7 +18,6 @@ full:explodie.org
 full:hidden.torrentonline.cc
 full:ht.therarbg.to
 full:ipv4announce.sktorrent.eu
-full:ipv6.govt.hu
 full:kolankoalastree.newtrackon.co.nz
 full:mail.segso.net
 full:martin-gebhardt.eu
@@ -51,6 +50,7 @@ full:tr.btube3.com
 full:tr.burnabyhighstar.com
 full:tr.highstar.shop
 full:tr.nyacat.pw
+full:tr3.ysagin.top
 full:tr4ck3r.duckdns.org
 full:track3r.site
 full:tracker-udp.gbitt.info
@@ -70,10 +70,8 @@ full:tracker.dler.org
 full:tracker.ducks.party
 full:tracker.edkj.club
 full:tracker.evergarden.uk
-full:tracker.farted.net
 full:tracker.fastpeer.top
 full:tracker.filemail.com
-full:tracker.flatuslifir.is
 full:tracker.fnix.net
 full:tracker.foreverpirates.co
 full:tracker.gcrenwp.top
@@ -82,7 +80,6 @@ full:tracker.ilibr.org
 full:tracker.internetwarriors.net
 full:tracker.ixuexi.click
 full:tracker.jdx3.org
-full:tracker.k.vu
 full:tracker.kuroy.me
 full:tracker.mywaifu.best
 full:tracker.nekomi.cn
@@ -122,5 +119,4 @@ full:tracker4.itzmx.com
 full:tycho.sytes.net
 full:v2.iperson.xyz
 full:whybother.torrentonline.cc
-full:www.all4nothin.net
 full:www.wareztorrent.com

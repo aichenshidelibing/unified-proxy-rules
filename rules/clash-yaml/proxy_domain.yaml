@@ -1,6 +1,6 @@
 # NAME: proxy_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 26441
+# RULES: 26442
 payload:
   - '+.000webhost.com'
   - '+.01.org'
@@ -19141,6 +19141,7 @@ payload:
   - '+.qwant.fr'
   - '+.qwant.it'
   - '+.qwen.ai'
+  - '+.qwen.com'
   - '+.qwenlm.ai'
   - '+.qysg.cc'
   - '+.qysg7.buzz'

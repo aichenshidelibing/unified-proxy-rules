@@ -1,6 +1,6 @@
 # NAME: proxy
 # FORMAT: v2ray-geosite-txt
-# RULES: 26592
+# RULES: 26593
 000webhost.com
 01.org
 02weqj32.com
@@ -19140,6 +19140,7 @@ qwant.de
 qwant.fr
 qwant.it
 qwen.ai
+qwen.com
 qwenlm.ai
 qysg.cc
 qysg7.buzz
