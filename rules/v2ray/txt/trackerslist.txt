@@ -1,6 +1,6 @@
 # NAME: trackerslist
 # FORMAT: v2ray-geosite-txt
-# RULES: 119
+# RULES: 117
 full:004430.xyz
 full:1.tracker.eu.org
 full:1337.abcvg.info
@@ -15,7 +15,6 @@ full:discover.curiousfacts.blog
 full:evan.im
 full:exodus.desync.com
 full:explodie.org
-full:hidden.torrentonline.cc
 full:ht.therarbg.to
 full:ipv4announce.sktorrent.eu
 full:kolankoalastree.newtrackon.co.nz
@@ -29,8 +28,6 @@ full:open.stealth.si
 full:open.tracker.cl
 full:open.tracker.ink
 full:opentor.org
-full:opentracker.lain.moscow
-full:opentracker2.lain.moscow
 full:p4p.arenabg.com
 full:retracker.hotplug.ru
 full:retracker01-msk-virt.corbina.net
@@ -46,6 +43,7 @@ full:t2.itrus.su
 full:torrent.tracker.durukanbal.com
 full:torrentsmd.com
 full:tr.abiir.top
+full:tr.abir.ga
 full:tr.btube3.com
 full:tr.burnabyhighstar.com
 full:tr.highstar.shop
@@ -72,6 +70,7 @@ full:tracker.edkj.club
 full:tracker.evergarden.uk
 full:tracker.fastpeer.top
 full:tracker.filemail.com
+full:tracker.flatuslifir.is
 full:tracker.fnix.net
 full:tracker.foreverpirates.co
 full:tracker.gcrenwp.top
@@ -99,7 +98,6 @@ full:tracker.skynetcloud.site
 full:tracker.skyts.net
 full:tracker.startwork.cv
 full:tracker.t-rb.org
-full:tracker.theoks.net
 full:tracker.torrent.eu.org
 full:tracker.torrents.observer
 full:tracker.transfur.org
