@@ -1,6 +1,6 @@
 # NAME: direct_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 107673
+# RULES: 107678
 payload:
   - '+.0.zone'
   - '+.00.net'
@@ -1836,6 +1836,7 @@ payload:
   - '+.171win.net'
   - '+.172.com'
   - '+.17207.com'
+  - '+.17227877.com'
   - '+.172haoka.vip'
   - '+.172l.com'
   - '+.172mix.com'
@@ -2144,6 +2145,7 @@ payload:
   - '+.188yd.com'
   - '+.189002.com'
   - '+.1892139.com'
+  - '+.18927710.com'
   - '+.18937777777.com'
   - '+.18999666.xyz'
   - '+.189che.com'
@@ -9091,6 +9093,7 @@ payload:
   - '+.ahaiba.net'
   - '+.ahalei.com'
   - '+.ahanxun.com'
+  - '+.ahao.sale'
   - '+.ahaohao.com'
   - '+.ahaoyw.com'
   - '+.ahatjt.com'
@@ -84826,6 +84829,7 @@ payload:
   - '+.theantiagingshow.com'
   - '+.thearenacapital.com'
   - '+.theateliercouture.com'
+  - '+.theatomdata.com'
   - '+.thebeastshop.com'
   - '+.thebeijingnews.com'
   - '+.thebird-air.com'
@@ -99337,6 +99341,7 @@ payload:
   - '+.yifan211.com'
   - '+.yifancdn.com'
   - '+.yifancn.com'
+  - '+.yifanera.com'
   - '+.yifanggl.com'
   - '+.yifanghy.com'
   - '+.yifanmedia.net'

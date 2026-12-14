@@ -1,6 +1,6 @@
 # NAME: encrypted-dns
 # FORMAT: v2ray-geosite-txt
-# RULES: 3592
+# RULES: 3595
 003153.xyz
 0815cloud.de
 0ms.dev
@@ -1049,6 +1049,7 @@ dns.demon-inc.tw
 dns.dev-umbrellagov.com
 dns.dewei.dev
 dns.dgea.fr
+dns.dget.top
 dns.dhemant.observer
 dns.diarbagus.id
 dns.digitale-gesellschaft.ch
@@ -1556,6 +1557,7 @@ dns.resoft.org
 dns.retakecs.com
 dns.reveliq.ai
 dns.rewire.bd
+dns.reytech.web.id
 dns.rgnv.dev
 dns.rhscz.eu
 dns.rin.sh
@@ -1782,6 +1784,7 @@ dns.yyaan.com
 dns.yyaan.top
 dns.zarchbox.fr
 dns.zemows.industries
+dns.zfysora.com
 dns.zky666.fun
 dns.zmobiletech.com
 dns.zombire.ru
@@ -2038,7 +2041,6 @@ doh.kosein.dev
 doh.lacontrevoie.fr
 doh.li
 doh.libredns.gr
-doh.libredns.org
 doh.luigi.nexific.it
 doh.lujiacai.top
 doh.lv
@@ -2154,6 +2156,7 @@ dot.libredns.gr
 dot.northeu.pi-dns.com
 dot.pub
 dot.quickline.ch
+dot.reytech.web.id
 dot.seby.io
 dot.tiar.app
 dot.tooli.ca
