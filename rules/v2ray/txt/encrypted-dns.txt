@@ -1,6 +1,6 @@
 # NAME: encrypted-dns
 # FORMAT: v2ray-geosite-txt
-# RULES: 3595
+# RULES: 3592
 003153.xyz
 0815cloud.de
 0ms.dev
@@ -2156,7 +2156,6 @@ dot.libredns.gr
 dot.northeu.pi-dns.com
 dot.pub
 dot.quickline.ch
-dot.reytech.web.id
 dot.seby.io
 dot.tiar.app
 dot.tooli.ca
@@ -3167,8 +3166,6 @@ service.broe.ru
 servis4u.top
 setayou.home.kg
 sg-119.cattery.work
-sg-w-f-1.nashkan.net
-sg-w-p-1.nashkan.net
 sg.101818.xyz
 sg.rslvr.eu
 sg.yepdns.com
