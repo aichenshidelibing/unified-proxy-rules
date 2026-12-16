@@ -1,6 +1,6 @@
 # NAME: trackerslist
 # FORMAT: mihomo-domain-yaml
-# RULES: 123
+# RULES: 122
 payload:
   - '004430.xyz'
   - '1.tracker.eu.org'
@@ -44,13 +44,12 @@ payload:
   - 't.overflow.biz'
   - 't1.hloli.org'
   - 't1.itrus.su'
+  - 't1.torrentstream.org'
   - 't2.itrus.su'
   - 'torrent.tracker.durukanbal.com'
   - 'torrentsmd.com'
   - 'tr.abiir.top'
-  - 'tr.abir.ga'
   - 'tr.btube3.com'
-  - 'tr.burnabyhighstar.com'
   - 'tr.highstar.shop'
   - 'tr.nyacat.pw'
   - 'tr3.ysagin.top'
@@ -66,6 +65,7 @@ payload:
   - 'tracker.bunk.im'
   - 'tracker.cn.nyaa.net'
   - 'tracker.corpscorp.online'
+  - 'tracker.cyberia.is'
   - 'tracker.dhitechnical.com'
   - 'tracker.dler.com'
   - 'tracker.dler.org'
@@ -74,7 +74,6 @@ payload:
   - 'tracker.evergarden.uk'
   - 'tracker.fastpeer.top'
   - 'tracker.filemail.com'
-  - 'tracker.flatuslifir.is'
   - 'tracker.fnix.net'
   - 'tracker.foreverpirates.co'
   - 'tracker.gcrenwp.top'
@@ -90,6 +89,7 @@ payload:
   - 'tracker.nyaa.net'
   - 'tracker.nyaa.vc'
   - 'tracker.okade.pro'
+  - 'tracker.openface.co'
   - 'tracker.opentrackr.com'
   - 'tracker.opentrackr.org'
   - 'tracker.openwebtorrent.com'
@@ -110,7 +110,6 @@ payload:
   - 'tracker.vectahosting.eu'
   - 'tracker.wildkat.net'
   - 'tracker.willy.pro'
-  - 'tracker.xn--djrq4gl4hvoi.top'
   - 'tracker.yume-hatsuyuki.moe'
   - 'tracker.zhuqiy.com'
   - 'tracker.zhuqiy.dgj055.icu'
@@ -122,6 +121,6 @@ payload:
   - 'tracker4.itzmx.com'
   - 'tycho.sytes.net'
   - 'udp.tracker.linvk.com'
-  - 'v2.iperson.xyz'
   - 'whybother.torrentonline.cc'
+  - 'www.all4nothin.net'
   - 'www.wareztorrent.com'

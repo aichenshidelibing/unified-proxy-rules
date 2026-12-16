@@ -1,6 +1,6 @@
 # NAME: trackerslist
 # FORMAT: v2ray-geosite-txt
-# RULES: 123
+# RULES: 122
 full:004430.xyz
 full:1.tracker.eu.org
 full:1337.abcvg.info
@@ -43,13 +43,12 @@ full:t.213891.xyz
 full:t.overflow.biz
 full:t1.hloli.org
 full:t1.itrus.su
+full:t1.torrentstream.org
 full:t2.itrus.su
 full:torrent.tracker.durukanbal.com
 full:torrentsmd.com
 full:tr.abiir.top
-full:tr.abir.ga
 full:tr.btube3.com
-full:tr.burnabyhighstar.com
 full:tr.highstar.shop
 full:tr.nyacat.pw
 full:tr3.ysagin.top
@@ -65,6 +64,7 @@ full:tracker.bittor.pw
 full:tracker.bunk.im
 full:tracker.cn.nyaa.net
 full:tracker.corpscorp.online
+full:tracker.cyberia.is
 full:tracker.dhitechnical.com
 full:tracker.dler.com
 full:tracker.dler.org
@@ -73,7 +73,6 @@ full:tracker.edkj.club
 full:tracker.evergarden.uk
 full:tracker.fastpeer.top
 full:tracker.filemail.com
-full:tracker.flatuslifir.is
 full:tracker.fnix.net
 full:tracker.foreverpirates.co
 full:tracker.gcrenwp.top
@@ -89,6 +88,7 @@ full:tracker.nekomi.cn
 full:tracker.nyaa.net
 full:tracker.nyaa.vc
 full:tracker.okade.pro
+full:tracker.openface.co
 full:tracker.opentrackr.com
 full:tracker.opentrackr.org
 full:tracker.openwebtorrent.com
@@ -109,7 +109,6 @@ full:tracker.tryhackx.org
 full:tracker.vectahosting.eu
 full:tracker.wildkat.net
 full:tracker.willy.pro
-full:tracker.xn--djrq4gl4hvoi.top
 full:tracker.yume-hatsuyuki.moe
 full:tracker.zhuqiy.com
 full:tracker.zhuqiy.dgj055.icu
@@ -121,6 +120,6 @@ full:tracker3.itzmx.com
 full:tracker4.itzmx.com
 full:tycho.sytes.net
 full:udp.tracker.linvk.com
-full:v2.iperson.xyz
 full:whybother.torrentonline.cc
+full:www.all4nothin.net
 full:www.wareztorrent.com

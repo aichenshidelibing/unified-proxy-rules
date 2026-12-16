@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: surge-classical-list
-# RULES: 107835
+# RULES: 107838
 DOMAIN-SUFFIX,0.zone
 DOMAIN-SUFFIX,00.net
 DOMAIN-SUFFIX,000.link
@@ -3375,6 +3375,7 @@ DOMAIN-SUFFIX,360buyinternational.com
 DOMAIN-SUFFIX,360byd.com
 DOMAIN-SUFFIX,360bzl.com
 DOMAIN-SUFFIX,360caifu.com
+DOMAIN-SUFFIX,360caigoubang.com
 DOMAIN-SUFFIX,360changshi.com
 DOMAIN-SUFFIX,360che.com
 DOMAIN-SUFFIX,360chezhan.com
@@ -20783,6 +20784,7 @@ DOMAIN-SUFFIX,chuizi.net
 DOMAIN-SUFFIX,chujian.xyz
 DOMAIN-SUFFIX,chujing-electric.com
 DOMAIN-SUFFIX,chujingapp.com
+DOMAIN-SUFFIX,chujingservice.com
 DOMAIN-SUFFIX,chujuan.net
 DOMAIN-SUFFIX,chukong-inc.com
 DOMAIN-SUFFIX,chukonggame.com
@@ -31661,6 +31663,7 @@ DOMAIN-SUFFIX,far800.com
 DOMAIN-SUFFIX,faraconix.com
 DOMAIN-SUFFIX,faradayfuturecn.com
 DOMAIN-SUFFIX,faradynamics.com
+DOMAIN-SUFFIX,faramita.cloud
 DOMAIN-SUFFIX,fareastcontainers.com
 DOMAIN-SUFFIX,farenhui.com
 DOMAIN-SUFFIX,farennews.com
