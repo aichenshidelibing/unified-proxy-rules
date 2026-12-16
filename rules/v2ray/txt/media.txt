@@ -1,6 +1,6 @@
 # NAME: media
 # FORMAT: v2ray-geosite-txt
-# RULES: 1213
+# RULES: 1214
 112263.com
 12diasdepresentesdeitunes.com
 12diasderegalosdeitunes.cl
@@ -908,6 +908,7 @@ yorozoonews.jp
 yourfantasybeginsnow.com
 youtu.be
 youtube
+youtube-3rd-party.com
 youtube-nocookie.com
 youtube-ui.l.google.com
 youtube.ae

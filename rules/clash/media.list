@@ -1,6 +1,6 @@
 # NAME: media
 # FORMAT: surge-classical-list
-# RULES: 1213
+# RULES: 1214
 DOMAIN-SUFFIX,112263.com
 DOMAIN-SUFFIX,12diasdepresentesdeitunes.com
 DOMAIN-SUFFIX,12diasderegalosdeitunes.cl
@@ -908,6 +908,7 @@ DOMAIN-SUFFIX,yorozoonews.jp
 DOMAIN-SUFFIX,yourfantasybeginsnow.com
 DOMAIN-SUFFIX,youtu.be
 DOMAIN-SUFFIX,youtube
+DOMAIN-SUFFIX,youtube-3rd-party.com
 DOMAIN-SUFFIX,youtube-nocookie.com
 DOMAIN-SUFFIX,youtube-ui.l.google.com
 DOMAIN-SUFFIX,youtube.ae

@@ -1,6 +1,6 @@
 # NAME: ai
 # FORMAT: v2ray-geosite-txt
-# RULES: 227
+# RULES: 229
 agentclientprotocol.com
 ai.meta.com
 ai.studio
@@ -88,6 +88,7 @@ envato.com
 envatousercontent.com
 flow.google
 flow.google.com
+g.ai
 gateway.ai.cloudflare.com
 geller-pa.googleapis.com
 gemini.google
@@ -186,6 +187,7 @@ trae.ai
 tripo3d.ai
 turn.livekit.cloud
 typesafe.ai
+undetectable.ai
 vibes.ai
 windsurf.build
 windsurf.com

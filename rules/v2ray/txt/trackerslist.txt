@@ -1,6 +1,6 @@
 # NAME: trackerslist
 # FORMAT: v2ray-geosite-txt
-# RULES: 122
+# RULES: 123
 full:004430.xyz
 full:1.tracker.eu.org
 full:1337.abcvg.info
@@ -52,6 +52,7 @@ full:tr.btube3.com
 full:tr.burnabyhighstar.com
 full:tr.highstar.shop
 full:tr.nyacat.pw
+full:tr3.ysagin.top
 full:tr4ck3r.duckdns.org
 full:track3r.site
 full:tracker-udp.gbitt.info
