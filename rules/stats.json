@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 14:51:20 UTC",
+  "updated_at": "2026-12-17 20:16:38 UTC",
   "conflict_priority": [
     "reject",
     "proxy",
@@ -13,12 +13,12 @@
   },
   "totals": {
     "categories": 40,
-    "raw_entries": 1336100,
+    "raw_entries": 1336097,
     "exact_duplicates_removed": 805312,
     "subdomain_collapsed": 5849,
-    "cidr_collapsed": 3603,
+    "cidr_collapsed": 3601,
     "conflict_removed": 2957,
-    "final_entries": 518379,
+    "final_entries": 518378,
     "reduction_percent": 61.2
   },
   "categories": [
@@ -279,20 +279,20 @@
       "name": "encrypted-dns",
       "sources_loaded": 1,
       "sources_failed": 0,
-      "raw_entries": 5362,
+      "raw_entries": 5359,
       "invalid_entries": 0,
-      "after_exact_dedup": 5362,
+      "after_exact_dedup": 5359,
       "subdomain_collapsed": 0,
-      "cidr_collapsed": 86,
+      "cidr_collapsed": 84,
       "conflict_removed": 0,
-      "final_total": 5276,
+      "final_total": 5275,
       "breakdown": {
-        "domain_suffix": 3551,
+        "domain_suffix": 3548,
         "domain_full": 14,
         "domain_wildcard": 0,
         "domain_keyword": 0,
         "domain_regex": 0,
-        "ip_cidr": 1472,
+        "ip_cidr": 1474,
         "ip_cidr6": 239,
         "process_name": 0,
         "other_classical": 0

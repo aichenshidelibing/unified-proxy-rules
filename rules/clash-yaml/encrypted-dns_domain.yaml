@@ -1,6 +1,6 @@
 # NAME: encrypted-dns_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 3565
+# RULES: 3562
 payload:
   - '+.003153.xyz'
   - '+.0815cloud.de'
@@ -2523,7 +2523,6 @@ payload:
   - '+.josephfamily.org'
   - '+.joshberg.org'
   - '+.jp-to.foxyfy.net'
-  - '+.jp-tyo-w-p-1.nashkan.net'
   - '+.jp.559299366.xyz'
   - '+.jp.95576.app'
   - '+.jp.dns.bliod.eu.org'
@@ -2784,6 +2783,7 @@ payload:
   - '+.nilfheim.asguardian.de'
   - '+.ningyan.top'
   - '+.nitter.ujwie.co'
+  - '+.nl-nod2.mineweb.cc'
   - '+.nl.berov.ru'
   - '+.nl.dns.privex.io'
   - '+.nl.dns.shx.su'
@@ -3094,7 +3094,6 @@ payload:
   - '+.rsanchez88.duckdns.org'
   - '+.rudolphdesigns.com'
   - '+.rumpelsepp.org'
-  - '+.russia5992.duckdns.org'
   - '+.rwkdwpwsyv48.mikopono.nl'
   - '+.rx.techomespace.com'
   - '+.s.hd440.de'
@@ -3350,8 +3349,6 @@ payload:
   - '+.us-hil-w-f-1.nashkan.net'
   - '+.us-hil-w-p-1.nashkan.net'
   - '+.us-ny.foxyfy.net'
-  - '+.us-nyc-w-f-1.nashkan.net'
-  - '+.us-nyc-w-p-1.nashkan.net'
   - '+.us-saj-w-f-1.nashkan.net'
   - '+.us-saj-w-p-1.nashkan.net'
   - '+.us-sj.foxyfy.net'

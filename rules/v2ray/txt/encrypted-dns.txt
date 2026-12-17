@@ -1,6 +1,6 @@
 # NAME: encrypted-dns
 # FORMAT: v2ray-geosite-txt
-# RULES: 3565
+# RULES: 3562
 003153.xyz
 0815cloud.de
 0ms.dev
@@ -2522,7 +2522,6 @@ jonzalvo.duckdns.org
 josephfamily.org
 joshberg.org
 jp-to.foxyfy.net
-jp-tyo-w-p-1.nashkan.net
 jp.559299366.xyz
 jp.95576.app
 jp.dns.bliod.eu.org
@@ -2783,6 +2782,7 @@ nikita-dns.duckdns.org
 nilfheim.asguardian.de
 ningyan.top
 nitter.ujwie.co
+nl-nod2.mineweb.cc
 nl.berov.ru
 nl.dns.privex.io
 nl.dns.shx.su
@@ -3093,7 +3093,6 @@ rpz-public-resolver1.rrdns.pch.net
 rsanchez88.duckdns.org
 rudolphdesigns.com
 rumpelsepp.org
-russia5992.duckdns.org
 rwkdwpwsyv48.mikopono.nl
 rx.techomespace.com
 s.hd440.de
@@ -3349,8 +3348,6 @@ us-dal-w-p-1.nashkan.net
 us-hil-w-f-1.nashkan.net
 us-hil-w-p-1.nashkan.net
 us-ny.foxyfy.net
-us-nyc-w-f-1.nashkan.net
-us-nyc-w-p-1.nashkan.net
 us-saj-w-f-1.nashkan.net
 us-saj-w-p-1.nashkan.net
 us-sj.foxyfy.net
