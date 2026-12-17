@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: v2ray-geosite-txt
-# RULES: 107615
+# RULES: 107620
 0.zone
 00.net
 000.link
@@ -34379,6 +34379,7 @@ gaodangbiao.com
 gaode.com
 gaodilicai.com
 gaodimed.com
+gaoding.art
 gaoding.com
 gaoduguoji.com
 gaodun.com
@@ -68454,6 +68455,7 @@ panasiashipping.com
 panasonic-door.com
 panawincn.com
 panbrake.com
+pancares.com
 panchinasports.com
 panchip.com
 panchuang.net
@@ -73125,6 +73127,7 @@ radiotj.com
 radissoncollection-wuxi.com
 radius-america.com
 radleybagssaleuk.org
+radnova.com
 rafflesmedicalchina.com
 ragdgs.com
 rahisystems-cn.com
@@ -84087,6 +84090,7 @@ tdnsvodovs4.com
 tdnsvodovs5.com
 tdnsx1.com
 tdotapp.com
+tdp.fan
 tdpress.com
 tdqs.com
 tdrffh.com
@@ -86986,6 +86990,7 @@ tuifeiapi.com
 tuifish.com
 tuiguang91.com
 tuiguangjia.com
+tuihaowu.com
 tuijianxin.com
 tuijie.cc
 tuikemima.com
