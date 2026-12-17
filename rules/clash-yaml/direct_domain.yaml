@@ -1,6 +1,6 @@
 # NAME: direct_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 107610
+# RULES: 107612
 payload:
   - '+.0.zone'
   - '+.00.net'
@@ -21524,6 +21524,7 @@ payload:
   - '+.cloudseeplus.com'
   - '+.cloudseetech.com'
   - '+.cloudserver01.com'
+  - '+.cloudservice.games'
   - '+.cloudses.com'
   - '+.cloudsgis.com'
   - '+.cloudshanghai.com'
@@ -57631,6 +57632,7 @@ payload:
   - '+.letwind.com'
   - '+.letwx.com'
   - '+.leuok.com'
+  - '+.leux.cc'
   - '+.leux.net'
   - '+.levcauto.com'
   - '+.levect.com'

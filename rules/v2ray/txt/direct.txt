@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: v2ray-geosite-txt
-# RULES: 107620
+# RULES: 107622
 0.zone
 00.net
 000.link
@@ -21523,6 +21523,7 @@ cloudseekr.com
 cloudseeplus.com
 cloudseetech.com
 cloudserver01.com
+cloudservice.games
 cloudses.com
 cloudsgis.com
 cloudshanghai.com
@@ -57630,6 +57631,7 @@ letvstore.com
 letwind.com
 letwx.com
 leuok.com
+leux.cc
 leux.net
 levcauto.com
 levect.com

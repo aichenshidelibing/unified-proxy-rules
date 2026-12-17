@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: mihomo-classical-yaml
-# RULES: 107843
+# RULES: 107845
 payload:
   - DOMAIN-SUFFIX,0.zone
   - DOMAIN-SUFFIX,00.net
@@ -21524,6 +21524,7 @@ payload:
   - DOMAIN-SUFFIX,cloudseeplus.com
   - DOMAIN-SUFFIX,cloudseetech.com
   - DOMAIN-SUFFIX,cloudserver01.com
+  - DOMAIN-SUFFIX,cloudservice.games
   - DOMAIN-SUFFIX,cloudses.com
   - DOMAIN-SUFFIX,cloudsgis.com
   - DOMAIN-SUFFIX,cloudshanghai.com
@@ -57631,6 +57632,7 @@ payload:
   - DOMAIN-SUFFIX,letwind.com
   - DOMAIN-SUFFIX,letwx.com
   - DOMAIN-SUFFIX,leuok.com
+  - DOMAIN-SUFFIX,leux.cc
   - DOMAIN-SUFFIX,leux.net
   - DOMAIN-SUFFIX,levcauto.com
   - DOMAIN-SUFFIX,levect.com
