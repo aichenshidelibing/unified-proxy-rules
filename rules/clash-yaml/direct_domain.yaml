@@ -1,6 +1,6 @@
 # NAME: direct_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 107515
+# RULES: 107517
 payload:
   - '+.0.zone'
   - '+.00.net'
@@ -69666,6 +69666,7 @@ payload:
   - '+.polyhotel.com'
   - '+.polyhotels.com'
   - '+.polyinno.com'
+  - '+.polymas.com'
   - '+.polyreymed.com'
   - '+.polytheatre.com'
   - '+.polyv.net'
@@ -74995,6 +74996,7 @@ payload:
   - '+.santelvxing.com'
   - '+.santezjy.com'
   - '+.santianfilter.net'
+  - '+.santiyu.com'
   - '+.santiyun.com'
   - '+.santongit.com'
   - '+.santostang.com'

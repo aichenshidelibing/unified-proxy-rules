@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: v2ray-geosite-txt
-# RULES: 107521
+# RULES: 107523
 0.zone
 00.net
 000.link
@@ -69665,6 +69665,7 @@ polyflowenergy.com
 polyhotel.com
 polyhotels.com
 polyinno.com
+polymas.com
 polyreymed.com
 polytheatre.com
 polyv.net
@@ -74994,6 +74995,7 @@ santanjob.com
 santelvxing.com
 santezjy.com
 santianfilter.net
+santiyu.com
 santiyun.com
 santongit.com
 santostang.com

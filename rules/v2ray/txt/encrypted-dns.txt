@@ -1,6 +1,6 @@
 # NAME: encrypted-dns
 # FORMAT: v2ray-geosite-txt
-# RULES: 3562
+# RULES: 3561
 003153.xyz
 0815cloud.de
 0ms.dev
@@ -2542,7 +2542,6 @@ jxzn.172896.xyz
 k03.dedyn.io
 k3n.pw
 ka4tmb.duckdns.org
-kaandikec.com
 kaiser.int.eu.org
 kaiwu.xyz
 kakawka05.duckdns.org

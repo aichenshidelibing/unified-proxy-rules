@@ -1,6 +1,6 @@
 # NAME: encrypted-dns_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 3562
+# RULES: 3561
 payload:
   - '+.003153.xyz'
   - '+.0815cloud.de'
@@ -2543,7 +2543,6 @@ payload:
   - '+.k03.dedyn.io'
   - '+.k3n.pw'
   - '+.ka4tmb.duckdns.org'
-  - '+.kaandikec.com'
   - '+.kaiser.int.eu.org'
   - '+.kaiwu.xyz'
   - '+.kakawka05.duckdns.org'

@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: surge-classical-list
-# RULES: 107744
+# RULES: 107746
 DOMAIN-SUFFIX,0.zone
 DOMAIN-SUFFIX,00.net
 DOMAIN-SUFFIX,000.link
@@ -69665,6 +69665,7 @@ DOMAIN-SUFFIX,polyflowenergy.com
 DOMAIN-SUFFIX,polyhotel.com
 DOMAIN-SUFFIX,polyhotels.com
 DOMAIN-SUFFIX,polyinno.com
+DOMAIN-SUFFIX,polymas.com
 DOMAIN-SUFFIX,polyreymed.com
 DOMAIN-SUFFIX,polytheatre.com
 DOMAIN-SUFFIX,polyv.net
@@ -74994,6 +74995,7 @@ DOMAIN-SUFFIX,santanjob.com
 DOMAIN-SUFFIX,santelvxing.com
 DOMAIN-SUFFIX,santezjy.com
 DOMAIN-SUFFIX,santianfilter.net
+DOMAIN-SUFFIX,santiyu.com
 DOMAIN-SUFFIX,santiyun.com
 DOMAIN-SUFFIX,santongit.com
 DOMAIN-SUFFIX,santostang.com
