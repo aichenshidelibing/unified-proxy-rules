@@ -1,6 +1,6 @@
 # NAME: cn-lite
 # FORMAT: mihomo-domain-yaml
-# RULES: 6907
+# RULES: 6912
 payload:
   - '+.00cdn.com'
   - '+.0123456789.com'
@@ -655,6 +655,7 @@ payload:
   - '+.appjiagu.com'
   - '+.applysquare.com'
   - '+.applysquare.net'
+  - '+.appmiaoda.com'
   - '+.appracle.com'
   - '+.appsimg.com'
   - '+.appvipshop.com'
@@ -3906,6 +3907,7 @@ payload:
   - '+.mnc011.mcc460.pub.3gppnetwork.org'
   - '+.mnc015.mcc460.pub.3gppnetwork.org'
   - '+.mndqlib.net'
+  - '+.moark.com'
   - '+.mob.com'
   - '+.mobmore.com'
   - '+.mobsdks.com'
@@ -4886,6 +4888,7 @@ payload:
   - '+.t1y5.com'
   - '+.t8tms.com'
   - '+.t9tms.com'
+  - '+.tabbit.com'
   - '+.tacool.com'
   - '+.tadu.com'
   - '+.taichuan.com'
@@ -6416,6 +6419,7 @@ payload:
   - 'amp-api-edge-lb-cn.itunes-apple.com.akadns.net'
   - 'amp-api-edge-lb.itunes-apple.com.akadns.net'
   - 'amp-api-edge.apps.apple.com'
+  - 'amp-api-edge.media.apple.com'
   - 'amp-api-edge.music.apple.com'
   - 'amp-api-search-edge.apps.apple.com'
   - 'amp-api-updates.apps.apple.com'
@@ -6816,6 +6820,7 @@ payload:
   - 's5.mzstatic.com'
   - 'safebrowsing-cache.google.com'
   - 'safebrowsing.googleapis.com'
+  - 'sandbox.itunes.apple.com'
   - 'sdx.microsoft.com'
   - 'se-edge.itunes.apple.com'
   - 'se2.itunes.apple.com'

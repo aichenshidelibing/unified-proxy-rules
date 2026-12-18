@@ -1,6 +1,6 @@
 # NAME: networktest
 # FORMAT: mihomo-domain-yaml
-# RULES: 1960
+# RULES: 1961
 payload:
   - '+.02ip.ru'
   - '+.101ip.ru'
@@ -1852,6 +1852,7 @@ payload:
   - '2ip.kamensky-lab.ru'
   - '2ip.telecom24.link'
   - 'am.i.mullvad.net'
+  - 'api.beacondb.net'
   - 'check.torproject.org'
   - 'checkip.amazonaws.com'
   - 'checkip.dns.he.net'

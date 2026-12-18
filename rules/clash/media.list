@@ -1,6 +1,6 @@
 # NAME: media
 # FORMAT: surge-classical-list
-# RULES: 1214
+# RULES: 1215
 DOMAIN-SUFFIX,112263.com
 DOMAIN-SUFFIX,12diasdepresentesdeitunes.com
 DOMAIN-SUFFIX,12diasderegalosdeitunes.cl
@@ -1090,6 +1090,7 @@ DOMAIN-SUFFIX,zeetv.com
 DOMAIN-SUFFIX,zeeuk.com
 DOMAIN,abematv.akamaized.net
 DOMAIN,agb9r0ad.qllfkl.com
+DOMAIN,amp-api-edge.media.apple.com
 DOMAIN,apl-hamivideo.cdn.hinet.net
 DOMAIN,apple-tv-plus-press.apple.com
 DOMAIN,audio-ak-spotify-com.akamaized.net

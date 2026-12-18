@@ -1,6 +1,6 @@
 # NAME: apple-cn
 # FORMAT: v2ray-geosite-txt
-# RULES: 248
+# RULES: 249
 a1.mzstatic.com
 a2.mzstatic.com
 a3.mzstatic.com
@@ -225,6 +225,7 @@ xn--czrs0t4phtr3a.cn
 xn--fiqs8sxootzz.cn
 xn--ohq11k7pl25iyo8a.cn
 xp.apple.com
+full:amp-api-edge.media.apple.com
 full:amp-api.podcasts.apple.com
 full:cdn-cn.apple-mapkit.com
 full:certs-lb.apple.com.akadns.net

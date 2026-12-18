@@ -1,6 +1,6 @@
 # NAME: proxy_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 26452
+# RULES: 26458
 payload:
   - '+.000webhost.com'
   - '+.01.org'
@@ -15522,6 +15522,7 @@ payload:
   - '+.mobileview.page'
   - '+.mobilevrxxx.com'
   - '+.mobileways.de'
+  - '+.mobilism.org'
   - '+.mobimon.com.tw'
   - '+.mobmyanmar.com'
   - '+.moby.to'
@@ -16303,6 +16304,7 @@ payload:
   - '+.nekora.main.jp'
   - '+.nekoslovakia.net'
   - '+.nekoxxx.com'
+  - '+.nelreports.net'
   - '+.nenastran.com'
   - '+.nenitas.club'
   - '+.nentindo.net'
@@ -17391,6 +17393,7 @@ payload:
   - '+.open.firstory.me'
   - '+.openai.com'
   - '+.openai.org'
+  - '+.openaifoundation.org'
   - '+.openaimerge.com'
   - '+.openamt.com'
   - '+.openapiplatform.com'
@@ -21726,6 +21729,7 @@ payload:
   - '+.t66y.com'
   - '+.taa-usa.org'
   - '+.taaze.tw'
+  - '+.tabbit.ai'
   - '+.tabooporn.tv'
   - '+.tabooporns.com'
   - '+.tabootube.xxx'
@@ -24414,6 +24418,7 @@ payload:
   - '+.webtoons.com'
   - '+.webtoonscorp.com'
   - '+.webtype.com'
+  - '+.webvisor.org'
   - '+.webwarper.net'
   - '+.wechatlawsuit.com'
   - '+.weebly.com'
@@ -25679,6 +25684,7 @@ payload:
   - '+.yande.re'
   - '+.yandex'
   - '+.yandex-bank.net'
+  - '+.yandex-metrica.ru'
   - '+.yandex-team.com'
   - '+.yandex-team.ru'
   - '+.yandex.aero'

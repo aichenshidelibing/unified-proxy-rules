@@ -1,6 +1,6 @@
 # NAME: trackerslist
 # FORMAT: mihomo-domain-text
-# RULES: 122
+# RULES: 124
 004430.xyz
 1.tracker.eu.org
 1337.abcvg.info
@@ -12,11 +12,9 @@ bittorrent-tracker.e-n-c-r-y-p-t.net
 bt1.archive.org
 bt2.archive.org
 discover.curiousfacts.blog
-edgev.duckdns.org
 evan.im
 exodus.desync.com
 explodie.org
-hidden.torrentonline.cc
 ht.therarbg.to
 ipv4announce.sktorrent.eu
 kolankoalastree.newtrackon.co.nz
@@ -48,7 +46,9 @@ t2.itrus.su
 torrent.tracker.durukanbal.com
 torrentsmd.com
 tr.abiir.top
+tr.abir.ga
 tr.btube3.com
+tr.burnabyhighstar.com
 tr.highstar.shop
 tr.nyacat.pw
 tr3.ysagin.top
@@ -94,6 +94,7 @@ tracker.opentrackr.org
 tracker.openwebtorrent.com
 tracker.peerfect.org
 tracker.playground.ru
+tracker.plx.im
 tracker.pmman.tech
 tracker.qingwapt.org
 tracker.qu.ax
@@ -102,6 +103,7 @@ tracker.skynetcloud.site
 tracker.skyts.net
 tracker.startwork.cv
 tracker.t-rb.org
+tracker.theoks.net
 tracker.torrent.eu.org
 tracker.torrents.observer
 tracker.transfur.org
@@ -120,6 +122,6 @@ tracker3.itzmx.com
 tracker4.itzmx.com
 tycho.sytes.net
 udp.tracker.linvk.com
+v2.iperson.xyz
 whybother.torrentonline.cc
-www.all4nothin.net
 www.wareztorrent.com

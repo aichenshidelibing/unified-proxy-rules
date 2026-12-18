@@ -1,6 +1,6 @@
 # NAME: cn-lite
 # FORMAT: v2ray-geosite-txt
-# RULES: 6907
+# RULES: 6912
 00cdn.com
 0123456789.com
 0379home.com
@@ -654,6 +654,7 @@ appinn.com
 appjiagu.com
 applysquare.com
 applysquare.net
+appmiaoda.com
 appracle.com
 appsimg.com
 appvipshop.com
@@ -3905,6 +3906,7 @@ mnc007.mcc460.pub.3gppnetwork.org
 mnc011.mcc460.pub.3gppnetwork.org
 mnc015.mcc460.pub.3gppnetwork.org
 mndqlib.net
+moark.com
 mob.com
 mobmore.com
 mobsdks.com
@@ -4885,6 +4887,7 @@ t1tms.com
 t1y5.com
 t8tms.com
 t9tms.com
+tabbit.com
 tacool.com
 tadu.com
 taichuan.com
@@ -6415,6 +6418,7 @@ full:adservice.google.com
 full:amp-api-edge-lb-cn.itunes-apple.com.akadns.net
 full:amp-api-edge-lb.itunes-apple.com.akadns.net
 full:amp-api-edge.apps.apple.com
+full:amp-api-edge.media.apple.com
 full:amp-api-edge.music.apple.com
 full:amp-api-search-edge.apps.apple.com
 full:amp-api-updates.apps.apple.com
@@ -6815,6 +6819,7 @@ full:s4.mzstatic.com
 full:s5.mzstatic.com
 full:safebrowsing-cache.google.com
 full:safebrowsing.googleapis.com
+full:sandbox.itunes.apple.com
 full:sdx.microsoft.com
 full:se-edge.itunes.apple.com
 full:se2.itunes.apple.com

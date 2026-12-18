@@ -1,6 +1,6 @@
 # NAME: gfw
 # FORMAT: mihomo-domain-yaml
-# RULES: 4473
+# RULES: 4474
 payload:
   - '+.000webhost.com'
   - '+.0rz.tw'
@@ -2555,6 +2555,7 @@ payload:
   - '+.mobatek.net'
   - '+.mobile01.com'
   - '+.mobileways.de'
+  - '+.mobilism.org'
   - '+.moby.to'
   - '+.mod.io'
   - '+.modernchinastudies.org'

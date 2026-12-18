@@ -1,6 +1,6 @@
 # NAME: media
 # FORMAT: v2ray-geosite-txt
-# RULES: 1214
+# RULES: 1215
 112263.com
 12diasdepresentesdeitunes.com
 12diasderegalosdeitunes.cl
@@ -1090,6 +1090,7 @@ zeetv.com
 zeeuk.com
 full:abematv.akamaized.net
 full:agb9r0ad.qllfkl.com
+full:amp-api-edge.media.apple.com
 full:apl-hamivideo.cdn.hinet.net
 full:apple-tv-plus-press.apple.com
 full:audio-ak-spotify-com.akamaized.net

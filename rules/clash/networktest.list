@@ -1,6 +1,6 @@
 # NAME: networktest
 # FORMAT: surge-classical-list
-# RULES: 1960
+# RULES: 1961
 DOMAIN-SUFFIX,02ip.ru
 DOMAIN-SUFFIX,101ip.ru
 DOMAIN-SUFFIX,1ip.fr
@@ -1851,6 +1851,7 @@ DOMAIN-SUFFIX,zistiip.sk
 DOMAIN,2ip.kamensky-lab.ru
 DOMAIN,2ip.telecom24.link
 DOMAIN,am.i.mullvad.net
+DOMAIN,api.beacondb.net
 DOMAIN,check.torproject.org
 DOMAIN,checkip.amazonaws.com
 DOMAIN,checkip.dns.he.net

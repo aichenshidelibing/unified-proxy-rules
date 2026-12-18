@@ -1,6 +1,6 @@
 # NAME: apple-cn
 # FORMAT: surge-classical-list
-# RULES: 248
+# RULES: 249
 DOMAIN-SUFFIX,a1.mzstatic.com
 DOMAIN-SUFFIX,a2.mzstatic.com
 DOMAIN-SUFFIX,a3.mzstatic.com
@@ -225,6 +225,7 @@ DOMAIN-SUFFIX,xn--czrs0t4phtr3a.cn
 DOMAIN-SUFFIX,xn--fiqs8sxootzz.cn
 DOMAIN-SUFFIX,xn--ohq11k7pl25iyo8a.cn
 DOMAIN-SUFFIX,xp.apple.com
+DOMAIN,amp-api-edge.media.apple.com
 DOMAIN,amp-api.podcasts.apple.com
 DOMAIN,cdn-cn.apple-mapkit.com
 DOMAIN,certs-lb.apple.com.akadns.net
