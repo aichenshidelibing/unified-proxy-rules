@@ -1,6 +1,6 @@
 # NAME: direct_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 107514
+# RULES: 107515
 payload:
   - '+.0.zone'
   - '+.00.net'
@@ -32385,6 +32385,7 @@ payload:
   - '+.filcochina.com'
   - '+.filediag.com'
   - '+.filej.xyz'
+  - '+.fileshider.com'
   - '+.filez.com'
   - '+.filfox.info'
   - '+.fillersmart.com'

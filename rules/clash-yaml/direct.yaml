@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: mihomo-classical-yaml
-# RULES: 107743
+# RULES: 107744
 payload:
   - DOMAIN-SUFFIX,0.zone
   - DOMAIN-SUFFIX,00.net
@@ -32385,6 +32385,7 @@ payload:
   - DOMAIN-SUFFIX,filcochina.com
   - DOMAIN-SUFFIX,filediag.com
   - DOMAIN-SUFFIX,filej.xyz
+  - DOMAIN-SUFFIX,fileshider.com
   - DOMAIN-SUFFIX,filez.com
   - DOMAIN-SUFFIX,filfox.info
   - DOMAIN-SUFFIX,fillersmart.com

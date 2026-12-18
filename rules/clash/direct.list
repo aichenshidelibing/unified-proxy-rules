@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: surge-classical-list
-# RULES: 107743
+# RULES: 107744
 DOMAIN-SUFFIX,0.zone
 DOMAIN-SUFFIX,00.net
 DOMAIN-SUFFIX,000.link
@@ -32384,6 +32384,7 @@ DOMAIN-SUFFIX,fiio.net
 DOMAIN-SUFFIX,filcochina.com
 DOMAIN-SUFFIX,filediag.com
 DOMAIN-SUFFIX,filej.xyz
+DOMAIN-SUFFIX,fileshider.com
 DOMAIN-SUFFIX,filez.com
 DOMAIN-SUFFIX,filfox.info
 DOMAIN-SUFFIX,fillersmart.com

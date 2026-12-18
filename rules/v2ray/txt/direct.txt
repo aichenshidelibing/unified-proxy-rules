@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: v2ray-geosite-txt
-# RULES: 107520
+# RULES: 107521
 0.zone
 00.net
 000.link
@@ -32384,6 +32384,7 @@ fiio.net
 filcochina.com
 filediag.com
 filej.xyz
+fileshider.com
 filez.com
 filfox.info
 fillersmart.com
