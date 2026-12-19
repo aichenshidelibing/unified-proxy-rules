@@ -1,6 +1,6 @@
 # NAME: direct_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 107489
+# RULES: 107491
 payload:
   - '+.0.zone'
   - '+.00.net'
@@ -55349,6 +55349,7 @@ payload:
   - '+.klub11.com'
   - '+.klv5qu.com'
   - '+.klvtu.com'
+  - '+.klw1.com'
   - '+.klwxq.com'
   - '+.klx-tech.com'
   - '+.klxksci.com'
@@ -68993,6 +68994,7 @@ payload:
   - '+.pharscin.com'
   - '+.phb01.com'
   - '+.phb123.com'
+  - '+.phd3wfh.com'
   - '+.phedu.net'
   - '+.pheicloud.com'
   - '+.phemu.net'

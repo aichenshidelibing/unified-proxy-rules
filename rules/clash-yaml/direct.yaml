@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: mihomo-classical-yaml
-# RULES: 107718
+# RULES: 107720
 payload:
   - DOMAIN-SUFFIX,0.zone
   - DOMAIN-SUFFIX,00.net
@@ -55349,6 +55349,7 @@ payload:
   - DOMAIN-SUFFIX,klub11.com
   - DOMAIN-SUFFIX,klv5qu.com
   - DOMAIN-SUFFIX,klvtu.com
+  - DOMAIN-SUFFIX,klw1.com
   - DOMAIN-SUFFIX,klwxq.com
   - DOMAIN-SUFFIX,klx-tech.com
   - DOMAIN-SUFFIX,klxksci.com
@@ -68993,6 +68994,7 @@ payload:
   - DOMAIN-SUFFIX,pharscin.com
   - DOMAIN-SUFFIX,phb01.com
   - DOMAIN-SUFFIX,phb123.com
+  - DOMAIN-SUFFIX,phd3wfh.com
   - DOMAIN-SUFFIX,phedu.net
   - DOMAIN-SUFFIX,pheicloud.com
   - DOMAIN-SUFFIX,phemu.net
