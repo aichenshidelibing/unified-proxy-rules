@@ -1,6 +1,6 @@
 # NAME: proxy_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 26458
+# RULES: 26459
 payload:
   - '+.000webhost.com'
   - '+.01.org'
@@ -12855,6 +12855,7 @@ payload:
   - '+.itnel.com'
   - '+.itools.info'
   - '+.itripto.com'
+  - '+.itsacg.com'
   - '+.itsbetterwhenyouwinit.com'
   - '+.itsfuck.com'
   - '+.itshidden.com'

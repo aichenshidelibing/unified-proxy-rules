@@ -1,6 +1,6 @@
 # NAME: proxy
 # FORMAT: mihomo-classical-yaml
-# RULES: 26610
+# RULES: 26611
 payload:
   - DOMAIN-SUFFIX,000webhost.com
   - DOMAIN-SUFFIX,01.org
@@ -12855,6 +12855,7 @@ payload:
   - DOMAIN-SUFFIX,itnel.com
   - DOMAIN-SUFFIX,itools.info
   - DOMAIN-SUFFIX,itripto.com
+  - DOMAIN-SUFFIX,itsacg.com
   - DOMAIN-SUFFIX,itsbetterwhenyouwinit.com
   - DOMAIN-SUFFIX,itsfuck.com
   - DOMAIN-SUFFIX,itshidden.com

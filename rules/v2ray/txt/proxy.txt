@@ -1,6 +1,6 @@
 # NAME: proxy
 # FORMAT: v2ray-geosite-txt
-# RULES: 26609
+# RULES: 26610
 000webhost.com
 01.org
 02weqj32.com
@@ -12854,6 +12854,7 @@ itmedia.co.jp
 itnel.com
 itools.info
 itripto.com
+itsacg.com
 itsbetterwhenyouwinit.com
 itsfuck.com
 itshidden.com
