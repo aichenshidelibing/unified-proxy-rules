@@ -1,0 +1,4 @@
+# NAME: proxy
+# FORMAT: v2ray-geoip-txt
+# RULES: 1
+207.241.224.2/32
