@@ -1,6 +1,6 @@
 # NAME: encrypted-dns
 # FORMAT: mihomo-domain-text
-# RULES: 3560
+# RULES: 3558
 +.003153.xyz
 +.0815cloud.de
 +.0ms.dev
@@ -863,7 +863,6 @@
 +.dns.acezy.top
 +.dns.adfreedns.org
 +.dns.adguard.com
-+.dns.adguarddns.com
 +.dns.adnull.com
 +.dns.adrianlam.com
 +.dns.adriason.co.uk
@@ -2680,7 +2679,6 @@
 +.mdns.vseti.top
 +.mechanikdns.kozow.com
 +.mediavault.ee
-+.meganerd.nl
 +.megumin.is.my.waifu.cz
 +.mel01.dnscry.pt
 +.meowless.club

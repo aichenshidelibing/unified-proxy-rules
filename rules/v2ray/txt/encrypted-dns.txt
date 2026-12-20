@@ -1,6 +1,6 @@
 # NAME: encrypted-dns
 # FORMAT: v2ray-geosite-txt
-# RULES: 3560
+# RULES: 3558
 003153.xyz
 0815cloud.de
 0ms.dev
@@ -863,7 +863,6 @@ dns.abppro.ru
 dns.acezy.top
 dns.adfreedns.org
 dns.adguard.com
-dns.adguarddns.com
 dns.adnull.com
 dns.adrianlam.com
 dns.adriason.co.uk
@@ -2680,7 +2679,6 @@ mcttechs.com
 mdns.vseti.top
 mechanikdns.kozow.com
 mediavault.ee
-meganerd.nl
 megumin.is.my.waifu.cz
 mel01.dnscry.pt
 meowless.club

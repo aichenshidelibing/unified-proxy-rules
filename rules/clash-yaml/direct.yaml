@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: mihomo-classical-yaml
-# RULES: 107722
+# RULES: 107724
 payload:
   - DOMAIN-SUFFIX,0.zone
   - DOMAIN-SUFFIX,00.net
@@ -16123,6 +16123,7 @@ payload:
   - DOMAIN-SUFFIX,btzgamepkg.com
   - DOMAIN-SUFFIX,btzhcc.com
   - DOMAIN-SUFFIX,btzthb.com
+  - DOMAIN-SUFFIX,bua.pp.ua
   - DOMAIN-SUFFIX,bubaigei.com
   - DOMAIN-SUFFIX,bubalusplus.com
   - DOMAIN-SUFFIX,bubbb.com
@@ -47122,6 +47123,7 @@ payload:
   - DOMAIN-SUFFIX,ice1000.org
   - DOMAIN-SUFFIX,ice138.com
   - DOMAIN-SUFFIX,iceasy.com
+  - DOMAIN-SUFFIX,iceawa.com
   - DOMAIN-SUFFIX,icebear.me
   - DOMAIN-SUFFIX,icebound.cc
   - DOMAIN-SUFFIX,icecloud-car.com

@@ -1,6 +1,6 @@
 # NAME: direct_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 107493
+# RULES: 107495
 payload:
   - '+.0.zone'
   - '+.00.net'
@@ -16123,6 +16123,7 @@ payload:
   - '+.btzgamepkg.com'
   - '+.btzhcc.com'
   - '+.btzthb.com'
+  - '+.bua.pp.ua'
   - '+.bubaigei.com'
   - '+.bubalusplus.com'
   - '+.bubbb.com'
@@ -47122,6 +47123,7 @@ payload:
   - '+.ice1000.org'
   - '+.ice138.com'
   - '+.iceasy.com'
+  - '+.iceawa.com'
   - '+.icebear.me'
   - '+.icebound.cc'
   - '+.icecloud-car.com'

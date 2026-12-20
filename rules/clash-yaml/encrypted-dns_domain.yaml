@@ -1,6 +1,6 @@
 # NAME: encrypted-dns_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 3560
+# RULES: 3558
 payload:
   - '+.003153.xyz'
   - '+.0815cloud.de'
@@ -864,7 +864,6 @@ payload:
   - '+.dns.acezy.top'
   - '+.dns.adfreedns.org'
   - '+.dns.adguard.com'
-  - '+.dns.adguarddns.com'
   - '+.dns.adnull.com'
   - '+.dns.adrianlam.com'
   - '+.dns.adriason.co.uk'
@@ -2681,7 +2680,6 @@ payload:
   - '+.mdns.vseti.top'
   - '+.mechanikdns.kozow.com'
   - '+.mediavault.ee'
-  - '+.meganerd.nl'
   - '+.megumin.is.my.waifu.cz'
   - '+.mel01.dnscry.pt'
   - '+.meowless.club'

@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: v2ray-geosite-txt
-# RULES: 107499
+# RULES: 107501
 0.zone
 00.net
 000.link
@@ -16122,6 +16122,7 @@ btzbjt.com
 btzgamepkg.com
 btzhcc.com
 btzthb.com
+bua.pp.ua
 bubaigei.com
 bubalusplus.com
 bubbb.com
@@ -47121,6 +47122,7 @@ ice.work
 ice1000.org
 ice138.com
 iceasy.com
+iceawa.com
 icebear.me
 icebound.cc
 icecloud-car.com
