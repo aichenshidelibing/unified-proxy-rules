@@ -1,6 +1,6 @@
 # NAME: encrypted-dns
 # FORMAT: mihomo-domain-text
-# RULES: 3561
+# RULES: 3560
 +.003153.xyz
 +.0815cloud.de
 +.0ms.dev
@@ -1079,7 +1079,6 @@
 +.dns.eddi.net
 +.dns.edgeburnmedia.com
 +.dns.edgeworkssystems.ca
-+.dns.edgy.network
 +.dns.edison42.dev
 +.dns.efficientdocuments.com
 +.dns.ekinao.com

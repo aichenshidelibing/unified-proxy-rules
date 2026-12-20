@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: surge-classical-list
-# RULES: 107720
+# RULES: 107721
 DOMAIN-SUFFIX,0.zone
 DOMAIN-SUFFIX,00.net
 DOMAIN-SUFFIX,000.link
@@ -32731,6 +32731,7 @@ DOMAIN-SUFFIX,flaredup.com
 DOMAIN-SUFFIX,flash8.net
 DOMAIN-SUFFIX,flash8f.com
 DOMAIN-SUFFIX,flashcat.cloud
+DOMAIN-SUFFIX,flashduty.com
 DOMAIN-SUFFIX,flashgame163.com
 DOMAIN-SUFFIX,flashgene.com
 DOMAIN-SUFFIX,flashkrypton.com

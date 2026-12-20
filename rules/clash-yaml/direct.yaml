@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: mihomo-classical-yaml
-# RULES: 107720
+# RULES: 107721
 payload:
   - DOMAIN-SUFFIX,0.zone
   - DOMAIN-SUFFIX,00.net
@@ -32732,6 +32732,7 @@ payload:
   - DOMAIN-SUFFIX,flash8.net
   - DOMAIN-SUFFIX,flash8f.com
   - DOMAIN-SUFFIX,flashcat.cloud
+  - DOMAIN-SUFFIX,flashduty.com
   - DOMAIN-SUFFIX,flashgame163.com
   - DOMAIN-SUFFIX,flashgene.com
   - DOMAIN-SUFFIX,flashkrypton.com

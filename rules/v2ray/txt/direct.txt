@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: v2ray-geosite-txt
-# RULES: 107497
+# RULES: 107498
 0.zone
 00.net
 000.link
@@ -32731,6 +32731,7 @@ flaredup.com
 flash8.net
 flash8f.com
 flashcat.cloud
+flashduty.com
 flashgame163.com
 flashgene.com
 flashkrypton.com
