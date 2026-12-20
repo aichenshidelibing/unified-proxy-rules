@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: surge-classical-list
-# RULES: 107721
+# RULES: 107722
 DOMAIN-SUFFIX,0.zone
 DOMAIN-SUFFIX,00.net
 DOMAIN-SUFFIX,000.link
@@ -56621,6 +56621,7 @@ DOMAIN-SUFFIX,lanhuhu.com
 DOMAIN-SUFFIX,lanin.tech
 DOMAIN-SUFFIX,lanindex.com
 DOMAIN-SUFFIX,lanjie100.com
+DOMAIN-SUFFIX,lanjiemao.com
 DOMAIN-SUFFIX,lanjingads.com
 DOMAIN-SUFFIX,lanjinger.com
 DOMAIN-SUFFIX,lanjingerp.com

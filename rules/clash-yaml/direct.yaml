@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: mihomo-classical-yaml
-# RULES: 107721
+# RULES: 107722
 payload:
   - DOMAIN-SUFFIX,0.zone
   - DOMAIN-SUFFIX,00.net
@@ -56622,6 +56622,7 @@ payload:
   - DOMAIN-SUFFIX,lanin.tech
   - DOMAIN-SUFFIX,lanindex.com
   - DOMAIN-SUFFIX,lanjie100.com
+  - DOMAIN-SUFFIX,lanjiemao.com
   - DOMAIN-SUFFIX,lanjingads.com
   - DOMAIN-SUFFIX,lanjinger.com
   - DOMAIN-SUFFIX,lanjingerp.com

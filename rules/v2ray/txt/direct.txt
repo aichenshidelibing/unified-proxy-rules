@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: v2ray-geosite-txt
-# RULES: 107498
+# RULES: 107499
 0.zone
 00.net
 000.link
@@ -56621,6 +56621,7 @@ lanhuhu.com
 lanin.tech
 lanindex.com
 lanjie100.com
+lanjiemao.com
 lanjingads.com
 lanjinger.com
 lanjingerp.com
