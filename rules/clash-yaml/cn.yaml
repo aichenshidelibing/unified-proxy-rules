@@ -1,6 +1,6 @@
 # NAME: cn
 # FORMAT: mihomo-domain-yaml
-# RULES: 108655
+# RULES: 108660
 payload:
   - '+.0.zone'
   - '+.00.net'
@@ -14531,6 +14531,7 @@ payload:
   - '+.bingganqy.com'
   - '+.binggo.com'
   - '+.binghelengmei.com'
+  - '+.bingimg.xyz'
   - '+.bingjo.com'
   - '+.binglai.net'
   - '+.binglanggu.com'
@@ -26472,6 +26473,7 @@ payload:
   - '+.debaochina.com'
   - '+.deben.me'
   - '+.debian-cdn.org'
+  - '+.debug.group'
   - '+.debug.moe'
   - '+.debugdump.com'
   - '+.debugo.com'
@@ -33055,6 +33057,7 @@ payload:
   - '+.flash8.net'
   - '+.flash8f.com'
   - '+.flashcat.cloud'
+  - '+.flashduty.com'
   - '+.flashgame163.com'
   - '+.flashgene.com'
   - '+.flashkrypton.com'
@@ -44543,6 +44546,7 @@ payload:
   - '+.houqinbao.com'
   - '+.houqun.net'
   - '+.houquner.com'
+  - '+.hourenlx.com'
   - '+.hourui-arch.net'
   - '+.house086.com'
   - '+.house178.com'
@@ -71808,6 +71812,7 @@ payload:
   - '+.qijiapay.com'
   - '+.qijiayoudao.net'
   - '+.qijilvxing.com'
+  - '+.qijing.net'
   - '+.qijishow.com'
   - '+.qijishu.com'
   - '+.qijiyun.vip'
@@ -85554,7 +85559,6 @@ payload:
   - '+.thz56.com'
   - '+.thzab.com'
   - '+.thztv.net'
-  - '+.thzu.cc'
   - '+.ti-solar.com'
   - '+.ti0s.com'
   - '+.tiamaes.com'
@@ -94851,6 +94855,7 @@ payload:
   - '+.xcxwo.com'
   - '+.xcxymw.com'
   - '+.xcxzww.com'
+  - '+.xcyaigc.com'
   - '+.xcyg.net'
   - '+.xcz.im'
   - '+.xczhmzb.com'

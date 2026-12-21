@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: surge-classical-list
-# RULES: 107724
+# RULES: 107730
 DOMAIN-SUFFIX,0.zone
 DOMAIN-SUFFIX,00.net
 DOMAIN-SUFFIX,000.link
@@ -12445,6 +12445,7 @@ DOMAIN-SUFFIX,baidutt.com
 DOMAIN-SUFFIX,baiduux.com
 DOMAIN-SUFFIX,baiduwaf.com
 DOMAIN-SUFFIX,baiduwebgame.com
+DOMAIN-SUFFIX,baidux.shop
 DOMAIN-SUFFIX,baiduxiaodai.com
 DOMAIN-SUFFIX,baiduxiaoshuo.com
 DOMAIN-SUFFIX,baiduyangguang.org
@@ -14319,6 +14320,7 @@ DOMAIN-SUFFIX,bingforbusiness.com
 DOMAIN-SUFFIX,bingganqy.com
 DOMAIN-SUFFIX,binggo.com
 DOMAIN-SUFFIX,binghelengmei.com
+DOMAIN-SUFFIX,bingimg.xyz
 DOMAIN-SUFFIX,bingjo.com
 DOMAIN-SUFFIX,binglai.net
 DOMAIN-SUFFIX,binglanggu.com
@@ -26194,6 +26196,7 @@ DOMAIN-SUFFIX,deau-cable.com
 DOMAIN-SUFFIX,debaochina.com
 DOMAIN-SUFFIX,deben.me
 DOMAIN-SUFFIX,debian-cdn.org
+DOMAIN-SUFFIX,debug.group
 DOMAIN-SUFFIX,debug.moe
 DOMAIN-SUFFIX,debugdump.com
 DOMAIN-SUFFIX,debugo.com
@@ -44169,6 +44172,7 @@ DOMAIN-SUFFIX,houqigo.com
 DOMAIN-SUFFIX,houqinbao.com
 DOMAIN-SUFFIX,houqun.net
 DOMAIN-SUFFIX,houquner.com
+DOMAIN-SUFFIX,hourenlx.com
 DOMAIN-SUFFIX,hourui-arch.net
 DOMAIN-SUFFIX,house086.com
 DOMAIN-SUFFIX,house178.com
@@ -71198,6 +71202,7 @@ DOMAIN-SUFFIX,qijianzs.com
 DOMAIN-SUFFIX,qijiapay.com
 DOMAIN-SUFFIX,qijiayoudao.net
 DOMAIN-SUFFIX,qijilvxing.com
+DOMAIN-SUFFIX,qijing.net
 DOMAIN-SUFFIX,qijishow.com
 DOMAIN-SUFFIX,qijishu.com
 DOMAIN-SUFFIX,qijiyun.vip
@@ -94040,6 +94045,7 @@ DOMAIN-SUFFIX,xcxvs.com
 DOMAIN-SUFFIX,xcxwo.com
 DOMAIN-SUFFIX,xcxymw.com
 DOMAIN-SUFFIX,xcxzww.com
+DOMAIN-SUFFIX,xcyaigc.com
 DOMAIN-SUFFIX,xcyg.net
 DOMAIN-SUFFIX,xcz.im
 DOMAIN-SUFFIX,xczhmzb.com

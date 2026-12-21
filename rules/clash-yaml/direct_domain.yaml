@@ -1,6 +1,6 @@
 # NAME: direct_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 107495
+# RULES: 107501
 payload:
   - '+.0.zone'
   - '+.00.net'
@@ -12446,6 +12446,7 @@ payload:
   - '+.baiduux.com'
   - '+.baiduwaf.com'
   - '+.baiduwebgame.com'
+  - '+.baidux.shop'
   - '+.baiduxiaodai.com'
   - '+.baiduxiaoshuo.com'
   - '+.baiduyangguang.org'
@@ -14320,6 +14321,7 @@ payload:
   - '+.bingganqy.com'
   - '+.binggo.com'
   - '+.binghelengmei.com'
+  - '+.bingimg.xyz'
   - '+.bingjo.com'
   - '+.binglai.net'
   - '+.binglanggu.com'
@@ -26195,6 +26197,7 @@ payload:
   - '+.debaochina.com'
   - '+.deben.me'
   - '+.debian-cdn.org'
+  - '+.debug.group'
   - '+.debug.moe'
   - '+.debugdump.com'
   - '+.debugo.com'
@@ -44170,6 +44173,7 @@ payload:
   - '+.houqinbao.com'
   - '+.houqun.net'
   - '+.houquner.com'
+  - '+.hourenlx.com'
   - '+.hourui-arch.net'
   - '+.house086.com'
   - '+.house178.com'
@@ -71199,6 +71203,7 @@ payload:
   - '+.qijiapay.com'
   - '+.qijiayoudao.net'
   - '+.qijilvxing.com'
+  - '+.qijing.net'
   - '+.qijishow.com'
   - '+.qijishu.com'
   - '+.qijiyun.vip'
@@ -94041,6 +94046,7 @@ payload:
   - '+.xcxwo.com'
   - '+.xcxymw.com'
   - '+.xcxzww.com'
+  - '+.xcyaigc.com'
   - '+.xcyg.net'
   - '+.xcz.im'
   - '+.xczhmzb.com'
