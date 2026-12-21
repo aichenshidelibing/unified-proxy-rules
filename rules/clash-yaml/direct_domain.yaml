@@ -1,6 +1,6 @@
 # NAME: direct_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 107501
+# RULES: 107506
 payload:
   - '+.0.zone'
   - '+.00.net'
@@ -32780,6 +32780,7 @@ payload:
   - '+.flora009.work'
   - '+.florentiavillage.com'
   - '+.flourish-fs.com'
+  - '+.flova.tv'
   - '+.flowchemchina.com'
   - '+.flower188.com'
   - '+.flowerknows.co'
@@ -60319,6 +60320,7 @@ payload:
   - '+.lyxinhua.com'
   - '+.lyxltv.com'
   - '+.lyxsjmm.com'
+  - '+.lyxx.store'
   - '+.lyxyxx.com'
   - '+.lyy99.com'
   - '+.lyyapp.com'
@@ -70963,6 +70965,7 @@ payload:
   - '+.qianlimafile.com'
   - '+.qianlimazb.com'
   - '+.qianlinkj.com'
+  - '+.qianliu.com'
   - '+.qianlong.com'
   - '+.qianluxiaoshuo.com'
   - '+.qianmaidao.com'
@@ -81964,6 +81967,7 @@ payload:
   - '+.sxjmfxky.com'
   - '+.sxjntech.com'
   - '+.sxjtyhjt.com'
+  - '+.sxjx.fun'
   - '+.sxjxsc0.org'
   - '+.sxjybk.com'
   - '+.sxjyxh.com'
@@ -94818,6 +94822,7 @@ payload:
   - '+.xiaokjwl.com'
   - '+.xiaokjwl66.com'
   - '+.xiaokuai.com'
+  - '+.xiaokuaicdn.com'
   - '+.xiaokuihua.net'
   - '+.xiaokusha.com'
   - '+.xiaolachuxing.com'

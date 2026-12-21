@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 03:53:14 UTC",
+  "updated_at": "2026-12-21 17:33:55 UTC",
   "conflict_priority": [
     "reject",
     "proxy",
@@ -13,12 +13,12 @@
   },
   "totals": {
     "categories": 40,
-    "raw_entries": 1337841,
-    "exact_duplicates_removed": 806335,
-    "subdomain_collapsed": 5258,
+    "raw_entries": 1337849,
+    "exact_duplicates_removed": 806336,
+    "subdomain_collapsed": 5260,
     "cidr_collapsed": 3597,
     "conflict_removed": 3010,
-    "final_entries": 519641,
+    "final_entries": 519646,
     "reduction_percent": 61.16
   },
   "categories": [
@@ -233,15 +233,15 @@
       "name": "direct",
       "sources_loaded": 18,
       "sources_failed": 0,
-      "raw_entries": 438011,
+      "raw_entries": 438019,
       "invalid_entries": 0,
-      "after_exact_dedup": 112645,
-      "subdomain_collapsed": 2155,
+      "after_exact_dedup": 112652,
+      "subdomain_collapsed": 2157,
       "cidr_collapsed": 0,
       "conflict_removed": 2760,
-      "final_total": 107730,
+      "final_total": 107735,
       "breakdown": {
-        "domain_suffix": 107359,
+        "domain_suffix": 107364,
         "domain_full": 142,
         "domain_wildcard": 0,
         "domain_keyword": 3,
