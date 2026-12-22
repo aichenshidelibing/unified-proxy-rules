@@ -1,6 +1,6 @@
 # NAME: proxy_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 26501
+# RULES: 26502
 payload:
   - '+.000webhost.com'
   - '+.01.org'
@@ -23976,6 +23976,7 @@ payload:
   - '+.voicettank.org'
   - '+.vokevr.com'
   - '+.vol.moe'
+  - '+.volna.top'
   - '+.volvo'
   - '+.volvo-truck.nl'
   - '+.volvo.ca'

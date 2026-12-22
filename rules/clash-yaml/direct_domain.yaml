@@ -1,6 +1,6 @@
 # NAME: direct_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 107506
+# RULES: 107510
 payload:
   - '+.0.zone'
   - '+.00.net'
@@ -316,6 +316,7 @@ payload:
   - '+.029k.com'
   - '+.029lvwo.com'
   - '+.029wsw.com'
+  - '+.029xxj.com'
   - '+.029xxw.com'
   - '+.029zp.com'
   - '+.02d.com'
@@ -12272,6 +12273,7 @@ payload:
   - '+.b675211.com'
   - '+.b68f0a844eec7fff.com'
   - '+.b6r.com'
+  - '+.b7du3wmxlz.com'
   - '+.b7f3192.com'
   - '+.b83d11444463a621.com'
   - '+.b8kk.com'
@@ -16792,6 +16794,7 @@ payload:
   - '+.caein.com'
   - '+.caeri-te.com'
   - '+.caes.store'
+  - '+.caetar.com'
   - '+.caexpo.com'
   - '+.caexpo.org'
   - '+.cafachine.com'
@@ -31962,6 +31965,7 @@ payload:
   - '+.feiliao.com'
   - '+.feilihua.com'
   - '+.feiliks.com'
+  - '+.feilingheit.com'
   - '+.feilixi888.com'
   - '+.feilu.cc'
   - '+.feilvway.com'

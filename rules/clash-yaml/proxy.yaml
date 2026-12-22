@@ -1,6 +1,6 @@
 # NAME: proxy
 # FORMAT: mihomo-classical-yaml
-# RULES: 26653
+# RULES: 26654
 payload:
   - DOMAIN-SUFFIX,000webhost.com
   - DOMAIN-SUFFIX,01.org
@@ -23976,6 +23976,7 @@ payload:
   - DOMAIN-SUFFIX,voicettank.org
   - DOMAIN-SUFFIX,vokevr.com
   - DOMAIN-SUFFIX,vol.moe
+  - DOMAIN-SUFFIX,volna.top
   - DOMAIN-SUFFIX,volvo
   - DOMAIN-SUFFIX,volvo-truck.nl
   - DOMAIN-SUFFIX,volvo.ca

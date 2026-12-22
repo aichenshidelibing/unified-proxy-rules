@@ -1,6 +1,6 @@
 # NAME: encrypted-dns
 # FORMAT: mihomo-domain-text
-# RULES: 3558
+# RULES: 3572
 +.003153.xyz
 +.0815cloud.de
 +.0ms.dev
@@ -99,6 +99,7 @@
 +.adblock.indianets.net
 +.adblock.krctech.dev
 +.adblock.leenit.kr
++.adblock.mask.ad
 +.adblock.mydns.network
 +.adblock.opendoh.com
 +.adblock.renedis.nl
@@ -119,6 +120,7 @@
 +.adfreemb.duckdns.org
 +.adg-home.duckdns.org
 +.adg-nl.h4nt3r.com
++.adg-s1.delton.site
 +.adg-s2.delton.site
 +.adg-s3.delton.site
 +.adg.041312.xyz
@@ -143,6 +145,7 @@
 +.adg.tshost.no
 +.adg.twilightparadox.com
 +.adg.yybyy.wiki
++.adg1.minhtuan.name.vn
 +.adg5yvi.ngatngay.net
 +.adgaurd.kazhdom.ir
 +.adgh-fj73eq29hrgf37278.peterge.de
@@ -164,6 +167,7 @@
 +.adguard-us1.cloudmini.net
 +.adguard-us2.cloudmini.net
 +.adguard-vn2.cloudmini.net
++.adguard.0325.ru
 +.adguard.134514.xyz
 +.adguard.19151120.xyz
 +.adguard.aa4.co.uk
@@ -219,6 +223,7 @@
 +.adguard.ext.devkon.org
 +.adguard.eyadmojahed.ddnsgeek.com
 +.adguard.fam-rodenburg.nl
++.adguard.fraiss-kollmanitsch.at
 +.adguard.frece.de
 +.adguard.gambini.org
 +.adguard.gattow.com
@@ -254,6 +259,7 @@
 +.adguard.lege.despagne.net
 +.adguard.llf520.dpdns.org
 +.adguard.londonwebnerd.cloud
++.adguard.lubchenkoys.ru
 +.adguard.lucarius.nl
 +.adguard.maison.gifino.fr
 +.adguard.manmademagic.com
@@ -690,6 +696,7 @@
 +.comss.one
 +.connect-with.click
 +.connectdns.hardon.cc
++.contact.40spb.uk
 +.corancy.ddnsfree.com
 +.cph01.dnscry.pt
 +.cpru.dolbankoinc.lol
@@ -792,6 +799,8 @@
 +.dns-cybersec.nordthreatprotection.com
 +.dns-family.adguard.com
 +.dns-family.esegece.com
++.dns-filter.fmt-2.serverforge.org
++.dns-filter.serverforge.org
 +.dns-free.link
 +.dns-gcp.aaflalo.me
 +.dns-idx1.itsec.my.id
@@ -878,6 +887,7 @@
 +.dns.akuma-labs.duckdns.org
 +.dns.albony.xyz
 +.dns.aliyun.com
++.dns.alkhateb.de
 +.dns.alloxr.info
 +.dns.almir1904.eu
 +.dns.alvosec.com
@@ -1036,6 +1046,7 @@
 +.dns.deldown.de
 +.dns.deltain.ru
 +.dns.demon-inc.tw
++.dns.deuzenne.net
 +.dns.dev-umbrellagov.com
 +.dns.dewei.dev
 +.dns.dgea.fr
@@ -1548,6 +1559,7 @@
 +.dns.reytech.web.id
 +.dns.rgnv.dev
 +.dns.rhscz.eu
++.dns.rhz.bid
 +.dns.rin.sh
 +.dns.rinux.win
 +.dns.rjls.me
@@ -2754,6 +2766,7 @@
 +.nat64.tuxis.nl
 +.naujas123.duckdns.org
 +.ncl01.dnscry.pt
++.nd.knnomsk.ru
 +.nd.lgprk.com
 +.nebula.tru.io
 +.nelsonleung.org
@@ -3122,6 +3135,7 @@
 +.se-gate.anyhome.fr
 +.sea01.dnscry.pt
 +.sec.iamninja.ru
++.secdnsencr.duckdns.org
 +.secure-dns.gridlax.com
 +.secure-dns.pleumkungz.com
 +.secure.anudeep.me
@@ -3325,7 +3339,6 @@
 +.unasw.eu
 +.uncensored-dot.dnswarden.com
 +.uncensoreddns.org
-+.unfiltered.adguarddns.com
 +.unfiltered.joindns4.eu
 +.unicast.censurfridns.dk
 +.unicast.censurfridns.nu
@@ -3376,6 +3389,7 @@
 +.v971850.macloud.host
 +.vadim.online
 +.vasiliysoldatkin.ru
++.vasya-dns.duckdns.org
 +.vasya-sad.px.i81.ru
 +.vasya.vpn.i81.ru
 +.vd.i81.ru
