@@ -1,0 +1,6 @@
+# NAME: huggingface
+# FORMAT: v2ray-geosite-txt
+# RULES: 3
+hf.co
+hf.space
+huggingface.co

@@ -1,0 +1,12 @@
+# NAME: hoyoverse
+# FORMAT: mihomo-domain-yaml
+# RULES: 8
+payload:
+  - '+.genshinimpact.com'
+  - '+.honkaiimpact3.com'
+  - '+.honkaistarrail.com'
+  - '+.hoyo.link'
+  - '+.hoyolab.com'
+  - '+.hoyoverse.com'
+  - '+.n0vadesktop.com'
+  - '+.zenlesszonezero.com'

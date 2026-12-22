@@ -1,0 +1,10 @@
+# NAME: notion
+# FORMAT: v2ray-geosite-txt
+# RULES: 7
+notion-static.com
+notion-status.com
+notion.com
+notion.new
+notion.site
+notion.so
+notionusercontent.com

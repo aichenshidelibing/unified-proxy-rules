@@ -1,0 +1,8 @@
+# NAME: cursor
+# FORMAT: v2ray-geosite-txt
+# RULES: 5
+cursor-cdn.com
+cursor.com
+cursor.sh
+cursorapi.com
+cursorvm.com

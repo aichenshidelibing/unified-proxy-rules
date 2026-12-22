@@ -1,6 +1,6 @@
 # NAME: proxy
 # FORMAT: mihomo-classical-yaml
-# RULES: 26654
+# RULES: 26651
 payload:
   - DOMAIN-SUFFIX,000webhost.com
   - DOMAIN-SUFFIX,01.org
@@ -16324,7 +16324,6 @@ payload:
   - DOMAIN-SUFFIX,nekora.main.jp
   - DOMAIN-SUFFIX,nekoslovakia.net
   - DOMAIN-SUFFIX,nekoxxx.com
-  - DOMAIN-SUFFIX,nelreports.net
   - DOMAIN-SUFFIX,nenastran.com
   - DOMAIN-SUFFIX,nenitas.club
   - DOMAIN-SUFFIX,nentindo.net
@@ -24461,7 +24460,6 @@ payload:
   - DOMAIN-SUFFIX,webtoons.com
   - DOMAIN-SUFFIX,webtoonscorp.com
   - DOMAIN-SUFFIX,webtype.com
-  - DOMAIN-SUFFIX,webvisor.org
   - DOMAIN-SUFFIX,webwarper.net
   - DOMAIN-SUFFIX,wechatlawsuit.com
   - DOMAIN-SUFFIX,weebly.com
@@ -25728,7 +25726,6 @@ payload:
   - DOMAIN-SUFFIX,yande.re
   - DOMAIN-SUFFIX,yandex
   - DOMAIN-SUFFIX,yandex-bank.net
-  - DOMAIN-SUFFIX,yandex-metrica.ru
   - DOMAIN-SUFFIX,yandex-team.com
   - DOMAIN-SUFFIX,yandex-team.ru
   - DOMAIN-SUFFIX,yandex.aero

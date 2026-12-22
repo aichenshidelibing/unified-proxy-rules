@@ -1,6 +1,6 @@
 # NAME: ai
 # FORMAT: v2ray-geosite-txt
-# RULES: 231
+# RULES: 250
 agentclientprotocol.com
 ai.meta.com
 ai.studio
@@ -20,6 +20,7 @@ anythingllm.com
 arena.ai
 artificialanalysis.ai
 bard.google.com
+bolt.new
 cerebras.ai
 chat.com
 chatbotclaude.com
@@ -116,6 +117,7 @@ jules.google
 jules.google.com
 kimi.ai
 kiro.dev
+kling.ai
 labs.google
 labs.google.com
 labstailwind.pa.googleapis.com
@@ -123,6 +125,9 @@ langchain.com
 liveperson.net
 llama.com
 lmstudio.ai
+lovable.app
+lovable.dev
+lovableproject.com
 lovart.ai
 lpsnmedia.net
 magnific.com
@@ -180,6 +185,8 @@ sider.ai
 sora.com
 spicywriter.com
 stitch.withgoogle.com
+suno.ai
+suno.com
 syntx.ai
 tabbit.ai
 talkai.info
@@ -190,6 +197,8 @@ tripo3d.ai
 turn.livekit.cloud
 typesafe.ai
 undetectable.ai
+v0.app
+v0.dev
 vibes.ai
 windsurf.build
 windsurf.com
@@ -210,16 +219,26 @@ full:antigravity.static.usercontent.goog
 full:appsgenaiserver-pa.clients.google.com
 full:appsgenaiserver-pa.clients6.google.com
 full:appsgenaiserver-pa.googleapis.com
+full:browser-intake-datadoghq.com
 full:cloudaicompanion.googleapis.com
 full:cloudcode-pa.googleapis.com
 full:copilot-proxy.githubusercontent.com
+full:copilot-telemetry-service.githubusercontent.com
+full:copilot-telemetry.githubusercontent.com
 full:copilot-workspace.githubnext.com
 full:copilotprodattachments.blob.core.windows.net
 full:daily-cloudcode-pa.googleapis.com
 full:geminiweb-pa.clients.google.com
 full:geminiweb-pa.clients6.google.com
+full:http-intake.logs.us5.datadoghq.com
 full:notebooklm-pa.googleapis.com
 full:notebooklm.googleapis.com
+full:o1158394.ingest.us.sentry.io
+full:o207216.ingest.sentry.io
+full:o207216.ingest.us.sentry.io
+full:o33249.ingest.sentry.io
+full:o33249.ingest.us.sentry.io
+full:openai.qualtrics.com
 full:openaiapi-site.azureedge.net
 full:openaiassets.blob.core.windows.net
 full:openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net

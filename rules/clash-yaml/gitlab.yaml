@@ -1,0 +1,9 @@
+# NAME: gitlab
+# FORMAT: mihomo-domain-yaml
+# RULES: 5
+payload:
+  - '+.gitlab-static.net'
+  - '+.gitlab.com'
+  - '+.gitlab.io'
+  - '+.gitlab.net'
+  - 'gitlab-assets.oss-cn-hongkong.aliyuncs.com'

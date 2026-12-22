@@ -1,6 +1,6 @@
 # NAME: media
 # FORMAT: mihomo-domain-yaml
-# RULES: 1215
+# RULES: 1216
 payload:
   - '+.112263.com'
   - '+.12diasdepresentesdeitunes.com'
@@ -877,6 +877,7 @@ payload:
   - '+.viu.tv'
   - '+.vod360.net'
   - '+.vol.moe'
+  - '+.volna.top'
   - '+.vrv.co'
   - '+.wallhaven.cc'
   - '+.waltdisneystudios.com'

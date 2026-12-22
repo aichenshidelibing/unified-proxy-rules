@@ -1,0 +1,7 @@
+# NAME: huggingface
+# FORMAT: mihomo-domain-yaml
+# RULES: 3
+payload:
+  - '+.hf.co'
+  - '+.hf.space'
+  - '+.huggingface.co'
