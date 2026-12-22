@@ -1,53 +1,61 @@
-# Unified Proxy Rules（多源聚合去重分流规则库）
+# Unified Proxy Rules（多源聚合去重细粒度分流规则库）
 
 [![Build and Publish Unified Proxy Rules](https://github.com/aichenshidelibing/unified-proxy-rules/actions/workflows/build-rules.yml/badge.svg)](https://github.com/aichenshidelibing/unified-proxy-rules/actions/workflows/build-rules.yml)
 
-自动聚合、深度去重、防泄漏冲突消解并发布**全平台代理分流规则集**。所有合并后的规则文件直接存放在本仓库的 [`rules/`](rules/) 目录中，**Clash / Mihomo / OpenClash / Surge / Loon / Quantumult X / Shadowrocket 统一优先使用 `.list` 格式**，同时完整兼容 `.yaml`、sing-box `.json`/`.srs`、V2Ray `.txt`/`geosite.dat`/`geoip.dat` 及可选的 `.mrs`。
+自动聚合、深度去重、防泄漏冲突消解并发布**全平台细粒度代理分流规则集**。所有合并后的规则文件**全部以展开单文件直接发布（全仓库与 Release 均零压缩包）**，**Clash / Mihomo / OpenClash / Surge / Loon / Quantumult X / Shadowrocket 统一优先使用 `.list` 格式**，同时完整兼容 `.yaml`、sing-box `.json`/`.srs`、V2Ray `.txt`/`geosite.dat`/`geoip.dat` 及 Mihomo `.mrs`。
 
 ---
 
-## 聚合的 4 个上游权威仓库
+## 聚合的权威上游仓库
 
 | 上游仓库 | 贡献内容 |
 | :--- | :--- |
-| [Loyalsoldier/v2ray-rules-dat](https://github.com/Loyalsoldier/v2ray-rules-dat) | 直连、代理、广告、Apple CN、Google CN、Windows 更新/隐私、GFW、GreatFire 全量域名库 |
+| [Loyalsoldier/v2ray-rules-dat](https://github.com/Loyalsoldier/v2ray-rules-dat) | 直连、代理、广告、Apple CN、Google CN、Windows 更新/遥测、GFW、GreatFire 全量域名库 |
 | [Loyalsoldier/clash-rules](https://github.com/Loyalsoldier/clash-rules) | Clash 核心域名、CN/LAN/Telegram CIDR、非中国 TLD 与直连本地进程名 |
-| [DustinWin/ruleset_geodata](https://github.com/DustinWin/ruleset_geodata) | AI、流媒体（YouTube/Netflix/Disney+/Spotify/TikTok 等）、游戏、FakeIP 过滤、测速、BT Tracker 等精细分类 |
+| [DustinWin/ruleset_geodata](https://github.com/DustinWin/ruleset_geodata) | AI、流媒体（YouTube/Netflix/Disney+/Spotify/TikTok 等）、游戏、FakeIP 过滤、测速、BT Tracker |
 | [Aethersailor/Custom_OpenClash_Rules](https://github.com/Aethersailor/Custom_OpenClash_Rules) | 防泄漏自定义代理/直连补充、Steam CDN、游戏下载 CDN、加密 DNS、Tailscale STUN、大陆 IPTV |
+| [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) & [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script) | 细粒度拆分源（OpenAI/Claude/Gemini/GitHub/Telegram/Twitter/Discord/Steam/Epic/PlayStation/Xbox/Nintendo/国内大厂/轻量广告与隐私拦截/海外主流 IP 段等） |
 
-> 共聚合 **40 个全量规则分类、90 个上游数据源**，原始总计 **132 万+ 条**，经四级去重折叠与防泄漏冲突消解后精简至 **51 万+ 条有效规则**（精简率约 **61.6%**），详细明细见 [`rules/REPORT.md`](rules/REPORT.md)。
+> 每次构建均启用 `--strict` 与条数严格一致性校验（0 失败源、0 空分类、报告与导出文件条数精确对齐），最新分类统计与跨分类唯一规则总数详见 [`rules/REPORT.md`](rules/REPORT.md)。
 
 ---
 
-## 仓库目录结构（直接打开 `rules/` 即可浏览全部规则）
+## 细粒度规则分类总览（100+ 细分规则集）
+
+| 分组 | 包含分类 |
+| :--- | :--- |
+| **核心综合与广告防泄漏** | `reject`（全量广告）、`reject-lite`（轻量广告）、`privacy`（隐私遥测）、`httpdns-cn`（国内 HTTPDNS 拦截）、`proxy`、`direct`、`gfw`、`tld-not-cn`、`cn`、`cn-lite` |
+| **局域网与基础 IP/进程** | `private`、`privateip`、`cnip`、`applications` |
+| **AI 平台细分** | `ai`（总集）、`openai`、`claude`、`gemini`、`copilot`、`perplexity`、`xai`、`cursor`、`huggingface` |
+| **社交与通讯** | `telegram`、`telegramip`、`twitter`、`twitterip`、`discord`、`reddit`、`facebook`、`facebookip`、`instagram`、`whatsapp`、`line`、`slack`、`zoom` |
+| **科技大厂 / 云与开发** | `google`（全量海外）、`google-cn`、`googlefcm`、`googleip`、`apple`（全量海外）、`apple-cn`、`icloud`、`microsoft`（全量海外）、`microsoft-cn`、`onedrive`、`github`、`gitlab`、`dev`、`docker`、`cloudflare`、`cloudflareip`、`aws`、`vercel`、`amazon`、`paypal`、`scholar`、`wikimedia`、`notion`、`adobe`、`crypto` |
+| **流媒体与二次元** | `media`、`youtube`、`netflix`、`netflixip`、`disney`、`appletv`、`primevideo`、`max`、`hulu`、`twitch`、`spotify`、`tiktok`、`bilibili`、`biliintl`、`bahamut`、`niconico`、`pixiv`、`iptv-cn` |
+| **游戏平台与下载 CDN** | `games`、`games-cn`、`steam`、`steam-cn`、`steam-cdn`、`game-download-cdn`、`epic`、`ea`、`ubisoft`、`blizzard`、`riot`、`playstation`、`xbox`、`nintendo`、`hoyoverse` |
+| **国内大厂细分** | `wechat`、`tencent`、`alibaba`、`bytedance`、`douyin`、`baidu`、`jd`、`netease`、`xiaomi`、`huawei`、`iqiyi`、`youku` |
+| **网络工具与辅助** | `encrypted-dns`、`fakeip-filter`、`networktest`、`speedtest`、`trackerslist`、`tailscale-stun`、`talkatone` |
+
+---
+
+## 仓库目录结构（零压缩包，直接浏览或订阅）
 
 ```text
 unified-proxy-rules/
 ├── rules/                      # ★ 自动生成的全部合并规则（每 8 小时自动同步更新）
-│   ├── clash/                  # ★ 主力推荐：通用古典 .list（Clash/Mihomo/OpenClash/Surge/Loon/QX/小火箭 全兼容）
-│   │   ├── direct.list         #   国内直连（~10.9 万条）
-│   │   ├── proxy.list          #   海外代理（~2.65 万条）
-│   │   ├── reject.list         #   广告拦截（~22.7 万条）
-│   │   ├── cnip.list           #   中国大陆 IP 段（~9,500+ 条）
-│   │   ├── private.list        #   局域网域名
-│   │   ├── privateip.list      #   局域网 IP 段
-│   │   ├── ai.list             #   主流 AI 服务
-│   │   ├── gfw.list            #   GFW & GreatFire
-│   │   └── ...                 #   共 40 个完整分类 .list
-│   ├── clash-domain/           # Clash / Mihomo 精简 text 格式 .list（+.example.com / CIDR，适合 domain/ipcidr 模式）
+│   ├── clash/                  # ★ 主力推荐：通用古典 .list（Clash/Mihomo/OpenClash/Surge/Loon/QX/小火箭全兼容，与有效分类严格 1:1）
+│   ├── clash-domain/           # Mihomo/Clash 精简 text 格式 .list（+.example.com / CIDR，混合分类自动拆出 *_ip.list）
 │   ├── clash-yaml/             # Clash / Mihomo YAML 格式 .yaml（兼容旧版 Clash）
 │   ├── sing-box/               # sing-box Rule-Set JSON 格式 .json
 │   ├── v2ray/
 │   │   ├── txt/                # V2Ray / Xray 纯文本域名列表 .txt
 │   │   └── ip/                 # V2Ray / Xray 纯文本 IP 列表 .txt
-│   ├── REPORT.md               # 每次构建的去重、折叠、冲突统计明细表
+│   ├── REPORT.md               # 每次构建的去重、折叠、冲突、跨分类唯一总数与各目录文件数核对表
 │   └── stats.json              # 机器可读统计数据
 ├── config/sources.json         # 上游数据源清单与冲突优先级配置
 ├── custom/                     # 个人补充规则与最高优先级强制覆盖规则（详见 custom/README.md）
 └── examples/                   # 开箱即用的各客户端配置模板
 ```
 
-> **二进制格式兼容性**：如果你需要 `geosite.dat`、`geoip.dat`、sing-box `.srs` 或 Mihomo `.mrs`，每次自动构建也会同步发布到 [`release` 分支](https://github.com/aichenshidelibing/unified-proxy-rules/tree/release) 和 [GitHub Releases (`latest`)](https://github.com/aichenshidelibing/unified-proxy-rules/releases/tag/latest)。
+> **二进制格式与零压缩包发布**：`geosite.dat`、`geoip.dat`、sing-box `.srs` 与 Mihomo `.mrs` 均以**未压缩单文件**同步发布到 [`release` 分支](https://github.com/aichenshidelibing/unified-proxy-rules/tree/release) 和 [GitHub Releases (`latest`)](https://github.com/aichenshidelibing/unified-proxy-rules/releases/tag/latest)，不产生任何 `.tar.gz` 或 `.zip` 压缩包。
 
 ---
 
@@ -59,23 +67,8 @@ unified-proxy-rules/
   `https://fastly.jsdelivr.net/gh/aichenshidelibing/unified-proxy-rules@main/rules/clash/<分类名>.list`
 - **Mihomo/Clash `domain`/`ipcidr` 精简 `.list`**：
   `https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/clash-domain/<分类名>.list`
-- **二进制文件（`geosite.dat` / `geoip.dat` / `.srs` / `.mrs`）**：
+- **二进制单文件（`geosite.dat` / `geoip.dat` / `<分类名>.srs` / `<分类名>.mrs`）**：
   `https://github.com/aichenshidelibing/unified-proxy-rules/releases/download/latest/<文件名>`
-
-### 常用 `.list` 直链速查
-
-| 分类 | 说明 | `rules/clash/*.list` 通用直链 |
-| :--- | :--- | :--- |
-| `direct` | 国内直连合集 | `.../main/rules/clash/direct.list` |
-| `proxy` | 海外代理合集 | `.../main/rules/clash/proxy.list` |
-| `reject` | 广告与隐私拦截 | `.../main/rules/clash/reject.list` |
-| `cnip` | 中国大陆 IPv4/IPv6 | `.../main/rules/clash/cnip.list` |
-| `private` | 局域网私有域名 | `.../main/rules/clash/private.list` |
-| `privateip` | 局域网保留 IP | `.../main/rules/clash/privateip.list` |
-| `ai` | OpenAI/Claude/Gemini 等 | `.../main/rules/clash/ai.list` |
-| `gfw` | GFW & GreatFire | `.../main/rules/clash/gfw.list` |
-| `telegramip` | Telegram IP 段 | `.../main/rules/clash/telegramip.list` |
-| `applications` | 本地直连进程名 | `.../main/rules/clash/applications.list` |
 
 完整客户端配置模板见 [`examples/`](examples/)：
 - Clash / Mihomo / OpenClash（`.list`）：[`examples/mihomo-rule-providers.yaml`](examples/mihomo-rule-providers.yaml)
@@ -86,28 +79,13 @@ unified-proxy-rules/
 
 ## 核心去重与防泄漏能力
 
-- **全格式自动解析**：兼容 `sing-box JSON`、`Clash YAML`、`Surge/OpenClash .list`、`V2Ray .txt`、通配域名（`time.*.com`）、`AdGuard ||domain^` 与 `Hosts`。
+- **全格式自动解析**：兼容 `sing-box JSON`、`Clash YAML`、`Surge/OpenClash .list`、`Mihomo text`、`V2Ray .txt`、通配域名（`time.*.com`）、`AdGuard ||domain^` 与 `Hosts`。
 - **四级深度优化**：
   1. 归一化清洗（小写、IDNA Punycode、去注释与脏数据）
-  2. 精确去重（跨 4 个仓库去重 80 万+ 条重复项）
+  2. 同次构建 URL 去重复用 + 跨源精确去重
   3. 子域名树折叠（存在 `+.example.com` 时自动剔除冗余的 `+.a.example.com` 与 `www.example.com`）
   4. IPv4 / IPv6 网段自动合并（折叠重叠与相邻 CIDR）
-- **防泄漏冲突裁决**：默认按 `自定义强制覆盖 (force-*)` > `reject` > `proxy` > `direct` 裁决，同一域名或其子域同时出现在上游直连与代理中时自动偏向走代理，防止 DNS 污染。
-
----
-
-## 自动更新机制（每 8 小时自动更新）
-
-工作流 [`.github/workflows/build-rules.yml`](.github/workflows/build-rules.yml) 已配置每 8 小时自动拉取 4 个上游最新规则、重新合并去重并更新 `rules/` 目录与 Release：
-
-```yaml
-on:
-  schedule:
-    # UTC 00:00 / 08:00 / 16:00（北京时间 08:00 / 16:00 / 00:00）
-    - cron: "0 */8 * * *"
-```
-
-同时支持手动在 **Actions → Build and Publish Unified Proxy Rules → Run workflow** 立即触发构建。
+- **防泄漏冲突裁决**：默认按 `自定义强制覆盖 (force-*)` > `reject` > `proxy` > `direct` 裁决，并对 `cn` / `cn-lite` 级联剔除与 `reject`/`proxy` 冲突的域名，确保子集关系严谨且不泄漏。
 
 ---
 
@@ -135,9 +113,9 @@ on:
 # 运行单元测试（无需联网）
 PYTHONPATH=src python -m unittest discover -s tests -v
 
-# 拉取全量上游并本地构建
-PYTHONPATH=src python -m rule_merger build --output dist --cache-ttl 3600
+# 拉取全量上游并严格模式本地构建
+PYTHONPATH=src python -m rule_merger build --output dist --cache-ttl 3600 --strict
 
-# 校验构建结果
+# 严格校验构建结果（校验 0 失败源、0 空分类、条数对齐、0 压缩包）
 PYTHONPATH=src python -m rule_merger verify --output dist
 ```

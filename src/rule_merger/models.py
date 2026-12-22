@@ -109,6 +109,11 @@ class RuleSet:
         self.invalid_count += other.invalid_count
 
     @property
+    def extra_package_names(self) -> set[str]:
+        """Package names not already represented in `process_name` (avoids double counting)."""
+        return self.package_name - self.process_name
+
+    @property
     def total_rules(self) -> int:
         return (
             len(self.domain_suffix)
@@ -119,7 +124,7 @@ class RuleSet:
             + len(self.ip_cidr)
             + len(self.ip_cidr6)
             + len(self.process_name)
-            + len(self.package_name)
+            + len(self.extra_package_names)
             + len(self.dst_port)
             + len(self.src_port)
             + len(self.ip_asn)
@@ -175,10 +180,9 @@ class RuleSet:
         stats.final_domain_regex = len(self.domain_regex)
         stats.final_ip_cidr = len(self.ip_cidr)
         stats.final_ip_cidr6 = len(self.ip_cidr6)
-        stats.final_process_name = len(self.process_name)
+        stats.final_process_name = len(self.process_name | self.package_name)
         stats.final_other_classical = (
-            len(self.package_name)
-            + len(self.dst_port)
+            len(self.dst_port)
             + len(self.src_port)
             + len(self.ip_asn)
             + len(self.other_classical)
