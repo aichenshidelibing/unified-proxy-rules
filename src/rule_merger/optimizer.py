@@ -179,6 +179,7 @@ def resolve_conflicts(
     priority_chain: list[str],
     conflict_mode: str = "subdomain",
     force_overrides: dict[str, RuleSet] | None = None,
+    sub_priority_rules: dict[str, list[str]] | None = None,
 ) -> None:
     """Resolve cross-category conflicts according to priority_chain (highest first).
 
@@ -190,6 +191,10 @@ def resolve_conflicts(
     If `force_overrides` is provided (e.g. {"direct": force_direct_rs, "proxy": force_proxy_rs,
     "reject": force_reject_rs}), those rules are forcefully removed from all OTHER categories
     in `priority_chain` and injected into their target category at highest priority!
+
+    If `sub_priority_rules` is provided (e.g. {"cn": ["reject", "proxy"], "cn-lite": ["reject", "proxy"]}),
+    each listed subcategory also has higher-priority categories subtracted so subsets like `cn`
+    never exceed `direct` or leak proxy/ad domains.
     """
     if conflict_mode == "none":
         return
@@ -243,3 +248,39 @@ def resolve_conflicts(
         seen_fulls.update(rs.domain_full)
         seen_v4.extend(ipaddress.IPv4Network(c, strict=False) for c in rs.ip_cidr)
         seen_v6.extend(ipaddress.IPv6Network(c, strict=False) for c in rs.ip_cidr6)
+
+    # Step 3: Apply secondary conflict resolution to configured subcategories (e.g. cn, cn-lite)
+    if sub_priority_rules:
+        cached_v4: dict[str, list[ipaddress.IPv4Network]] = {}
+        cached_v6: dict[str, list[ipaddress.IPv6Network]] = {}
+
+        for sub_cat, higher_cats in sub_priority_rules.items():
+            if sub_cat not in rulesets:
+                continue
+            higher_suffixes: set[str] = set()
+            higher_fulls: set[str] = set()
+            higher_v4: list[ipaddress.IPv4Network] = []
+            higher_v6: list[ipaddress.IPv6Network] = []
+
+            for hcat in higher_cats:
+                if hcat not in rulesets:
+                    continue
+                hrs = rulesets[hcat]
+                higher_suffixes.update(hrs.domain_suffix)
+                higher_fulls.update(hrs.domain_full)
+                if hcat not in cached_v4:
+                    cached_v4[hcat] = [ipaddress.IPv4Network(c, strict=False) for c in hrs.ip_cidr]
+                    cached_v6[hcat] = [ipaddress.IPv6Network(c, strict=False) for c in hrs.ip_cidr6]
+                higher_v4.extend(cached_v4[hcat])
+                higher_v6.extend(cached_v6[hcat])
+
+            if higher_suffixes or higher_fulls or higher_v4 or higher_v6:
+                removed = _subtract_higher_priority(
+                    rulesets[sub_cat],
+                    higher_suffixes,
+                    higher_fulls,
+                    higher_v4,
+                    higher_v6,
+                    mode=conflict_mode,
+                )
+                stats_map[sub_cat].conflict_removed += removed

@@ -1,21 +1,20 @@
 {
   "conflict_resolution": {
     "priority": ["reject", "proxy", "direct"],
+    "sub_priority_rules": {
+      "cn": ["reject", "proxy"],
+      "cn-lite": ["reject", "proxy"]
+    },
     "mode": "subdomain",
-    "description": "Anti-leak priority: Reject > Custom Force Overrides > Proxy > Direct"
+    "description": "Anti-leak priority: Custom Force Overrides > Reject > Proxy > Direct (with cn / cn-lite cascaded)"
   },
   "categories": {
     "reject": {
-      "description": "广告拦截、隐私追踪与恶意域名（合并四大源）",
+      "description": "广告拦截、隐私追踪与恶意域名（全量多源合并）",
       "sources": [
         {
           "name": "Loyalsoldier/v2ray-rules-dat: reject-list.txt",
           "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/reject-list.txt",
-          "format": "v2ray_txt"
-        },
-        {
-          "name": "Loyalsoldier/v2ray-rules-dat: reject-tld-list.txt",
-          "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/reject-tld-list.txt",
           "format": "v2ray_txt"
         },
         {
@@ -32,6 +31,46 @@
           "name": "DustinWin/ruleset_geodata: ads.json",
           "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/ads.json",
           "format": "singbox_json"
+        }
+      ]
+    },
+    "reject-lite": {
+      "description": "轻量广告拦截（适合路由器与移动端低内存场景）",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: category-ads-all.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ads-all.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "privacy": {
+      "description": "隐私追踪与系统遥测拦截（含 Windows 遥测）",
+      "sources": [
+        {
+          "name": "Loyalsoldier/v2ray-rules-dat: win-spy.txt",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/win-spy.txt",
+          "format": "v2ray_txt"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: category-telemetry.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-telemetry.list",
+          "format": "mihomo_text"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: win-spy.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/win-spy.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "httpdns-cn": {
+      "description": "中国大陆 HTTPDNS 域名（可按需拦截防 DNS 绕过泄漏）",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: category-httpdns-cn.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-httpdns-cn.list",
+          "format": "mihomo_text"
         }
       ]
     },
@@ -91,7 +130,7 @@
       ]
     },
     "direct": {
-      "description": "国内直连合集（含中国域名、Apple/Google/Microsoft CN、Steam/游戏下载 CDN）",
+      "description": "国内直连合集（含中国域名、Apple/Google/Microsoft CN、Steam/游戏下载 CDN、大陆 IPTV）",
       "sources": [
         {
           "name": "Loyalsoldier/v2ray-rules-dat: direct-list.txt",
@@ -211,7 +250,7 @@
       ]
     },
     "cn": {
-      "description": "中国大陆常见域名（精简于 direct）",
+      "description": "中国大陆常见域名（已执行防泄漏冲突消解，严格为 direct 子集）",
       "sources": [
         {
           "name": "Loyalsoldier/v2ray-rules-dat: china-list.txt",
@@ -226,7 +265,7 @@
       ]
     },
     "cn-lite": {
-      "description": "中国大陆常用域名精简版",
+      "description": "中国大陆常用域名精简版（已执行防泄漏冲突消解）",
       "sources": [
         {
           "name": "DustinWin/ruleset_geodata: cn-lite.json",
@@ -312,21 +351,6 @@
         }
       ]
     },
-    "telegramip": {
-      "description": "Telegram 服务器 IP 网段",
-      "sources": [
-        {
-          "name": "Loyalsoldier/clash-rules: telegramcidr.txt",
-          "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/telegramcidr.txt",
-          "format": "clash_yaml"
-        },
-        {
-          "name": "DustinWin/ruleset_geodata: telegramip.json",
-          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/telegramip.json",
-          "format": "singbox_json"
-        }
-      ]
-    },
     "applications": {
       "description": "常见直连本地进程名（下载工具、代理核心、局域网工具等）",
       "sources": [
@@ -342,53 +366,251 @@
         }
       ]
     },
+
     "ai": {
-      "description": "主流 AI 服务（OpenAI / Claude / Gemini / Copilot 等）",
+      "description": "主流海外 AI 服务合集（OpenAI / Claude / Gemini / Copilot / Perplexity / xAI 等）",
       "sources": [
         {
           "name": "DustinWin/ruleset_geodata: ai.json",
           "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/ai.json",
           "format": "singbox_json"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: category-ai-!cn.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.list",
+          "format": "mihomo_text"
         }
       ]
     },
-    "apple": {
-      "description": "Apple & iCloud 服务域名",
+    "openai": {
+      "description": "OpenAI / ChatGPT 域名",
       "sources": [
         {
-          "name": "Loyalsoldier/clash-rules: apple.txt",
-          "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/apple.txt",
-          "format": "clash_yaml"
-        },
-        {
-          "name": "Loyalsoldier/clash-rules: icloud.txt",
-          "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/icloud.txt",
-          "format": "clash_yaml"
+          "name": "MetaCubeX/meta-rules-dat: openai.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/openai.list",
+          "format": "mihomo_text"
         }
       ]
     },
-    "apple-cn": {
-      "description": "Apple 中国大陆可直连服务域名",
+    "claude": {
+      "description": "Anthropic / Claude 域名",
       "sources": [
         {
-          "name": "Loyalsoldier/v2ray-rules-dat: apple-cn.txt",
-          "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/apple-cn.txt",
-          "format": "v2ray_txt"
+          "name": "MetaCubeX/meta-rules-dat: anthropic.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/anthropic.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "gemini": {
+      "description": "Google Gemini / AI Studio 域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: google-gemini.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google-gemini.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "copilot": {
+      "description": "GitHub Copilot 域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: github-copilot.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github-copilot.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "perplexity": {
+      "description": "Perplexity AI 域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: perplexity.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/perplexity.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "xai": {
+      "description": "xAI / Grok 域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: xai.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/xai.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "cursor": {
+      "description": "Cursor AI 编辑器域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: cursor.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cursor.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "huggingface": {
+      "description": "Hugging Face 模型与社区域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: huggingface.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/huggingface.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+
+    "telegram": {
+      "description": "Telegram 域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: telegram.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/telegram.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "telegramip": {
+      "description": "Telegram 服务器 IP 网段",
+      "sources": [
+        {
+          "name": "Loyalsoldier/clash-rules: telegramcidr.txt",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/telegramcidr.txt",
+          "format": "clash_yaml"
         },
         {
-          "name": "DustinWin/ruleset_geodata: apple-cn.json",
-          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/apple-cn.json",
+          "name": "DustinWin/ruleset_geodata: telegramip.json",
+          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/telegramip.json",
           "format": "singbox_json"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: geoip/telegram.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/telegram.list",
+          "format": "mihomo_text"
         }
       ]
     },
-    "google": {
-      "description": "Google 全系服务域名",
+    "twitter": {
+      "description": "X / Twitter 域名",
       "sources": [
         {
-          "name": "Loyalsoldier/clash-rules: google.txt",
-          "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/google.txt",
-          "format": "clash_yaml"
+          "name": "MetaCubeX/meta-rules-dat: twitter.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/twitter.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "twitterip": {
+      "description": "X / Twitter IP 网段",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: geoip/twitter.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/twitter.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "discord": {
+      "description": "Discord 域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: discord.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/discord.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "reddit": {
+      "description": "Reddit 域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: reddit.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/reddit.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "facebook": {
+      "description": "Facebook / Meta 核心域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: facebook.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/facebook.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "facebookip": {
+      "description": "Facebook / Meta IP 网段",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: geoip/facebook.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/facebook.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "instagram": {
+      "description": "Instagram 域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: instagram.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/instagram.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "whatsapp": {
+      "description": "WhatsApp 域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: whatsapp.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/whatsapp.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "line": {
+      "description": "LINE 通讯域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: line.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/line.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "slack": {
+      "description": "Slack 域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: slack.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/slack.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "zoom": {
+      "description": "Zoom 视频会议域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: zoom.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/zoom.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+
+    "google": {
+      "description": "Google 全系海外服务域名（修复为真正全量 Google）",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: google.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.list",
+          "format": "mihomo_text"
         }
       ]
     },
@@ -401,9 +623,89 @@
           "format": "v2ray_txt"
         },
         {
+          "name": "Loyalsoldier/clash-rules: google.txt (CN direct)",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/google.txt",
+          "format": "clash_yaml"
+        },
+        {
           "name": "DustinWin/ruleset_geodata: google-cn.json",
           "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/google-cn.json",
           "format": "singbox_json"
+        }
+      ]
+    },
+    "googlefcm": {
+      "description": "Google FCM 消息推送域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: googlefcm.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/googlefcm.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "googleip": {
+      "description": "Google IP 网段",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: geoip/google.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/google.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "apple": {
+      "description": "Apple 全系服务域名（与 apple-cn 区分）",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: apple.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "apple-cn": {
+      "description": "Apple 中国大陆可直连服务域名",
+      "sources": [
+        {
+          "name": "Loyalsoldier/v2ray-rules-dat: apple-cn.txt",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/apple-cn.txt",
+          "format": "v2ray_txt"
+        },
+        {
+          "name": "Loyalsoldier/clash-rules: apple.txt (CN direct)",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/apple.txt",
+          "format": "clash_yaml"
+        },
+        {
+          "name": "DustinWin/ruleset_geodata: apple-cn.json",
+          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/apple-cn.json",
+          "format": "singbox_json"
+        }
+      ]
+    },
+    "icloud": {
+      "description": "Apple iCloud 服务域名",
+      "sources": [
+        {
+          "name": "Loyalsoldier/clash-rules: icloud.txt",
+          "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/icloud.txt",
+          "format": "clash_yaml"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: icloud.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/icloud.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "microsoft": {
+      "description": "Microsoft 全系服务域名（含海外 Office / Azure 等）",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: microsoft.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/microsoft.list",
+          "format": "mihomo_text"
         }
       ]
     },
@@ -427,6 +729,177 @@
         }
       ]
     },
+    "onedrive": {
+      "description": "Microsoft OneDrive 网盘域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: onedrive.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/onedrive.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "github": {
+      "description": "GitHub 域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: github.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "gitlab": {
+      "description": "GitLab 域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: gitlab.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/gitlab.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "dev": {
+      "description": "开发者生态域名合集（包管理器 / 文档 / 云构建等）",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: category-dev.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-dev.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "docker": {
+      "description": "Docker Hub 与镜像仓库域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: docker.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/docker.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "cloudflare": {
+      "description": "Cloudflare 域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: cloudflare.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cloudflare.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "cloudflareip": {
+      "description": "Cloudflare IP 网段",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: geoip/cloudflare.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cloudflare.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "aws": {
+      "description": "Amazon AWS 云服务域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: aws.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/aws.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "vercel": {
+      "description": "Vercel 托管与边缘平台域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: vercel.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/vercel.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "amazon": {
+      "description": "Amazon 综合服务域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: amazon.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/amazon.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "paypal": {
+      "description": "PayPal 支付域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: paypal.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/paypal.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "scholar": {
+      "description": "海外学术数据库与论文网站（IEEE / Springer / arXiv 等）",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: category-scholar-!cn.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-scholar-!cn.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "wikimedia": {
+      "description": "Wikipedia / Wikimedia 维基百科域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: wikimedia.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/wikimedia.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "notion": {
+      "description": "Notion 笔记域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: notion.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/notion.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "adobe": {
+      "description": "Adobe 服务域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: adobe.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/adobe.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "crypto": {
+      "description": "加密货币与主流交易所域名（Binance / OKX 等）",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: category-cryptocurrency.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-cryptocurrency.list",
+          "format": "mihomo_text"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: binance.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/binance.list",
+          "format": "mihomo_text"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: okx.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/okx.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+
     "youtube": {
       "description": "YouTube 域名",
       "sources": [
@@ -454,6 +927,11 @@
           "name": "DustinWin/ruleset_geodata: netflixip.json",
           "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/netflixip.json",
           "format": "singbox_json"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: geoip/netflix.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/netflix.list",
+          "format": "mihomo_text"
         }
       ]
     },
@@ -497,6 +975,26 @@
         }
       ]
     },
+    "hulu": {
+      "description": "Hulu 流媒体域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: hulu.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/hulu.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "twitch": {
+      "description": "Twitch 直播域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: twitch.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/twitch.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
     "spotify": {
       "description": "Spotify 域名",
       "sources": [
@@ -518,12 +1016,52 @@
       ]
     },
     "bilibili": {
-      "description": "Bilibili 域名",
+      "description": "Bilibili 国内域名",
       "sources": [
         {
           "name": "DustinWin/ruleset_geodata: bilibili.json",
           "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/bilibili.json",
           "format": "singbox_json"
+        }
+      ]
+    },
+    "biliintl": {
+      "description": "Bilibili 国际版（东南亚）域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: biliintl.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/biliintl.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "bahamut": {
+      "description": "巴哈姆特 / 动画疯域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: bahamut.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bahamut.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "niconico": {
+      "description": "Niconico 弹幕视频域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: niconico.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/niconico.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "pixiv": {
+      "description": "Pixiv 插画社区域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: pixiv.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/pixiv.list",
+          "format": "mihomo_text"
         }
       ]
     },
@@ -537,18 +1075,19 @@
         }
       ]
     },
-    "mediaip": {
-      "description": "综合海外流媒体 IP 段",
+    "iptv-cn": {
+      "description": "中国大陆 IPTV 直播源域名",
       "sources": [
         {
-          "name": "DustinWin/ruleset_geodata: mediaip.json",
-          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/mediaip.json",
-          "format": "singbox_json"
+          "name": "Aethersailor/Custom_OpenClash_Rules: IPTVMainland_Domain.list",
+          "url": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/IPTVMainland_Domain.list",
+          "format": "classical_list"
         }
       ]
     },
+
     "games": {
-      "description": "海外游戏平台与联机域名",
+      "description": "海外游戏平台与联机域名合集",
       "sources": [
         {
           "name": "DustinWin/ruleset_geodata: games.json",
@@ -577,6 +1116,31 @@
         }
       ]
     },
+    "steam": {
+      "description": "Steam 平台全系域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: steam.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/steam.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "steam-cn": {
+      "description": "Steam 中国大陆可直连域名与下载 CDN",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: steam@cn.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/steam@cn.list",
+          "format": "mihomo_text"
+        },
+        {
+          "name": "Aethersailor/Custom_OpenClash_Rules: Steam_CDN.list",
+          "url": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Steam_CDN.list",
+          "format": "classical_list"
+        }
+      ]
+    },
     "steam-cdn": {
       "description": "Steam 下载 CDN 直连规则",
       "sources": [
@@ -597,6 +1161,223 @@
         }
       ]
     },
+    "epic": {
+      "description": "Epic Games 平台域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: epicgames.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/epicgames.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "ea": {
+      "description": "EA / Origin 游戏平台域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: ea.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/ea.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "ubisoft": {
+      "description": "Ubisoft 育碧游戏平台域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: ubisoft.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/ubisoft.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "blizzard": {
+      "description": "Blizzard 暴雪战网域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: blizzard.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/blizzard.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "riot": {
+      "description": "Riot Games 拳头游戏域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: riot.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/riot.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "playstation": {
+      "description": "PlayStation / Sony 游戏主机域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: playstation.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/playstation.list",
+          "format": "mihomo_text"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: sony.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/sony.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "xbox": {
+      "description": "Microsoft Xbox 游戏主机与 Live 域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: xbox.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/xbox.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "nintendo": {
+      "description": "Nintendo 任天堂 Switch / eShop 域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: nintendo.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/nintendo.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "hoyoverse": {
+      "description": "HoYoverse / 米哈游国际服域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: hoyoverse.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/hoyoverse.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+
+    "wechat": {
+      "description": "微信 WeChat 域名与 IP",
+      "sources": [
+        {
+          "name": "blackmatrix7/ios_rule_script: WeChat.list",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/WeChat/WeChat.list",
+          "format": "classical_list"
+        }
+      ]
+    },
+    "tencent": {
+      "description": "腾讯系全量域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: tencent.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tencent.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "alibaba": {
+      "description": "阿里巴巴系域名（淘宝 / 支付宝 / 阿里云等）",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: alibaba.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/alibaba.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "bytedance": {
+      "description": "字节跳动系域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: bytedance.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bytedance.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "douyin": {
+      "description": "抖音域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: douyin.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/douyin.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "baidu": {
+      "description": "百度系域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: baidu.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/baidu.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "jd": {
+      "description": "京东系域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: jd.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/jd.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "netease": {
+      "description": "网易系域名（含网易云音乐）",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: netease.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/netease.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "xiaomi": {
+      "description": "小米系域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: xiaomi.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/xiaomi.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "huawei": {
+      "description": "华为系域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: huawei.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/huawei.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "iqiyi": {
+      "description": "爱奇艺域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: iqiyi.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/iqiyi.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "youku": {
+      "description": "优酷域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: youku.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youku.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+
     "encrypted-dns": {
       "description": "加密 DNS（DoH / DoT / DoQ）域名与 IP",
       "sources": [
@@ -604,6 +1385,46 @@
           "name": "Aethersailor/Custom_OpenClash_Rules: Encrypted_DNS.list",
           "url": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Encrypted_DNS.list",
           "format": "classical_list"
+        }
+      ]
+    },
+    "fakeip-filter": {
+      "description": "Fake-IP 过滤域名列表（防止 NTP / 游戏 / 内网异常）",
+      "sources": [
+        {
+          "name": "DustinWin/ruleset_geodata: fakeip-filter.json",
+          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/fakeip-filter.json",
+          "format": "singbox_json"
+        }
+      ]
+    },
+    "networktest": {
+      "description": "综合测速与 IP 检测域名（Speedtest / Fast / IPv6 Test 等）",
+      "sources": [
+        {
+          "name": "DustinWin/ruleset_geodata: networktest.json",
+          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/networktest.json",
+          "format": "singbox_json"
+        }
+      ]
+    },
+    "speedtest": {
+      "description": "Speedtest 测速专属域名",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: speedtest.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/speedtest.list",
+          "format": "mihomo_text"
+        }
+      ]
+    },
+    "trackerslist": {
+      "description": "BT Tracker 域名列表（通常建议直连）",
+      "sources": [
+        {
+          "name": "DustinWin/ruleset_geodata: trackerslist.json",
+          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/trackerslist.json",
+          "format": "singbox_json"
         }
       ]
     },
@@ -624,36 +1445,6 @@
           "name": "Aethersailor/Custom_OpenClash_Rules: Talkatone.list",
           "url": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Talkatone.list",
           "format": "classical_list"
-        }
-      ]
-    },
-    "fakeip-filter": {
-      "description": "Fake-IP 过滤域名列表（防止 NTP / 游戏 / 内网异常）",
-      "sources": [
-        {
-          "name": "DustinWin/ruleset_geodata: fakeip-filter.json",
-          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/fakeip-filter.json",
-          "format": "singbox_json"
-        }
-      ]
-    },
-    "networktest": {
-      "description": "测速网站域名（Speedtest / Fast 等）",
-      "sources": [
-        {
-          "name": "DustinWin/ruleset_geodata: networktest.json",
-          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/networktest.json",
-          "format": "singbox_json"
-        }
-      ]
-    },
-    "trackerslist": {
-      "description": "BT Tracker 域名列表（通常建议直连）",
-      "sources": [
-        {
-          "name": "DustinWin/ruleset_geodata: trackerslist.json",
-          "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/trackerslist.json",
-          "format": "singbox_json"
         }
       ]
     }
