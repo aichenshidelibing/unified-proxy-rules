@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: v2ray-geosite-txt
-# RULES: 107424
+# RULES: 107426
 0.zone
 00.net
 000.link
@@ -32127,6 +32127,7 @@ fenglu-alu.com
 fengmaniu.com
 fengmap.com
 fengmeng.net
+fengmian001.com
 fengmios.com
 fengnayun.com
 fengniao.com
@@ -72603,6 +72604,7 @@ ququyou.com
 quqxphdm.com
 qushixi.net
 qushoumiao.com
+qushuiyin.ink
 qushuiying.net
 qutaiwan.com
 qutanme.com

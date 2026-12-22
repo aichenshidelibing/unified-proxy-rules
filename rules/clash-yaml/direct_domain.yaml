@@ -1,6 +1,6 @@
 # NAME: direct_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 107418
+# RULES: 107420
 payload:
   - '+.0.zone'
   - '+.00.net'
@@ -32128,6 +32128,7 @@ payload:
   - '+.fengmaniu.com'
   - '+.fengmap.com'
   - '+.fengmeng.net'
+  - '+.fengmian001.com'
   - '+.fengmios.com'
   - '+.fengnayun.com'
   - '+.fengniao.com'
@@ -72604,6 +72605,7 @@ payload:
   - '+.quqxphdm.com'
   - '+.qushixi.net'
   - '+.qushoumiao.com'
+  - '+.qushuiyin.ink'
   - '+.qushuiying.net'
   - '+.qutaiwan.com'
   - '+.qutanme.com'

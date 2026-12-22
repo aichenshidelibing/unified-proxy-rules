@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: surge-classical-list
-# RULES: 107647
+# RULES: 107649
 DOMAIN-SUFFIX,0.zone
 DOMAIN-SUFFIX,00.net
 DOMAIN-SUFFIX,000.link
@@ -32127,6 +32127,7 @@ DOMAIN-SUFFIX,fenglu-alu.com
 DOMAIN-SUFFIX,fengmaniu.com
 DOMAIN-SUFFIX,fengmap.com
 DOMAIN-SUFFIX,fengmeng.net
+DOMAIN-SUFFIX,fengmian001.com
 DOMAIN-SUFFIX,fengmios.com
 DOMAIN-SUFFIX,fengnayun.com
 DOMAIN-SUFFIX,fengniao.com
@@ -72603,6 +72604,7 @@ DOMAIN-SUFFIX,ququyou.com
 DOMAIN-SUFFIX,quqxphdm.com
 DOMAIN-SUFFIX,qushixi.net
 DOMAIN-SUFFIX,qushoumiao.com
+DOMAIN-SUFFIX,qushuiyin.ink
 DOMAIN-SUFFIX,qushuiying.net
 DOMAIN-SUFFIX,qutaiwan.com
 DOMAIN-SUFFIX,qutanme.com
