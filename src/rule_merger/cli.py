@@ -210,6 +210,7 @@ def run_build(args: argparse.Namespace) -> int:
     # Cross-category conflict resolution (Anti-leak default: reject > proxy > direct)
     conflict_cfg = cfg.get("conflict_resolution", {})
     priority_chain = list(conflict_cfg.get("priority", ["reject", "proxy", "direct"]))
+    sub_priority_rules = dict(conflict_cfg.get("sub_priority_rules", {}))
     conflict_mode = args.conflict_mode or str(conflict_cfg.get("mode", "subdomain"))
     print(f"[build] Resolving conflicts ({' > '.join(priority_chain)}, mode={conflict_mode})...")
     resolve_conflicts(
@@ -218,6 +219,7 @@ def run_build(args: argparse.Namespace) -> int:
         priority_chain=priority_chain,
         conflict_mode=conflict_mode,
         force_overrides=force_overrides,
+        sub_priority_rules=sub_priority_rules,
     )
 
     # Re-collapse any category modified by force overrides & snapshot final counts
@@ -266,6 +268,7 @@ def run_build(args: argparse.Namespace) -> int:
         conflict_priority=priority_chain,
         conflict_mode=conflict_mode,
         compile_summary=compile_summary,
+        rulesets=rulesets,
     )
 
     total_final = sum(s.final_total for s in stats_map.values())
@@ -290,6 +293,42 @@ def run_verify(args: argparse.Namespace) -> int:
         stats = json.loads(stats_path.read_text(encoding="utf-8"))
         if stats["totals"]["final_entries"] <= 0:
             errors.append("stats.json reports 0 final entries")
+
+        # Ensure zero archive files exist in output
+        archive_exts = (".zip", ".tar", ".gz", ".tgz", ".bz2", ".xz", ".7z", ".rar")
+        for f in out_dir.rglob("*"):
+            if f.is_file() and f.name.lower().endswith(archive_exts):
+                errors.append(f"Unexpected archive file found in output: {f.relative_to(out_dir)}")
+
+        surge_dir = out_dir / "surge"
+        for cat_entry in stats.get("categories", []):
+            cname = cat_entry["name"]
+            failed = int(cat_entry.get("sources_failed", 0))
+            final_total = int(cat_entry.get("final_total", 0))
+            if failed > 0 and not getattr(args, "allow_partial", False):
+                errors.append(f"Category `{cname}` has {failed} failed source(s)")
+            if final_total <= 0:
+                errors.append(f"Category `{cname}` produced 0 rules (empty category)")
+                continue
+
+            list_path = surge_dir / f"{cname}.list"
+            if not list_path.exists():
+                errors.append(f"Missing classical list for `{cname}`: {list_path}")
+                continue
+            lines = list_path.read_text(encoding="utf-8").splitlines()
+            rule_lines = [l for l in lines if l.strip() and not l.startswith("#")]
+            header_count: int | None = None
+            for l in lines[:10]:
+                if l.startswith("# RULES:"):
+                    try:
+                        header_count = int(l.split(":", 1)[1].strip())
+                    except ValueError:
+                        pass
+            if header_count != final_total or len(rule_lines) != final_total:
+                errors.append(
+                    f"Count mismatch for `{cname}`: stats={final_total}, "
+                    f"header={header_count}, actual_lines={len(rule_lines)}"
+                )
 
     # Verify all sing-box JSON files are valid JSON
     sb_dir = out_dir / "sing-box" / "json"
@@ -358,6 +397,11 @@ def build_parser() -> argparse.ArgumentParser:
 
     pv = sub.add_parser("verify", help="Verify generated output files and protobuf binaries.")
     pv.add_argument("--output", default="dist", help="Output directory to verify.")
+    pv.add_argument(
+        "--allow-partial",
+        action="store_true",
+        help="Do not fail verification if a category had failed optional sources.",
+    )
     pv.set_defaults(func=run_verify)
 
     return p

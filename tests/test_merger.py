@@ -200,8 +200,71 @@ class TestOptimizerAndConflicts(unittest.TestCase):
         self.assertEqual(direct.domain_suffix, {"baidu.com"})
         self.assertEqual(direct.domain_full, {"dl.google.com"})
 
+    def test_sub_priority_rules_keep_cn_consistent_with_direct(self) -> None:
+        reject = RuleSet(name="reject", domain_suffix={"ads.cn"})
+        proxy = RuleSet(name="proxy", domain_suffix={"google.com"})
+        direct = RuleSet(name="direct", domain_suffix={"ads.cn", "google.com", "baidu.com", "extra-cn.com"})
+        cn = RuleSet(name="cn", domain_suffix={"ads.cn", "google.com", "baidu.com"})
+
+        rulesets = {"reject": reject, "proxy": proxy, "direct": direct, "cn": cn}
+        stats = {k: CategoryStats(name=k) for k in rulesets}
+        for k, rs in rulesets.items():
+            optimize_ruleset(rs, stats[k])
+
+        resolve_conflicts(
+            rulesets=rulesets,
+            stats_map=stats,
+            priority_chain=["reject", "proxy", "direct"],
+            conflict_mode="subdomain",
+            sub_priority_rules={"cn": ["reject", "proxy"]},
+        )
+
+        self.assertEqual(cn.domain_suffix, {"baidu.com"})
+        self.assertLessEqual(len(cn.domain_suffix), len(direct.domain_suffix))
+        self.assertEqual(stats["cn"].conflict_removed, 2)
+
 
 class TestProtobufAndExports(unittest.TestCase):
+    def test_package_name_parity_with_classical_list(self) -> None:
+        rs = RuleSet(
+            name="applications",
+            process_name={"aria2c", "io.tailscale.ipn.macos.network-extension"},
+            package_name={
+                "io.tailscale.ipn.macos.network-extension",
+                "com.example.unique.app",
+            },
+        )
+        st = CategoryStats(name="applications")
+        optimize_ruleset(rs, st)
+        rs.snapshot_stats(st)
+
+        # Duplicate between process_name & package_name must NOT be double-counted
+        self.assertEqual(rs.total_rules, 3)
+        self.assertEqual(st.final_total, 3)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            out_dir = Path(tmp)
+            export_all_formats({"applications": rs}, out_dir)
+            write_build_reports(
+                stats_map={"applications": st},
+                out_dir=out_dir,
+                conflict_priority=["reject", "proxy", "direct"],
+                conflict_mode="subdomain",
+                compile_summary={},
+                rulesets={"applications": rs},
+            )
+            list_lines = (out_dir / "surge" / "applications.list").read_text(encoding="utf-8").splitlines()
+            self.assertIn("# RULES: 3", list_lines)
+            self.assertIn("PROCESS-NAME,com.example.unique.app", list_lines)
+            # sing-box JSON still keeps both package_name entries
+            sb = json.loads((out_dir / "sing-box" / "json" / "applications.json").read_text(encoding="utf-8"))
+            self.assertEqual(len(sb["rules"][0]["package_name"]), 2)
+            # verify passes strictly
+            self.assertEqual(cli_main(["verify", "--output", str(out_dir)]), 0)
+            # verify rejects unexpected archive files
+            (out_dir / "leak.tar.gz").write_bytes(b"fake")
+            self.assertEqual(cli_main(["verify", "--output", str(out_dir)]), 1)
+
     def test_geosite_and_geoip_dat_roundtrip(self) -> None:
         rs_proxy = RuleSet(
             name="proxy",

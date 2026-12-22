@@ -81,7 +81,7 @@ def _build_classical_lines(rs: RuleSet) -> list[str]:
         lines.append(f"IP-CIDR6,{cidr},no-resolve")
     for asn in sorted(rs.ip_asn):
         lines.append(f"IP-ASN,{asn},no-resolve")
-    for proc in sorted(rs.process_name):
+    for proc in sorted(rs.process_name | rs.package_name):
         lines.append(f"PROCESS-NAME,{proc}")
     for port in sorted(rs.dst_port):
         lines.append(f"DST-PORT,{port}")
@@ -331,17 +331,77 @@ def export_all_formats(
     return mihomo_targets, singbox_json_paths
 
 
+def _compute_unique_totals(rulesets: dict[str, RuleSet] | None) -> dict[str, int] | None:
+    """Compute true cross-category deduplicated rule counts across the whole repository."""
+    if not rulesets:
+        return None
+    all_suffix: set[str] = set()
+    all_full: set[str] = set()
+    all_wildcard: set[str] = set()
+    all_keyword: set[str] = set()
+    all_regex: set[str] = set()
+    all_v4: set[str] = set()
+    all_v6: set[str] = set()
+    all_proc: set[str] = set()
+    all_other: set[str] = set()
+
+    for rs in rulesets.values():
+        all_suffix.update(rs.domain_suffix)
+        all_full.update(rs.domain_full)
+        all_wildcard.update(rs.domain_wildcard)
+        all_keyword.update(rs.domain_keyword)
+        all_regex.update(rs.domain_regex)
+        all_v4.update(rs.ip_cidr)
+        all_v6.update(rs.ip_cidr6)
+        all_proc.update(rs.process_name | rs.package_name)
+        all_other.update(rs.dst_port)
+        all_other.update(rs.src_port)
+        all_other.update(rs.ip_asn)
+        all_other.update(rs.other_classical)
+
+    domains = len(all_suffix) + len(all_full) + len(all_wildcard) + len(all_keyword) + len(all_regex)
+    ips = len(all_v4) + len(all_v6)
+    others = len(all_proc) + len(all_other)
+    return {
+        "total_unique": domains + ips + others,
+        "domains": domains,
+        "ips": ips,
+        "process_and_other": others,
+    }
+
+
+def _collect_exported_file_counts(out_dir: Path) -> dict[str, int]:
+    """Count exported files per format directory for full transparency."""
+    def _count(rel: str, pattern: str) -> int:
+        d = out_dir / rel
+        return sum(1 for _ in d.glob(pattern)) if d.exists() else 0
+
+    return {
+        "clash_list": _count("surge", "*.list"),
+        "clash_domain_list": _count("mihomo/text", "*.list"),
+        "clash_yaml": _count("mihomo/yaml", "*.yaml"),
+        "mihomo_mrs": _count("mihomo/mrs", "*.mrs"),
+        "singbox_json": _count("sing-box/json", "*.json"),
+        "singbox_srs": _count("sing-box/srs", "*.srs"),
+        "v2ray_txt": _count("v2ray/txt", "*.txt"),
+        "v2ray_ip": _count("v2ray/ip", "*.txt"),
+    }
+
+
 def write_build_reports(
     stats_map: dict[str, CategoryStats],
     out_dir: Path,
     conflict_priority: list[str],
     conflict_mode: str,
     compile_summary: dict[str, str],
+    rulesets: dict[str, RuleSet] | None = None,
 ) -> None:
     """Write `dist/stats.json` and human-readable `dist/REPORT.md` (with zero leaked secrets)."""
     timestamp = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC")
 
     ordered = [stats_map[k] for k in sorted(stats_map.keys())]
+    active_categories = sum(1 for s in ordered if s.final_total > 0)
+    failed_sources = sum(s.sources_failed for s in ordered)
     total_raw = sum(s.raw_entries for s in ordered)
     total_final = sum(s.final_total for s in ordered)
     total_exact_dedup = sum(max(0, s.raw_entries - s.invalid_entries - s.after_exact_dedup) for s in ordered)
@@ -349,14 +409,19 @@ def write_build_reports(
     total_cidr_collapsed = sum(s.cidr_collapsed for s in ordered)
     total_conflicts = sum(s.conflict_removed for s in ordered)
     reduction_pct = (100.0 * (total_raw - total_final) / total_raw) if total_raw else 0.0
+    unique_totals = _compute_unique_totals(rulesets)
+    exported_files = _collect_exported_file_counts(out_dir)
 
     stats_payload = {
         "updated_at": timestamp,
         "conflict_priority": conflict_priority,
         "conflict_mode": conflict_mode,
         "compilers": compile_summary,
+        "exported_files": exported_files,
         "totals": {
             "categories": len(ordered),
+            "active_categories": active_categories,
+            "sources_failed": failed_sources,
             "raw_entries": total_raw,
             "exact_duplicates_removed": total_exact_dedup,
             "subdomain_collapsed": total_sub_collapsed,
@@ -367,6 +432,9 @@ def write_build_reports(
         },
         "categories": [s.to_dict() for s in ordered],
     }
+    if unique_totals is not None:
+        stats_payload["unique_totals"] = unique_totals
+
     (out_dir / "stats.json").write_text(
         json.dumps(stats_payload, indent=2, ensure_ascii=False) + "\n",
         encoding="utf-8",
@@ -377,13 +445,30 @@ def write_build_reports(
         "",
         f"- **更新时间**: `{timestamp}`",
         f"- **冲突策略**: `{' > '.join(conflict_priority)}`（模式: `{conflict_mode}`）",
-        f"- **分类总数**: `{len(ordered)}`",
-        f"- **原始总条目**: `{total_raw:,}` → **去重优化后**: `{total_final:,}`（精简 **`{reduction_pct:.1f}%`**）",
-        f"- **去重明细**: 精确重复 `{total_exact_dedup:,}` | 子域名折叠 `{total_sub_collapsed:,}` | IP 段合并 `{total_cidr_collapsed:,}` | 跨分类冲突剔除 `{total_conflicts:,}`",
-        "",
-        "## 二进制编译状态",
-        "",
+        f"- **分类总数**: `{len(ordered)}`（有效分类 `{active_categories}` / 失败源 `{failed_sources}`）",
     ]
+    if unique_totals is not None:
+        md_lines.append(
+            f"- **全库跨分类唯一规则总数**: `{unique_totals['total_unique']:,}` 条"
+            f"（域名类 `{unique_totals['domains']:,}` | IP 段 `{unique_totals['ips']:,}` | 进程与其他 `{unique_totals['process_and_other']:,}`）"
+        )
+    md_lines.extend(
+        [
+            f"- **各分类累计条数**（含父子分类重叠，如 `direct` 包含 `cn`、`ai` 包含 `openai`）: `{total_raw:,}` → `{total_final:,}`（精简 **`{reduction_pct:.1f}%`**）",
+            f"- **去重明细**: 精确重复 `{total_exact_dedup:,}` | 子域名折叠 `{total_sub_collapsed:,}` | IP 段合并 `{total_cidr_collapsed:,}` | 跨分类冲突剔除 `{total_conflicts:,}`",
+            "",
+            "## 导出文件数核对（零压缩包）",
+            "",
+            f"- **通用古典 `.list` (`rules/clash/`)**: `{exported_files['clash_list']}` 个文件（与有效分类数严格 1:1 一致）",
+            f"- **Mihomo 精简 `.list` (`rules/clash-domain/`)**: `{exported_files['clash_domain_list']}` 个文件（混合分类自动拆出 `*_ip.list`，不含纯进程 `applications`）",
+            f"- **Clash YAML (`rules/clash-yaml/`)**: `{exported_files['clash_yaml']}` 个文件（混合分类含主文件 + `_domain.yaml` + `_ip.yaml`）",
+            f"- **sing-box JSON (`rules/sing-box/`)**: `{exported_files['singbox_json']}` 个文件",
+            f"- **V2Ray 纯文本**: `txt/` `{exported_files['v2ray_txt']}` 个 + `ip/` `{exported_files['v2ray_ip']}` 个",
+            "",
+            "## 二进制编译状态",
+            "",
+        ]
+    )
     for tool_name, status in compile_summary.items():
         md_lines.append(f"- **{tool_name}**: {status}")
 

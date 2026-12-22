@@ -1,9 +1,8 @@
-# Clash / Mihomo / OpenClash 规则集配置示例（统一使用 .list 格式）
+# Clash / Mihomo / OpenClash 细粒度规则集配置示例（统一使用 .list 格式）
 # 仓库地址：https://github.com/aichenshidelibing/unified-proxy-rules
 # 国内网络不稳定时，可将 raw.githubusercontent.com/.../main 替换为：
 # https://fastly.jsdelivr.net/gh/aichenshidelibing/unified-proxy-rules@main
 
-# 写法一（推荐，全兼容）：使用 rules/clash/*.list（古典 .list，同时兼容 Clash/Mihomo/OpenClash/Surge/Loon/QX/小火箭）
 rule-anchor:
   classical: &classical {type: http, interval: 28800, behavior: classical, format: text}
   domain: &domain {type: http, interval: 28800, behavior: domain, format: text}
@@ -19,17 +18,42 @@ rule-providers:
     url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/clash/private.list"
     path: ./ruleset/private.list
   privateip:
-    <<: *classical
-    url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/clash/privateip.list"
+    <<: *ip
+    url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/clash-domain/privateip.list"
     path: ./ruleset/privateip.list
+  # 路由器/低内存设备可替换为 reject-lite.list
   reject:
     <<: *domain
     url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/clash-domain/reject.list"
     path: ./ruleset/reject.list
+  openai:
+    <<: *classical
+    url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/clash/openai.list"
+    path: ./ruleset/openai.list
+  claude:
+    <<: *classical
+    url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/clash/claude.list"
+    path: ./ruleset/claude.list
+  gemini:
+    <<: *classical
+    url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/clash/gemini.list"
+    path: ./ruleset/gemini.list
   ai:
     <<: *classical
     url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/clash/ai.list"
     path: ./ruleset/ai.list
+  github:
+    <<: *classical
+    url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/clash/github.list"
+    path: ./ruleset/github.list
+  telegram:
+    <<: *classical
+    url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/clash/telegram.list"
+    path: ./ruleset/telegram.list
+  telegramip:
+    <<: *ip
+    url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/clash-domain/telegramip.list"
+    path: ./ruleset/telegramip.list
   youtube:
     <<: *classical
     url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/clash/youtube.list"
@@ -38,10 +62,22 @@ rule-providers:
     <<: *classical
     url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/clash/netflix.list"
     path: ./ruleset/netflix.list
-  telegramip:
-    <<: *ip
-    url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/clash-domain/telegramip.list"
-    path: ./ruleset/telegramip.list
+  steam-cn:
+    <<: *classical
+    url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/clash/steam-cn.list"
+    path: ./ruleset/steam-cn.list
+  steam:
+    <<: *classical
+    url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/clash/steam.list"
+    path: ./ruleset/steam.list
+  apple-cn:
+    <<: *classical
+    url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/clash/apple-cn.list"
+    path: ./ruleset/apple-cn.list
+  google-cn:
+    <<: *classical
+    url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/clash/google-cn.list"
+    path: ./ruleset/google-cn.list
   proxy:
     <<: *classical
     url: "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/clash/proxy.list"
@@ -60,10 +96,19 @@ rules:
   - RULE-SET,private,DIRECT
   - RULE-SET,privateip,DIRECT,no-resolve
   - RULE-SET,reject,REJECT
+  - RULE-SET,openai,PROXY
+  - RULE-SET,claude,PROXY
+  - RULE-SET,gemini,PROXY
   - RULE-SET,ai,PROXY
+  - RULE-SET,github,PROXY
+  - RULE-SET,telegram,PROXY
+  - RULE-SET,telegramip,PROXY,no-resolve
   - RULE-SET,youtube,PROXY
   - RULE-SET,netflix,PROXY
-  - RULE-SET,telegramip,PROXY,no-resolve
+  - RULE-SET,steam-cn,DIRECT
+  - RULE-SET,steam,PROXY
+  - RULE-SET,apple-cn,DIRECT
+  - RULE-SET,google-cn,DIRECT
   - RULE-SET,proxy,PROXY
   - RULE-SET,direct,DIRECT
   - RULE-SET,cnip,DIRECT

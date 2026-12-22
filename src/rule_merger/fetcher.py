@@ -147,28 +147,60 @@ def fetch_all(
     timeout: int = 25,
     retries: int = 3,
 ) -> list[FetchResult]:
-    """Fetch all remote & local sources concurrently while preserving deterministic order."""
+    """Fetch all remote & local sources concurrently while preserving deterministic order.
+
+    Identical remote URLs (matching url & is_secret) or local paths are fetched only once
+    per build and reused across categories for speed and snapshot consistency.
+    """
     if not specs:
         return []
+
+    unique_groups: dict[tuple[str, str, bool], list[int]] = {}
+    unique_specs: list[tuple[tuple[str, str, bool], SourceSpec]] = []
+
+    for idx, spec in enumerate(specs):
+        if spec.url:
+            key = ("url", spec.url, spec.is_secret)
+        elif spec.local_path:
+            key = ("local", spec.local_path, spec.optional)
+        else:
+            key = ("empty", str(idx), False)
+
+        if key not in unique_groups:
+            unique_groups[key] = []
+            unique_specs.append((key, spec))
+        unique_groups[key].append(idx)
+
     results: list[FetchResult | None] = [None] * len(specs)
-    max_workers = max(1, min(workers, len(specs)))
+    max_workers = max(1, min(workers, len(unique_specs)))
 
     with ThreadPoolExecutor(max_workers=max_workers) as pool:
         future_map = {
             pool.submit(
                 _fetch_single,
-                spec,
+                rep_spec,
                 repo_root,
                 cache_dir,
                 cache_ttl,
                 timeout,
                 retries,
-            ): idx
-            for idx, spec in enumerate(specs)
+            ): key
+            for key, rep_spec in unique_specs
         }
         for fut in as_completed(future_map):
-            idx = future_map[fut]
-            results[idx] = fut.result()
+            key = future_map[fut]
+            base_res = fut.result()
+            for idx in unique_groups[key]:
+                target_spec = specs[idx]
+                err = base_res.error
+                if err is not None and target_spec.safe_label != base_res.spec.safe_label:
+                    err = err.replace(base_res.spec.safe_label, target_spec.safe_label, 1)
+                results[idx] = FetchResult(
+                    spec=target_spec,
+                    content=base_res.content,
+                    error=err,
+                    from_cache=base_res.from_cache,
+                )
 
     return [r for r in results if r is not None]
 

@@ -133,6 +133,10 @@ def build_geoip_dat(rulesets: dict[str, RuleSet], output_path: Path) -> int:
         "privateip": "PRIVATE",
         "telegramip": "TELEGRAM",
         "netflixip": "NETFLIX",
+        "googleip": "GOOGLE",
+        "cloudflareip": "CLOUDFLARE",
+        "twitterip": "TWITTER",
+        "facebookip": "FACEBOOK",
     }
     compiled_codes: dict[str, RuleSet] = {}
     for name in sorted(rulesets.keys()):
