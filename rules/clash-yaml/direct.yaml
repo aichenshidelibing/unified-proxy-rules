@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: mihomo-classical-yaml
-# RULES: 107649
+# RULES: 107651
 payload:
   - DOMAIN-SUFFIX,0.zone
   - DOMAIN-SUFFIX,00.net
@@ -23678,6 +23678,7 @@ payload:
   - DOMAIN-SUFFIX,cqsfqcpj.com
   - DOMAIN-SUFFIX,cqsfybjy.com
   - DOMAIN-SUFFIX,cqsgczjxx.org
+  - DOMAIN-SUFFIX,cqshean.com
   - DOMAIN-SUFFIX,cqshenou.com
   - DOMAIN-SUFFIX,cqshic.com
   - DOMAIN-SUFFIX,cqship.com
@@ -39429,6 +39430,7 @@ payload:
   - DOMAIN-SUFFIX,gyxx365.com
   - DOMAIN-SUFFIX,gyyb.com
   - DOMAIN-SUFFIX,gyycc.com
+  - DOMAIN-SUFFIX,gyycgkb.com
   - DOMAIN-SUFFIX,gyypw.com
   - DOMAIN-SUFFIX,gyyywcpx.com
   - DOMAIN-SUFFIX,gyzdh.com

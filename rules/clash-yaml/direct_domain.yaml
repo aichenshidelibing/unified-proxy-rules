@@ -1,6 +1,6 @@
 # NAME: direct_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 107420
+# RULES: 107422
 payload:
   - '+.0.zone'
   - '+.00.net'
@@ -23678,6 +23678,7 @@ payload:
   - '+.cqsfqcpj.com'
   - '+.cqsfybjy.com'
   - '+.cqsgczjxx.org'
+  - '+.cqshean.com'
   - '+.cqshenou.com'
   - '+.cqshic.com'
   - '+.cqship.com'
@@ -39429,6 +39430,7 @@ payload:
   - '+.gyxx365.com'
   - '+.gyyb.com'
   - '+.gyycc.com'
+  - '+.gyycgkb.com'
   - '+.gyypw.com'
   - '+.gyyywcpx.com'
   - '+.gyzdh.com'
