@@ -1,11 +1,10 @@
 # NAME: trackerslist
 # FORMAT: v2ray-geosite-txt
-# RULES: 120
+# RULES: 119
 full:004430.xyz
 full:1.tracker.eu.org
 full:1337.abcvg.info
 full:admin.52ywp.com
-full:anime-tracker.aruku.kro.kr
 full:announce.augrains.com
 full:archive.torrentonline.cc
 full:bittorrent-tracker.e-n-c-r-y-p-t.net
@@ -16,6 +15,7 @@ full:edgev.duckdns.org
 full:evan.im
 full:exodus.desync.com
 full:explodie.org
+full:hidden.torrentonline.cc
 full:ht.therarbg.to
 full:ipv4announce.sktorrent.eu
 full:kolankoalastree.newtrackon.co.nz
@@ -42,10 +42,12 @@ full:t.213891.xyz
 full:t.overflow.biz
 full:t1.hloli.org
 full:t1.itrus.su
+full:t1.torrentstream.org
 full:t2.itrus.su
 full:torrent.tracker.durukanbal.com
 full:torrentsmd.com
 full:tr.abiir.top
+full:tr.abir.ga
 full:tr.burnabyhighstar.com
 full:tr.highstar.shop
 full:tr.nyacat.pw
@@ -53,7 +55,6 @@ full:tr3.ysagin.top
 full:tr4ck3r.duckdns.org
 full:track3r.site
 full:tracker-udp.gbitt.info
-full:tracker.004430.xyz
 full:tracker.23794.top
 full:tracker.7471.top
 full:tracker.aburaya.live
@@ -83,7 +84,6 @@ full:tracker.ixuexi.click
 full:tracker.jdx3.org
 full:tracker.kuroy.me
 full:tracker.mywaifu.best
-full:tracker.nekomi.cn
 full:tracker.nyaa.net
 full:tracker.nyaa.vc
 full:tracker.okade.pro
@@ -119,5 +119,4 @@ full:tracker2.itzmx.com
 full:tracker3.itzmx.com
 full:tracker4.itzmx.com
 full:whybother.torrentonline.cc
-full:www.all4nothin.net
 full:www.wareztorrent.com
