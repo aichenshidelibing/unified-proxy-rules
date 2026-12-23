@@ -43,7 +43,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install Mihomo binary (for optional .mrs compilation)
+      - name: Install Mihomo binary (for .mrs compilation)
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -108,7 +108,7 @@ jobs:
           PYTHONPATH: src
         run: python3 -m unittest discover -s tests -v
 
-      - name: Build & compile all rulesets
+      - name: Build & compile all rulesets (strict mode)
         env:
           PYTHONPATH: src
           PRIVATE_DIRECT_URLS: ${{ secrets.PRIVATE_DIRECT_URLS }}
@@ -124,9 +124,10 @@ jobs:
             --config config/sources.json \
             --output dist \
             --conflict-mode "$MODE" \
-            --workers 8
+            --workers 8 \
+            --strict
 
-      - name: Verify generated outputs
+      - name: Verify generated outputs (strict parity & zero archives)
         env:
           PYTHONPATH: src
         run: python3 -m rule_merger verify --output dist
@@ -156,16 +157,26 @@ jobs:
             echo "No rule changes to commit on main."
           fi
 
-      - name: Publish full artifacts (including binaries) to clean release branch
+      - name: Publish clean unpacked artifacts (zero duplicates, zero archives) to release branch
         run: |
           set -euo pipefail
           WORK=/tmp/release-branch
           rm -rf "$WORK"
-          mkdir -p "$WORK"
-          cp -r dist/. "$WORK/"
-          mkdir -p "$WORK/clash" "$WORK/clash-domain"
+          mkdir -p "$WORK/clash" "$WORK/clash-domain" "$WORK/clash-yaml" "$WORK/mihomo/mrs" "$WORK/sing-box/json" "$WORK/sing-box/srs" "$WORK/v2ray/txt" "$WORK/v2ray/ip"
           cp -r dist/surge/. "$WORK/clash/"
           cp -r dist/mihomo/text/. "$WORK/clash-domain/"
+          cp -r dist/mihomo/yaml/. "$WORK/clash-yaml/"
+          [ -d dist/mihomo/mrs ] && cp -r dist/mihomo/mrs/. "$WORK/mihomo/mrs/"
+          cp -r dist/sing-box/json/. "$WORK/sing-box/json/"
+          [ -d dist/sing-box/srs ] && cp -r dist/sing-box/srs/. "$WORK/sing-box/srs/"
+          cp -r dist/v2ray/txt/. "$WORK/v2ray/txt/"
+          cp -r dist/v2ray/ip/. "$WORK/v2ray/ip/"
+          cp dist/v2ray/geosite.dat "$WORK/v2ray/geosite.dat"
+          cp dist/v2ray/geoip.dat "$WORK/v2ray/geoip.dat"
+          cp dist/REPORT.md "$WORK/REPORT.md"
+          cp dist/stats.json "$WORK/stats.json"
+          cp dist/SHA256SUMS.txt "$WORK/SHA256SUMS.txt"
+
           cd "$WORK"
           git init -b release
           git config user.name "github-actions[bot]"
@@ -175,28 +186,31 @@ jobs:
           git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
           git push --force origin release
 
-      - name: Package release archives & publish GitHub Release
+      - name: Publish unpacked GitHub Release assets (no .tar.gz / .zip archives)
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
           rm -rf /tmp/release-assets
           mkdir -p /tmp/release-assets
+
+          # Standalone metadata & V2Ray .dat binaries
           cp dist/v2ray/geosite.dat /tmp/release-assets/geosite.dat
           cp dist/v2ray/geoip.dat /tmp/release-assets/geoip.dat
           cp dist/SHA256SUMS.txt /tmp/release-assets/SHA256SUMS.txt
-          [ -d dist/surge ] && tar -czf /tmp/release-assets/clash-list.tar.gz -C dist surge
-          [ -d dist/mihomo/text ] && tar -czf /tmp/release-assets/clash-domain-list.tar.gz -C dist/mihomo text
-          [ -d dist/mihomo/mrs ] && tar -czf /tmp/release-assets/mihomo-mrs.tar.gz -C dist/mihomo mrs
-          [ -d dist/sing-box/srs ] && tar -czf /tmp/release-assets/sing-box-srs.tar.gz -C dist/sing-box srs
-          [ -d dist/v2ray/txt ] && tar -czf /tmp/release-assets/v2ray-txt.tar.gz -C dist/v2ray txt ip
+          cp dist/REPORT.md /tmp/release-assets/REPORT.md
+          cp dist/stats.json /tmp/release-assets/stats.json
 
-          # Attach core .list (Clash/Surge universal), .srs, and .mrs files directly
-          for f in direct proxy reject gfw cn cnip private privateip ai telegramip applications; do
-            [ -f "dist/surge/${f}.list" ] && cp "dist/surge/${f}.list" "/tmp/release-assets/${f}.list"
-            [ -f "dist/sing-box/srs/${f}.srs" ] && cp "dist/sing-box/srs/${f}.srs" "/tmp/release-assets/${f}.srs"
-            [ -f "dist/mihomo/mrs/${f}.mrs" ] && cp "dist/mihomo/mrs/${f}.mrs" "/tmp/release-assets/${f}.mrs"
-          done
+          # Attach all unpacked .list (universal classical), .srs (sing-box), and .mrs (Mihomo) files directly
+          cp dist/surge/*.list /tmp/release-assets/
+          [ -d dist/sing-box/srs ] && cp dist/sing-box/srs/*.srs /tmp/release-assets/
+          [ -d dist/mihomo/mrs ] && cp dist/mihomo/mrs/*.mrs /tmp/release-assets/
+
+          # Hard guard: ensure zero archive files are ever uploaded
+          if find /tmp/release-assets -type f \( -name '*.tar.gz' -o -name '*.tgz' -o -name '*.zip' -o -name '*.gz' -o -name '*.7z' \) | grep -q .; then
+            echo "ERROR: Archive files are not allowed in release assets!" >&2
+            exit 1
+          fi
 
           if gh release view latest >/dev/null 2>&1; then
             gh release delete latest --yes --cleanup-tag || true
