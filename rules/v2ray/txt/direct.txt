@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: v2ray-geosite-txt
-# RULES: 107385
+# RULES: 107386
 0.zone
 00.net
 000.link
@@ -18942,6 +18942,7 @@ chelifang.com
 chelink.com
 chellex.com
 chelun.com
+chem-99.com
 chem-stone.com
 chem17.com
 chem234.com

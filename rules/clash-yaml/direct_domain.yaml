@@ -1,6 +1,6 @@
 # NAME: direct_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 107379
+# RULES: 107380
 payload:
   - '+.0.zone'
   - '+.00.net'
@@ -18943,6 +18943,7 @@ payload:
   - '+.chelink.com'
   - '+.chellex.com'
   - '+.chelun.com'
+  - '+.chem-99.com'
   - '+.chem-stone.com'
   - '+.chem17.com'
   - '+.chem234.com'

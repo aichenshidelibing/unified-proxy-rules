@@ -2120,6 +2120,7 @@ doh.xcom.pro
 doh.xfinity.com
 doh.xorlet.ru
 doh.xyz
+doh.yspv.ru
 doh.ywhost.com
 doh.zhongbr.uk
 doh.zknt.org
@@ -2867,7 +2868,6 @@ nsc.torgues.net
 nsec.arnor.org
 nsnacho.sytes.net
 nsown.com
-ntwrkh.pro
 nue01.dnscry.pt
 nvi-dns.bitdefender.net
 nwps.fi

@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: surge-classical-list
-# RULES: 107608
+# RULES: 107609
 DOMAIN-SUFFIX,0.zone
 DOMAIN-SUFFIX,00.net
 DOMAIN-SUFFIX,000.link
@@ -18942,6 +18942,7 @@ DOMAIN-SUFFIX,chelifang.com
 DOMAIN-SUFFIX,chelink.com
 DOMAIN-SUFFIX,chellex.com
 DOMAIN-SUFFIX,chelun.com
+DOMAIN-SUFFIX,chem-99.com
 DOMAIN-SUFFIX,chem-stone.com
 DOMAIN-SUFFIX,chem17.com
 DOMAIN-SUFFIX,chem234.com
