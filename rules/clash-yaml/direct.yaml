@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: mihomo-classical-yaml
-# RULES: 107607
+# RULES: 107608
 payload:
   - DOMAIN-SUFFIX,0.zone
   - DOMAIN-SUFFIX,00.net
@@ -63080,6 +63080,7 @@ payload:
   - DOMAIN-SUFFIX,modao.cc
   - DOMAIN-SUFFIX,modao.com
   - DOMAIN-SUFFIX,modao.io
+  - DOMAIN-SUFFIX,modaobj.com
   - DOMAIN-SUFFIX,modashi.net
   - DOMAIN-SUFFIX,modb.cc
   - DOMAIN-SUFFIX,modb.pro

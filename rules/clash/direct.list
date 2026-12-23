@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: surge-classical-list
-# RULES: 107607
+# RULES: 107608
 DOMAIN-SUFFIX,0.zone
 DOMAIN-SUFFIX,00.net
 DOMAIN-SUFFIX,000.link
@@ -63079,6 +63079,7 @@ DOMAIN-SUFFIX,modaiyun.com
 DOMAIN-SUFFIX,modao.cc
 DOMAIN-SUFFIX,modao.com
 DOMAIN-SUFFIX,modao.io
+DOMAIN-SUFFIX,modaobj.com
 DOMAIN-SUFFIX,modashi.net
 DOMAIN-SUFFIX,modb.cc
 DOMAIN-SUFFIX,modb.pro

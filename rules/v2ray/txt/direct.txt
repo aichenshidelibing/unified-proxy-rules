@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: v2ray-geosite-txt
-# RULES: 107384
+# RULES: 107385
 0.zone
 00.net
 000.link
@@ -63079,6 +63079,7 @@ modaiyun.com
 modao.cc
 modao.com
 modao.io
+modaobj.com
 modashi.net
 modb.cc
 modb.pro

@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: mihomo-domain-text
-# RULES: 107378
+# RULES: 107379
 +.0.zone
 +.00.net
 +.000.link
@@ -63079,6 +63079,7 @@
 +.modao.cc
 +.modao.com
 +.modao.io
++.modaobj.com
 +.modashi.net
 +.modb.cc
 +.modb.pro
