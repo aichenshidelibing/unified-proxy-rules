@@ -1,6 +1,6 @@
 # NAME: proxy
 # FORMAT: surge-classical-list
-# RULES: 26654
+# RULES: 26655
 DOMAIN-SUFFIX,000webhost.com
 DOMAIN-SUFFIX,01.org
 DOMAIN-SUFFIX,02weqj32.com
@@ -23454,6 +23454,7 @@ DOMAIN-SUFFIX,vercel.blog
 DOMAIN-SUFFIX,vercel.com
 DOMAIN-SUFFIX,vercel.dev
 DOMAIN-SUFFIX,vercel.events
+DOMAIN-SUFFIX,vercel.link
 DOMAIN-SUFFIX,vercel.live
 DOMAIN-SUFFIX,vercel.pub
 DOMAIN-SUFFIX,vercel.sh

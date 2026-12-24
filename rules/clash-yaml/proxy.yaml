@@ -1,6 +1,6 @@
 # NAME: proxy
 # FORMAT: mihomo-classical-yaml
-# RULES: 26654
+# RULES: 26655
 payload:
   - DOMAIN-SUFFIX,000webhost.com
   - DOMAIN-SUFFIX,01.org
@@ -23455,6 +23455,7 @@ payload:
   - DOMAIN-SUFFIX,vercel.com
   - DOMAIN-SUFFIX,vercel.dev
   - DOMAIN-SUFFIX,vercel.events
+  - DOMAIN-SUFFIX,vercel.link
   - DOMAIN-SUFFIX,vercel.live
   - DOMAIN-SUFFIX,vercel.pub
   - DOMAIN-SUFFIX,vercel.sh

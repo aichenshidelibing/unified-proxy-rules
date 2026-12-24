@@ -1,6 +1,6 @@
 # NAME: proxy
 # FORMAT: mihomo-domain-text
-# RULES: 26502
+# RULES: 26503
 +.000webhost.com
 +.01.org
 +.02weqj32.com
@@ -23454,6 +23454,7 @@
 +.vercel.com
 +.vercel.dev
 +.vercel.events
++.vercel.link
 +.vercel.live
 +.vercel.pub
 +.vercel.sh

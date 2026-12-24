@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: mihomo-domain-text
-# RULES: 107391
+# RULES: 107394
 +.0.zone
 +.00.net
 +.000.link
@@ -80781,6 +80781,7 @@
 +.st-fg.com
 +.st-jzx.com
 +.st-recovery.com
++.st.dl.pinyuncloud.com
 +.st001.com
 +.st12121.net
 +.st123.com
@@ -92186,6 +92187,7 @@
 +.wmqzyyy.com
 +.wmrjkf.com
 +.wms100.com
++.wmsjsteam.com
 +.wmsjyun.com
 +.wmslz.com
 +.wmsub.com
@@ -107348,6 +107350,7 @@ play.scrstv.com
 play.sngdxsn.com
 rfcmedia.streamguys1.com
 rtvcdn.com.au
+steampipe.steamcontent.tnkjmec.com
 stream.baoxinwen.com
 stream.dybtv.com
 stream.gsjqtv.com

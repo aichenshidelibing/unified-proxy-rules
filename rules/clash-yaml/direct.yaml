@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: mihomo-classical-yaml
-# RULES: 107620
+# RULES: 107623
 payload:
   - DOMAIN-SUFFIX,0.zone
   - DOMAIN-SUFFIX,00.net
@@ -80782,6 +80782,7 @@ payload:
   - DOMAIN-SUFFIX,st-fg.com
   - DOMAIN-SUFFIX,st-jzx.com
   - DOMAIN-SUFFIX,st-recovery.com
+  - DOMAIN-SUFFIX,st.dl.pinyuncloud.com
   - DOMAIN-SUFFIX,st001.com
   - DOMAIN-SUFFIX,st12121.net
   - DOMAIN-SUFFIX,st123.com
@@ -92187,6 +92188,7 @@ payload:
   - DOMAIN-SUFFIX,wmqzyyy.com
   - DOMAIN-SUFFIX,wmrjkf.com
   - DOMAIN-SUFFIX,wms100.com
+  - DOMAIN-SUFFIX,wmsjsteam.com
   - DOMAIN-SUFFIX,wmsjyun.com
   - DOMAIN-SUFFIX,wmslz.com
   - DOMAIN-SUFFIX,wmsub.com
@@ -107349,6 +107351,7 @@ payload:
   - DOMAIN,play.sngdxsn.com
   - DOMAIN,rfcmedia.streamguys1.com
   - DOMAIN,rtvcdn.com.au
+  - DOMAIN,steampipe.steamcontent.tnkjmec.com
   - DOMAIN,stream.baoxinwen.com
   - DOMAIN,stream.dybtv.com
   - DOMAIN,stream.gsjqtv.com

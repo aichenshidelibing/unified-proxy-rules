@@ -1,6 +1,6 @@
 # NAME: games-cn
 # FORMAT: v2ray-geosite-txt
-# RULES: 446
+# RULES: 456
 123u.com
 17173.com
 17173cdn.com
@@ -88,12 +88,16 @@ cdncl.net
 cgyouxi.com
 changyou.com
 chunithm.wahlap.com
+client-update.queniuqe.com
 cm.steampowered.com
 codm.com
 cowlevel.net
+csgo.com.cn
 cy.com
 dl.playstation.net
+dl.steam.clngaa.com
 dobest.com
+dota2.com.cn
 duoyi.com
 duoyigroup.cn
 duoyiwangluo.com
@@ -132,6 +136,7 @@ goto-game.net.cn
 goto-game.org
 gotolink.net
 gouhuo.qq.com
+gstore.val.manlaxy.com
 gtgres.com
 guaiku.com
 guoping123.com
@@ -266,12 +271,17 @@ skland.com
 skland.net
 skydweller.cn
 sl916.com
+st.dl.bscstorage.net
+st.dl.eccdnx.com
+st.dl.pinyuncloud.com
 steam302.xyz
 steamcdn-a.akamaihd.net
 steamchina.com
 steamcontent.com
+steampowered.com.8686c.com
 steampp.net
 steamserver.net
+steamstatic.com.8686c.com
 steamusercontent.com
 supercellcommunity.cn
 supercellsupport.cn
@@ -322,6 +332,7 @@ wegameplus.com
 werepository.com.cn
 winegame.net
 wmsj.cn
+wmsjsteam.com
 wmupd.com
 wo1wan.com
 wutheringwaves.cn
@@ -384,7 +395,7 @@ full:blzdist-wow.necdn.leihuo.netease.com
 full:cloudflare.epicgamescdn.com
 full:content.cdp.bethesda.net
 full:dl.delivery.mp.microsoft.com
-full:dl.steam.clngaa.com
+full:dl.steam.ksyna.com
 full:download.cdp.bethesda.net
 full:download.epicgames.com
 full:download2.epicgames.com
@@ -424,14 +435,13 @@ full:riot-client.secure.dyn.riotcdn.net
 full:ritoplus.secure.dyn.riotcdn.net
 full:sections.gog.com
 full:st-bak.viv.wanwang.space
-full:st.dl.bscstorage.net
-full:st.dl.eccdnx.com
 full:steam.eca.qtlglb.com
 full:steam.naeu.qtlglb.com
 full:steam.ru.qtlglb.com
 full:steampipe-kr.akamaized.net
 full:steampipe-partner.akamaized.net
 full:steampipe.akamaized.net
+full:steampipe.steamcontent.tnkjmec.com
 full:tlu.dl.delivery.mp.microsoft.com
 full:trts.baishancdnx.cn
 full:ubisoftconnect.cdn.ubi.com

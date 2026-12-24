@@ -1,6 +1,6 @@
 # NAME: direct_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 107391
+# RULES: 107394
 payload:
   - '+.0.zone'
   - '+.00.net'
@@ -80782,6 +80782,7 @@ payload:
   - '+.st-fg.com'
   - '+.st-jzx.com'
   - '+.st-recovery.com'
+  - '+.st.dl.pinyuncloud.com'
   - '+.st001.com'
   - '+.st12121.net'
   - '+.st123.com'
@@ -92187,6 +92188,7 @@ payload:
   - '+.wmqzyyy.com'
   - '+.wmrjkf.com'
   - '+.wms100.com'
+  - '+.wmsjsteam.com'
   - '+.wmsjyun.com'
   - '+.wmslz.com'
   - '+.wmsub.com'
@@ -107349,6 +107351,7 @@ payload:
   - 'play.sngdxsn.com'
   - 'rfcmedia.streamguys1.com'
   - 'rtvcdn.com.au'
+  - 'steampipe.steamcontent.tnkjmec.com'
   - 'stream.baoxinwen.com'
   - 'stream.dybtv.com'
   - 'stream.gsjqtv.com'

@@ -1,6 +1,6 @@
 # NAME: games-cn
 # FORMAT: surge-classical-list
-# RULES: 469
+# RULES: 479
 DOMAIN-SUFFIX,123u.com
 DOMAIN-SUFFIX,17173.com
 DOMAIN-SUFFIX,17173cdn.com
@@ -88,12 +88,16 @@ DOMAIN-SUFFIX,cdncl.net
 DOMAIN-SUFFIX,cgyouxi.com
 DOMAIN-SUFFIX,changyou.com
 DOMAIN-SUFFIX,chunithm.wahlap.com
+DOMAIN-SUFFIX,client-update.queniuqe.com
 DOMAIN-SUFFIX,cm.steampowered.com
 DOMAIN-SUFFIX,codm.com
 DOMAIN-SUFFIX,cowlevel.net
+DOMAIN-SUFFIX,csgo.com.cn
 DOMAIN-SUFFIX,cy.com
 DOMAIN-SUFFIX,dl.playstation.net
+DOMAIN-SUFFIX,dl.steam.clngaa.com
 DOMAIN-SUFFIX,dobest.com
+DOMAIN-SUFFIX,dota2.com.cn
 DOMAIN-SUFFIX,duoyi.com
 DOMAIN-SUFFIX,duoyigroup.cn
 DOMAIN-SUFFIX,duoyiwangluo.com
@@ -132,6 +136,7 @@ DOMAIN-SUFFIX,goto-game.net.cn
 DOMAIN-SUFFIX,goto-game.org
 DOMAIN-SUFFIX,gotolink.net
 DOMAIN-SUFFIX,gouhuo.qq.com
+DOMAIN-SUFFIX,gstore.val.manlaxy.com
 DOMAIN-SUFFIX,gtgres.com
 DOMAIN-SUFFIX,guaiku.com
 DOMAIN-SUFFIX,guoping123.com
@@ -266,12 +271,17 @@ DOMAIN-SUFFIX,skland.com
 DOMAIN-SUFFIX,skland.net
 DOMAIN-SUFFIX,skydweller.cn
 DOMAIN-SUFFIX,sl916.com
+DOMAIN-SUFFIX,st.dl.bscstorage.net
+DOMAIN-SUFFIX,st.dl.eccdnx.com
+DOMAIN-SUFFIX,st.dl.pinyuncloud.com
 DOMAIN-SUFFIX,steam302.xyz
 DOMAIN-SUFFIX,steamcdn-a.akamaihd.net
 DOMAIN-SUFFIX,steamchina.com
 DOMAIN-SUFFIX,steamcontent.com
+DOMAIN-SUFFIX,steampowered.com.8686c.com
 DOMAIN-SUFFIX,steampp.net
 DOMAIN-SUFFIX,steamserver.net
+DOMAIN-SUFFIX,steamstatic.com.8686c.com
 DOMAIN-SUFFIX,steamusercontent.com
 DOMAIN-SUFFIX,supercellcommunity.cn
 DOMAIN-SUFFIX,supercellsupport.cn
@@ -322,6 +332,7 @@ DOMAIN-SUFFIX,wegameplus.com
 DOMAIN-SUFFIX,werepository.com.cn
 DOMAIN-SUFFIX,winegame.net
 DOMAIN-SUFFIX,wmsj.cn
+DOMAIN-SUFFIX,wmsjsteam.com
 DOMAIN-SUFFIX,wmupd.com
 DOMAIN-SUFFIX,wo1wan.com
 DOMAIN-SUFFIX,wutheringwaves.cn
@@ -384,7 +395,7 @@ DOMAIN,blzdist-wow.necdn.leihuo.netease.com
 DOMAIN,cloudflare.epicgamescdn.com
 DOMAIN,content.cdp.bethesda.net
 DOMAIN,dl.delivery.mp.microsoft.com
-DOMAIN,dl.steam.clngaa.com
+DOMAIN,dl.steam.ksyna.com
 DOMAIN,download.cdp.bethesda.net
 DOMAIN,download.epicgames.com
 DOMAIN,download2.epicgames.com
@@ -424,14 +435,13 @@ DOMAIN,riot-client.secure.dyn.riotcdn.net
 DOMAIN,ritoplus.secure.dyn.riotcdn.net
 DOMAIN,sections.gog.com
 DOMAIN,st-bak.viv.wanwang.space
-DOMAIN,st.dl.bscstorage.net
-DOMAIN,st.dl.eccdnx.com
 DOMAIN,steam.eca.qtlglb.com
 DOMAIN,steam.naeu.qtlglb.com
 DOMAIN,steam.ru.qtlglb.com
 DOMAIN,steampipe-kr.akamaized.net
 DOMAIN,steampipe-partner.akamaized.net
 DOMAIN,steampipe.akamaized.net
+DOMAIN,steampipe.steamcontent.tnkjmec.com
 DOMAIN,tlu.dl.delivery.mp.microsoft.com
 DOMAIN,trts.baishancdnx.cn
 DOMAIN,ubisoftconnect.cdn.ubi.com
