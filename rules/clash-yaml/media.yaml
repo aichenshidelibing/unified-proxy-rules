@@ -1,6 +1,6 @@
 # NAME: media
 # FORMAT: mihomo-domain-yaml
-# RULES: 1216
+# RULES: 1217
 payload:
   - '+.112263.com'
   - '+.12diasdepresentesdeitunes.com'
@@ -168,6 +168,7 @@ payload:
   - '+.daznplayer.com'
   - '+.daznservices.com'
   - '+.deezer.com'
+  - '+.delta-dubbing.online'
   - '+.denfaminicogamer.jp'
   - '+.dengekionline.com'
   - '+.detpress.com'

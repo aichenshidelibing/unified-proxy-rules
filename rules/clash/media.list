@@ -1,6 +1,6 @@
 # NAME: media
 # FORMAT: surge-classical-list
-# RULES: 1216
+# RULES: 1217
 DOMAIN-SUFFIX,112263.com
 DOMAIN-SUFFIX,12diasdepresentesdeitunes.com
 DOMAIN-SUFFIX,12diasderegalosdeitunes.cl
@@ -167,6 +167,7 @@ DOMAIN-SUFFIX,daznfeeds.com
 DOMAIN-SUFFIX,daznplayer.com
 DOMAIN-SUFFIX,daznservices.com
 DOMAIN-SUFFIX,deezer.com
+DOMAIN-SUFFIX,delta-dubbing.online
 DOMAIN-SUFFIX,denfaminicogamer.jp
 DOMAIN-SUFFIX,dengekionline.com
 DOMAIN-SUFFIX,detpress.com

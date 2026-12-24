@@ -1,19 +1,14 @@
 # NAME: onedrive
 # FORMAT: v2ray-geosite-txt
-# RULES: 16
+# RULES: 11
 1drv.com
+1drv.ms
 livefilestore.com
-microsoftpersonalcontent.com
-oneclient.sfx.ms
-onedrive
+onedrive.co
+onedrive.co.uk
 onedrive.com
+onedrive.eu
 onedrive.live.com
-onedriveupdater
-photos.live.com
-sharepoint.cn
-sharepoint.com
-sharepointonline.com
-skydrive.wns.windows.com
-spoprod-a.akamaihd.net
+onedrive.net
+onedrive.org
 storage.live.com
-storage.msn.com

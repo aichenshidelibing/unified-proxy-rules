@@ -1,7 +1,9 @@
 # NAME: ai
 # FORMAT: v2ray-geosite-txt
-# RULES: 250
+# RULES: 253
 agentclientprotocol.com
+ai.dev
+ai.google.dev
 ai.meta.com
 ai.studio
 aicode.googleapis.com
@@ -206,13 +208,14 @@ x.ai
 youmind.ai
 youmind.com
 youmind.site
-full:ai.google.dev
 full:aicode.clients.google.com
 full:aicode.clients6.google.com
 full:alkalicore-pa.clients.google.com
 full:alkalicore-pa.clients6.google.com
 full:alkalimakersuite-pa.clients.google.com
 full:alkalimakersuite-pa.clients6.google.com
+full:alkalimakersuiteapplets.pa.clients.google.com
+full:alkalimakersuiteapplets.pa.clients6.google.com
 full:antigravity-pa.googleapis.com
 full:antigravity.googleapis.com
 full:antigravity.static.usercontent.goog

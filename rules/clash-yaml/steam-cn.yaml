@@ -1,6 +1,6 @@
 # NAME: steam-cn
 # FORMAT: mihomo-classical-yaml
-# RULES: 44
+# RULES: 43
 payload:
   - DOMAIN-SUFFIX,client-update.queniuqe.com
   - DOMAIN-SUFFIX,cm.steampowered.com
@@ -18,7 +18,6 @@ payload:
   - DOMAIN-SUFFIX,steampowered.com.8686c.com
   - DOMAIN-SUFFIX,steamserver.net
   - DOMAIN-SUFFIX,steamstatic.com.8686c.com
-  - DOMAIN-SUFFIX,steamusercontent.com
   - DOMAIN-SUFFIX,wmsjsteam.com
   - DOMAIN,alibaba.cdn.steampipe.steamcontent.com
   - DOMAIN,lv.queniujq.cn

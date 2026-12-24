@@ -1,6 +1,6 @@
 # NAME: dev
 # FORMAT: v2ray-geosite-txt
-# RULES: 706
+# RULES: 705
 01.org
 accountkit.com
 acpica.com
@@ -622,7 +622,6 @@ xposed.info
 yarnpkg.com
 yogalayout.com
 youtrack.cloud
-zed.dev
 zeit-world.co.uk
 zeit-world.com
 zeit-world.net

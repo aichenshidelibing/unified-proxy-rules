@@ -1,12 +1,14 @@
 # NAME: applications
 # FORMAT: surge-classical-list
-# RULES: 98
+# RULES: 104
 PROCESS-NAME,BitComet
 PROCESS-NAME,BitComet.exe
 PROCESS-NAME,BitComet_x64.exe
 PROCESS-NAME,DownloadSDKServer.exe
 PROCESS-NAME,DownloadService
+PROCESS-NAME,DownloadService.exe
 PROCESS-NAME,Folx
+PROCESS-NAME,Folx.exe
 PROCESS-NAME,NeatDM
 PROCESS-NAME,NeatDM.exe
 PROCESS-NAME,NetTransport
@@ -24,12 +26,16 @@ PROCESS-NAME,Thunder
 PROCESS-NAME,Thunder.exe
 PROCESS-NAME,ThunderVIP.exe
 PROCESS-NAME,Transmission
+PROCESS-NAME,Transmission.exe
 PROCESS-NAME,WebTorrent
+PROCESS-NAME,WebTorrent Helper.exe
 PROCESS-NAME,WebTorrent.exe
+PROCESS-NAME,Weiyun.exe
 PROCESS-NAME,aria2
 PROCESS-NAME,aria2.exe
 PROCESS-NAME,aria2c
 PROCESS-NAME,aria2c.exe
+PROCESS-NAME,baidunetdisk.exe
 PROCESS-NAME,fdm
 PROCESS-NAME,fdm.exe
 PROCESS-NAME,frpc

@@ -1,6 +1,6 @@
 # NAME: steam-cn
 # FORMAT: v2ray-geosite-txt
-# RULES: 21
+# RULES: 20
 client-update.queniuqe.com
 cm.steampowered.com
 csgo.com.cn
@@ -17,7 +17,6 @@ steamchina.com
 steampowered.com.8686c.com
 steamserver.net
 steamstatic.com.8686c.com
-steamusercontent.com
 wmsjsteam.com
 full:alibaba.cdn.steampipe.steamcontent.com
 full:lv.queniujq.cn

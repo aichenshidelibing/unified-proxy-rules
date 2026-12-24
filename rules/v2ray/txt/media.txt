@@ -1,6 +1,6 @@
 # NAME: media
 # FORMAT: v2ray-geosite-txt
-# RULES: 1216
+# RULES: 1217
 112263.com
 12diasdepresentesdeitunes.com
 12diasderegalosdeitunes.cl
@@ -167,6 +167,7 @@ daznfeeds.com
 daznplayer.com
 daznservices.com
 deezer.com
+delta-dubbing.online
 denfaminicogamer.jp
 dengekionline.com
 detpress.com
