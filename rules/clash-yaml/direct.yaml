@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: mihomo-classical-yaml
-# RULES: 107609
+# RULES: 107620
 payload:
   - DOMAIN-SUFFIX,0.zone
   - DOMAIN-SUFFIX,00.net
@@ -9556,6 +9556,7 @@ payload:
   - DOMAIN-SUFFIX,aimeizhi.net
   - DOMAIN-SUFFIX,aimengang.com
   - DOMAIN-SUFFIX,aimergroup.com
+  - DOMAIN-SUFFIX,aimes-soft.com
   - DOMAIN-SUFFIX,aimeter.com
   - DOMAIN-SUFFIX,aimgroupcn.com
   - DOMAIN-SUFFIX,aimicron.com
@@ -18298,6 +18299,7 @@ payload:
   - DOMAIN-SUFFIX,ceramsoc.com
   - DOMAIN-SUFFIX,cercg.com
   - DOMAIN-SUFFIX,cere.cc
+  - DOMAIN-SUFFIX,ceremony79.com
   - DOMAIN-SUFFIX,cerestools.com
   - DOMAIN-SUFFIX,cernet.com
   - DOMAIN-SUFFIX,cernet.net
@@ -26759,6 +26761,7 @@ payload:
   - DOMAIN-SUFFIX,diaidi.com
   - DOMAIN-SUFFIX,diaifu.net
   - DOMAIN-SUFFIX,diaigame.com
+  - DOMAIN-SUFFIX,dialogue32.com
   - DOMAIN-SUFFIX,dialoguechinefrance.com
   - DOMAIN-SUFFIX,diamondfavour.net
   - DOMAIN-SUFFIX,diamondfsd.com
@@ -41630,6 +41633,7 @@ payload:
   - DOMAIN-SUFFIX,hddata.net
   - DOMAIN-SUFFIX,hddgood.com
   - DOMAIN-SUFFIX,hddlion.com
+  - DOMAIN-SUFFIX,hddtool.com
   - DOMAIN-SUFFIX,hddznet.com
   - DOMAIN-SUFFIX,hdedu.com
   - DOMAIN-SUFFIX,hdeexpo.com
@@ -48468,6 +48472,7 @@ payload:
   - DOMAIN-SUFFIX,instafogging.com
   - DOMAIN-SUFFIX,installgreat.com
   - DOMAIN-SUFFIX,installwage.com
+  - DOMAIN-SUFFIX,institution2.com
   - DOMAIN-SUFFIX,instome.com
   - DOMAIN-SUFFIX,instreet.com
   - DOMAIN-SUFFIX,insulators-china.com
@@ -61009,6 +61014,7 @@ payload:
   - DOMAIN-SUFFIX,maoyingaipu.com
   - DOMAIN-SUFFIX,maoyouxi.com
   - DOMAIN-SUFFIX,maoyt.com
+  - DOMAIN-SUFFIX,maoyumeng.club
   - DOMAIN-SUFFIX,maoyun.com
   - DOMAIN-SUFFIX,maoyuncloud.com
   - DOMAIN-SUFFIX,maozhishi.com
@@ -62954,6 +62960,7 @@ payload:
   - DOMAIN-SUFFIX,mmjynet.com
   - DOMAIN-SUFFIX,mmjzxh.com
   - DOMAIN-SUFFIX,mmlessin.com
+  - DOMAIN-SUFFIX,mmlinux.com
   - DOMAIN-SUFFIX,mmllllasjd.com
   - DOMAIN-SUFFIX,mmmglobalgroup.com
   - DOMAIN-SUFFIX,mmmmmmm.com
@@ -65535,6 +65542,7 @@ payload:
   - DOMAIN-SUFFIX,niuguwang.com
   - DOMAIN-SUFFIX,niuhuagong.com
   - DOMAIN-SUFFIX,niujinniu.com
+  - DOMAIN-SUFFIX,niuk12020gi.com
   - DOMAIN-SUFFIX,niukk.com
   - DOMAIN-SUFFIX,niuming147.com
   - DOMAIN-SUFFIX,niumowang.com
@@ -70161,6 +70169,7 @@ payload:
   - DOMAIN-SUFFIX,puronglong.com
   - DOMAIN-SUFFIX,purplehi.com
   - DOMAIN-SUFFIX,purplelec.com
+  - DOMAIN-SUFFIX,purpose36.com
   - DOMAIN-SUFFIX,purui020.com
   - DOMAIN-SUFFIX,puruimachinery.com
   - DOMAIN-SUFFIX,pusa123.com
@@ -88714,6 +88723,7 @@ payload:
   - DOMAIN-SUFFIX,vhall.com
   - DOMAIN-SUFFIX,vhallyun.com
   - DOMAIN-SUFFIX,vhengdata.com
+  - DOMAIN-SUFFIX,vhgu5ivtew.com
   - DOMAIN-SUFFIX,vhiphop.com
   - DOMAIN-SUFFIX,vhong.com
   - DOMAIN-SUFFIX,vhostcp.com
@@ -96042,6 +96052,7 @@ payload:
   - DOMAIN-SUFFIX,xjwell.com
   - DOMAIN-SUFFIX,xjwljb.com
   - DOMAIN-SUFFIX,xjwyglw.com
+  - DOMAIN-SUFFIX,xjx11221ts.com
   - DOMAIN-SUFFIX,xjxa.com
   - DOMAIN-SUFFIX,xjxbmy.com
   - DOMAIN-SUFFIX,xjxbx.com

@@ -1,6 +1,6 @@
 # NAME: cn
 # FORMAT: mihomo-domain-yaml
-# RULES: 106966
+# RULES: 106973
 payload:
   - '+.0.zone'
   - '+.00.net'
@@ -18244,6 +18244,7 @@ payload:
   - '+.ceramsoc.com'
   - '+.cercg.com'
   - '+.cere.cc'
+  - '+.ceremony79.com'
   - '+.cerestools.com'
   - '+.cernet.com'
   - '+.cernet.net'
@@ -26684,6 +26685,7 @@ payload:
   - '+.diaidi.com'
   - '+.diaifu.net'
   - '+.diaigame.com'
+  - '+.dialogue32.com'
   - '+.dialoguechinefrance.com'
   - '+.diamondfavour.net'
   - '+.diamondfsd.com'
@@ -48320,6 +48322,7 @@ payload:
   - '+.instafogging.com'
   - '+.installgreat.com'
   - '+.installwage.com'
+  - '+.institution2.com'
   - '+.instome.com'
   - '+.instreet.com'
   - '+.insulators-china.com'
@@ -65351,6 +65354,7 @@ payload:
   - '+.niuguwang.com'
   - '+.niuhuagong.com'
   - '+.niujinniu.com'
+  - '+.niuk12020gi.com'
   - '+.niukk.com'
   - '+.niuming147.com'
   - '+.niumowang.com'
@@ -69953,6 +69957,7 @@ payload:
   - '+.puronglong.com'
   - '+.purplehi.com'
   - '+.purplelec.com'
+  - '+.purpose36.com'
   - '+.purui020.com'
   - '+.puruimachinery.com'
   - '+.pusa123.com'
@@ -88472,6 +88477,7 @@ payload:
   - '+.vhall.com'
   - '+.vhallyun.com'
   - '+.vhengdata.com'
+  - '+.vhgu5ivtew.com'
   - '+.vhiphop.com'
   - '+.vhong.com'
   - '+.vhostcp.com'
@@ -95784,6 +95790,7 @@ payload:
   - '+.xjwell.com'
   - '+.xjwljb.com'
   - '+.xjwyglw.com'
+  - '+.xjx11221ts.com'
   - '+.xjxa.com'
   - '+.xjxbmy.com'
   - '+.xjxbx.com'
