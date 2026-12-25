@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: mihomo-classical-yaml
-# RULES: 107563
+# RULES: 107565
 payload:
   - DOMAIN-SUFFIX,0.zone
   - DOMAIN-SUFFIX,00.net
@@ -28576,6 +28576,7 @@ payload:
   - DOMAIN-SUFFIX,duoduocm.com
   - DOMAIN-SUFFIX,duoduodashi.com
   - DOMAIN-SUFFIX,duoduoipo.com
+  - DOMAIN-SUFFIX,duoduoke.net
   - DOMAIN-SUFFIX,duoduoshipin.vip
   - DOMAIN-SUFFIX,duoduoyin.com
   - DOMAIN-SUFFIX,duoduoyoucai.com
@@ -99311,6 +99312,7 @@ payload:
   - DOMAIN-SUFFIX,yingmei.me
   - DOMAIN-SUFFIX,yingmi.com
   - DOMAIN-SUFFIX,yingming.net
+  - DOMAIN-SUFFIX,yingmuwl.com
   - DOMAIN-SUFFIX,yingnor.com
   - DOMAIN-SUFFIX,yingpaigame.com
   - DOMAIN-SUFFIX,yingpaikeji.com

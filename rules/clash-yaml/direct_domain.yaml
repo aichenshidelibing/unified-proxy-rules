@@ -1,6 +1,6 @@
 # NAME: direct_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 107334
+# RULES: 107336
 payload:
   - '+.0.zone'
   - '+.00.net'
@@ -28576,6 +28576,7 @@ payload:
   - '+.duoduocm.com'
   - '+.duoduodashi.com'
   - '+.duoduoipo.com'
+  - '+.duoduoke.net'
   - '+.duoduoshipin.vip'
   - '+.duoduoyin.com'
   - '+.duoduoyoucai.com'
@@ -99311,6 +99312,7 @@ payload:
   - '+.yingmei.me'
   - '+.yingmi.com'
   - '+.yingming.net'
+  - '+.yingmuwl.com'
   - '+.yingnor.com'
   - '+.yingpaigame.com'
   - '+.yingpaikeji.com'

@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: v2ray-geosite-txt
-# RULES: 107340
+# RULES: 107342
 0.zone
 00.net
 000.link
@@ -28575,6 +28575,7 @@ duoduocdn.com
 duoduocm.com
 duoduodashi.com
 duoduoipo.com
+duoduoke.net
 duoduoshipin.vip
 duoduoyin.com
 duoduoyoucai.com
@@ -99310,6 +99311,7 @@ yinglunka.com
 yingmei.me
 yingmi.com
 yingming.net
+yingmuwl.com
 yingnor.com
 yingpaigame.com
 yingpaikeji.com

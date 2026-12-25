@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: surge-classical-list
-# RULES: 107563
+# RULES: 107565
 DOMAIN-SUFFIX,0.zone
 DOMAIN-SUFFIX,00.net
 DOMAIN-SUFFIX,000.link
@@ -28575,6 +28575,7 @@ DOMAIN-SUFFIX,duoduocdn.com
 DOMAIN-SUFFIX,duoduocm.com
 DOMAIN-SUFFIX,duoduodashi.com
 DOMAIN-SUFFIX,duoduoipo.com
+DOMAIN-SUFFIX,duoduoke.net
 DOMAIN-SUFFIX,duoduoshipin.vip
 DOMAIN-SUFFIX,duoduoyin.com
 DOMAIN-SUFFIX,duoduoyoucai.com
@@ -99310,6 +99311,7 @@ DOMAIN-SUFFIX,yinglunka.com
 DOMAIN-SUFFIX,yingmei.me
 DOMAIN-SUFFIX,yingmi.com
 DOMAIN-SUFFIX,yingming.net
+DOMAIN-SUFFIX,yingmuwl.com
 DOMAIN-SUFFIX,yingnor.com
 DOMAIN-SUFFIX,yingpaigame.com
 DOMAIN-SUFFIX,yingpaikeji.com
