@@ -1,6 +1,6 @@
 # NAME: google
 # FORMAT: mihomo-domain-yaml
-# RULES: 851
+# RULES: 852
 payload:
   - '+.0emm.com'
   - '+.1e100.net'
@@ -22,6 +22,7 @@ payload:
   - '+.adwords-community.com'
   - '+.adwords.com'
   - '+.adwordsexpress.com'
+  - '+.ai.dev'
   - '+.ai.studio'
   - '+.android'
   - '+.android.com'

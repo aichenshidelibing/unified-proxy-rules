@@ -1,6 +1,6 @@
 # NAME: reddit
 # FORMAT: v2ray-geosite-txt
-# RULES: 12
+# RULES: 13
 redd.it
 reddit.app.link
 reddit.com
@@ -13,3 +13,4 @@ redditmedia.com
 redditspace.com
 redditstatic.com
 redditstatus.com
+reddituploads.com

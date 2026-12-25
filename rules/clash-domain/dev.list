@@ -1,6 +1,6 @@
 # NAME: dev
 # FORMAT: mihomo-domain-text
-# RULES: 705
+# RULES: 707
 +.01.org
 +.accountkit.com
 +.acpica.com
@@ -553,6 +553,7 @@
 +.vagrantcloud.com
 +.vagrantup.com
 +.vaultproject.io
++.vercel-analytics.com
 +.vercel-dns.com
 +.vercel-insights.com
 +.vercel-status.com
@@ -562,6 +563,7 @@
 +.vercel.com
 +.vercel.dev
 +.vercel.events
++.vercel.link
 +.vercel.live
 +.vercel.pub
 +.vercel.sh

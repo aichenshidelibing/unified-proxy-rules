@@ -1,6 +1,6 @@
 # NAME: crypto
 # FORMAT: mihomo-domain-yaml
-# RULES: 247
+# RULES: 248
 payload:
   - '+.1inch.io'
   - '+.aave.com'
@@ -23,6 +23,7 @@ payload:
   - '+.binance.vision'
   - '+.binanceapi.com'
   - '+.binancecnt.com'
+  - '+.binancefuture.com'
   - '+.binanceru.net'
   - '+.binancezh.be'
   - '+.binancezh.biz'

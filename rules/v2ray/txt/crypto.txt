@@ -1,6 +1,6 @@
 # NAME: crypto
 # FORMAT: v2ray-geosite-txt
-# RULES: 247
+# RULES: 248
 1inch.io
 aave.com
 asproex.com
@@ -22,6 +22,7 @@ binance.us
 binance.vision
 binanceapi.com
 binancecnt.com
+binancefuture.com
 binanceru.net
 binancezh.be
 binancezh.biz
