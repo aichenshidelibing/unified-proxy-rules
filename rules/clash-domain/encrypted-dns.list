@@ -1,6 +1,6 @@
 # NAME: encrypted-dns
 # FORMAT: mihomo-domain-text
-# RULES: 3584
+# RULES: 3577
 +.003153.xyz
 +.0815cloud.de
 +.0ms.dev
@@ -65,7 +65,6 @@
 +.abe01.dnscry.pt
 +.abel.waringer-atg.de
 +.ablock.fuckit.ovh
-+.abluehope.com
 +.abn01.dnscry.pt
 +.abpvn.org
 +.abrakadabra.pro
@@ -258,7 +257,6 @@
 +.adguard.laurenlaufman.com
 +.adguard.lege.despagne.net
 +.adguard.llf520.dpdns.org
-+.adguard.londonwebnerd.cloud
 +.adguard.lubchenkoys.ru
 +.adguard.lucarius.nl
 +.adguard.maison.gifino.fr
@@ -554,7 +552,6 @@
 +.atelier.alica.idv.tw
 +.atl01.dnscry.pt
 +.atlantic.dyn1.de
-+.atris.cyou
 +.atsilva.link
 +.au-syd-w-f-1.nashkan.net
 +.au.rslvr.eu
@@ -607,7 +604,6 @@
 +.blokuj.ujwie.co
 +.blr01.dnscry.pt
 +.bluemood.me
-+.bne01.dnscry.pt
 +.bobr.netphoenix.ru
 +.bobrikdobrik.duckdns.org
 +.bobstrecansky.com
@@ -721,7 +717,6 @@
 +.d.apemlegit.my.id
 +.d.gametechnet.com
 +.d.hansj.cc
-+.d.hxhd.cc
 +.d.kekew.info
 +.d.kekew.racing
 +.d.kisnet.id
@@ -2067,6 +2062,7 @@
 +.doh.nukys.ca
 +.doh.oco-lae.my.id
 +.doh.onedns.net
++.doh.opzmdns.pp.ua
 +.doh.palapa.net.id
 +.doh.phdns1.lonet.org
 +.doh.phdns2.lonet.org
@@ -2119,6 +2115,7 @@
 +.doh.xfinity.com
 +.doh.xorlet.ru
 +.doh.xyz
++.doh.yspv.ru
 +.doh.ywhost.com
 +.doh.zhongbr.uk
 +.doh.zknt.org
@@ -2290,7 +2287,6 @@
 +.gateway.fomichev.cloud
 +.gc.cyberbeta.cn
 +.gcpddns.duckdns.org
-+.gdn01.dnscry.pt
 +.gdns.end.pub
 +.geg01.dnscry.pt
 +.genielee.duckdns.org
@@ -2947,7 +2943,6 @@
 +.penetrator.shurakenas.ru
 +.pepetio.xyz
 +.per.adfilter.net
-+.per01.dnscry.pt
 +.performance.gosami.xyz
 +.pers-dns.com
 +.personal-proj-by-me.eu
@@ -3195,9 +3190,6 @@
 +.sitdns.com
 +.site-2.duckdns.org
 +.site-3.duckdns.org
-+.sjc01.dnscry.pt
-+.sjc02.dnscry.pt
-+.skg01.dnscry.pt
 +.skydragoness.com
 +.skynet.2bsafe.info
 +.skynetinternet.com.br
@@ -3349,6 +3341,7 @@
 +.unasw.eu
 +.uncensored-dot.dnswarden.com
 +.uncensoreddns.org
++.unfiltered.adguarddns.com
 +.unfiltered.joindns4.eu
 +.unicast.censurfridns.dk
 +.unicast.censurfridns.nu
