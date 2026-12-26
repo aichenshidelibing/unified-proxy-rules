@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: mihomo-classical-yaml
-# RULES: 107565
+# RULES: 107574
 payload:
   - DOMAIN-SUFFIX,0.zone
   - DOMAIN-SUFFIX,00.net
@@ -7374,6 +7374,7 @@ payload:
   - DOMAIN-SUFFIX,8gl.com
   - DOMAIN-SUFFIX,8gov.com
   - DOMAIN-SUFFIX,8gui.com
+  - DOMAIN-SUFFIX,8gynq2b.cc
   - DOMAIN-SUFFIX,8gyu.com
   - DOMAIN-SUFFIX,8hgame.com
   - DOMAIN-SUFFIX,8hsleep.com
@@ -16620,6 +16621,7 @@ payload:
   - DOMAIN-SUFFIX,c1km1.com
   - DOMAIN-SUFFIX,c1s.com
   - DOMAIN-SUFFIX,c2h4.org
+  - DOMAIN-SUFFIX,c31lyi3.cc
   - DOMAIN-SUFFIX,c360dn.com
   - DOMAIN-SUFFIX,c3806.com
   - DOMAIN-SUFFIX,c3810.com
@@ -21046,6 +21048,7 @@ payload:
   - DOMAIN-SUFFIX,ciweimao.com
   - DOMAIN-SUFFIX,ciweishixi.com
   - DOMAIN-SUFFIX,ciweiyuedui.com
+  - DOMAIN-SUFFIX,ciweiyunyin.com
   - DOMAIN-SUFFIX,ciwong.com
   - DOMAIN-SUFFIX,ciwong.net
   - DOMAIN-SUFFIX,ciwork.net
@@ -34010,6 +34013,7 @@ payload:
   - DOMAIN-SUFFIX,g5kj.com
   - DOMAIN-SUFFIX,g74.com
   - DOMAIN-SUFFIX,g7c3wqc.cc
+  - DOMAIN-SUFFIX,g7w02h305n.com
   - DOMAIN-SUFFIX,g80mx.com
   - DOMAIN-SUFFIX,g8hh.com
   - DOMAIN-SUFFIX,g9china.com
@@ -58968,6 +58972,7 @@ payload:
   - DOMAIN-SUFFIX,locvps.com
   - DOMAIN-SUFFIX,locvps.net
   - DOMAIN-SUFFIX,lodashjs.com
+  - DOMAIN-SUFFIX,lodey15i1c6ia4k145h7.com
   - DOMAIN-SUFFIX,lodop.net
   - DOMAIN-SUFFIX,loexu.com
   - DOMAIN-SUFFIX,loftcn.com
@@ -67218,6 +67223,7 @@ payload:
   - DOMAIN-SUFFIX,oi3g.com
   - DOMAIN-SUFFIX,oiapi.net
   - DOMAIN-SUFFIX,oiaqye7985.com
+  - DOMAIN-SUFFIX,oibpawormg.com
   - DOMAIN-SUFFIX,oicat.com
   - DOMAIN-SUFFIX,oicp.io
   - DOMAIN-SUFFIX,oicp.net
@@ -68068,6 +68074,7 @@ payload:
   - DOMAIN-SUFFIX,owo.cab
   - DOMAIN-SUFFIX,owocloud.net
   - DOMAIN-SUFFIX,owoit.com
+  - DOMAIN-SUFFIX,owpey1jjvm.com
   - DOMAIN-SUFFIX,owseals.com
   - DOMAIN-SUFFIX,owsgo.com
   - DOMAIN-SUFFIX,owspace.com
@@ -80090,6 +80097,7 @@ payload:
   - DOMAIN-SUFFIX,songtsam.com
   - DOMAIN-SUFFIX,songxiaocai.com
   - DOMAIN-SUFFIX,songxiaojin.com
+  - DOMAIN-SUFFIX,songxichen.com
   - DOMAIN-SUFFIX,songxing.net
   - DOMAIN-SUFFIX,songyang.net
   - DOMAIN-SUFFIX,songyangcn.com
@@ -98793,6 +98801,7 @@ payload:
   - DOMAIN-SUFFIX,yh-group.com
   - DOMAIN-SUFFIX,yh0.com
   - DOMAIN-SUFFIX,yh2000.com
+  - DOMAIN-SUFFIX,yh29228.com
   - DOMAIN-SUFFIX,yh29798.com
   - DOMAIN-SUFFIX,yh31.com
   - DOMAIN-SUFFIX,yh598.com
