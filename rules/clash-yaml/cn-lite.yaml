@@ -1,6 +1,6 @@
 # NAME: cn-lite
 # FORMAT: mihomo-domain-yaml
-# RULES: 6273
+# RULES: 6275
 payload:
   - '+.00cdn.com'
   - '+.0123456789.com'
@@ -2327,6 +2327,7 @@ payload:
   - '+.geektool.top'
   - '+.geely.com'
   - '+.geetest.com'
+  - '+.geevisit.com'
   - '+.gei6.com'
   - '+.geilicdn.com'
   - '+.gelaiyun.net'
@@ -2409,6 +2410,7 @@ payload:
   - '+.grzq.com'
   - '+.gsadds.com'
   - '+.gseen.com'
+  - '+.gsensebot.com'
   - '+.gslbdns.com'
   - '+.gslbdns.net'
   - '+.gszq.com'

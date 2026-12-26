@@ -1,6 +1,6 @@
 # NAME: proxy
 # FORMAT: mihomo-classical-yaml
-# RULES: 26655
+# RULES: 26656
 payload:
   - DOMAIN-SUFFIX,000webhost.com
   - DOMAIN-SUFFIX,01.org
@@ -24486,6 +24486,7 @@ payload:
   - DOMAIN-SUFFIX,weldberies.ru
   - DOMAIN-SUFFIX,weldberres.ru
   - DOMAIN-SUFFIX,weldberric.ru
+  - DOMAIN-SUFFIX,welib.gl
   - DOMAIN-SUFFIX,wellberes.ru
   - DOMAIN-SUFFIX,wellberies.ru
   - DOMAIN-SUFFIX,wellfuckedwife.com
