@@ -1,6 +1,6 @@
 # NAME: direct_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 107345
+# RULES: 107349
 payload:
   - '+.0.zone'
   - '+.00.net'
@@ -58047,6 +58047,7 @@ payload:
   - '+.likingfit.com'
   - '+.likli.chat'
   - '+.likli.net'
+  - '+.likun.im'
   - '+.likuso.com'
   - '+.lilacbbs.com'
   - '+.lilaigroup.com'
@@ -61924,6 +61925,7 @@ payload:
   - '+.mesowe.com'
   - '+.mesresearch.com'
   - '+.messecloud.com'
+  - '+.meta-huanxuan.com'
   - '+.meta-stone.com'
   - '+.meta-verse.co'
   - '+.meta-xuantan.com'
@@ -85763,6 +85765,7 @@ payload:
   - '+.tongmengguo.com'
   - '+.tongoiltools.com'
   - '+.tongpiao.com'
+  - '+.tongpubg.cloud'
   - '+.tongquee.com'
   - '+.tongrenchina.org'
   - '+.tongrentang.com'
@@ -99089,6 +99092,7 @@ payload:
   - '+.yihekf.com'
   - '+.yihengyt.com'
   - '+.yiherubber.com'
+  - '+.yihetang.com'
   - '+.yihexingyao.com'
   - '+.yihong1718.com'
   - '+.yihtc.com'

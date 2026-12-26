@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 14:40:05 UTC",
+  "updated_at": "2026-12-26 19:55:35 UTC",
   "conflict_priority": [
     "reject",
     "proxy",
@@ -25,12 +25,12 @@
     "categories": 113,
     "active_categories": 113,
     "sources_failed": 0,
-    "raw_entries": 1361743,
+    "raw_entries": 1361748,
     "exact_duplicates_removed": 809276,
     "subdomain_collapsed": 6893,
     "cidr_collapsed": 3572,
     "conflict_removed": 4784,
-    "final_entries": 537218,
+    "final_entries": 537223,
     "reduction_percent": 60.55
   },
   "categories": [
@@ -613,15 +613,15 @@
       "name": "direct",
       "sources_loaded": 18,
       "sources_failed": 0,
-      "raw_entries": 437536,
+      "raw_entries": 437540,
       "invalid_entries": 0,
-      "after_exact_dedup": 112495,
+      "after_exact_dedup": 112499,
       "subdomain_collapsed": 2577,
       "cidr_collapsed": 0,
       "conflict_removed": 2344,
-      "final_total": 107574,
+      "final_total": 107578,
       "breakdown": {
-        "domain_suffix": 107202,
+        "domain_suffix": 107206,
         "domain_full": 143,
         "domain_wildcard": 0,
         "domain_keyword": 3,
@@ -751,20 +751,20 @@
       "name": "encrypted-dns",
       "sources_loaded": 1,
       "sources_failed": 0,
-      "raw_entries": 5352,
+      "raw_entries": 5353,
       "invalid_entries": 0,
-      "after_exact_dedup": 5352,
+      "after_exact_dedup": 5353,
       "subdomain_collapsed": 0,
       "cidr_collapsed": 86,
       "conflict_removed": 0,
-      "final_total": 5266,
+      "final_total": 5267,
       "breakdown": {
-        "domain_suffix": 3563,
+        "domain_suffix": 3559,
         "domain_full": 14,
         "domain_wildcard": 0,
         "domain_keyword": 0,
         "domain_regex": 0,
-        "ip_cidr": 1450,
+        "ip_cidr": 1455,
         "ip_cidr6": 239,
         "process_name": 0,
         "other_classical": 0
@@ -2635,9 +2635,9 @@
     }
   ],
   "unique_totals": {
-    "total_unique": 406043,
+    "total_unique": 406048,
     "domains": 386573,
-    "ips": 19363,
+    "ips": 19368,
     "process_and_other": 107
   }
 }

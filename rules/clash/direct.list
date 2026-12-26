@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: surge-classical-list
-# RULES: 107574
+# RULES: 107578
 DOMAIN-SUFFIX,0.zone
 DOMAIN-SUFFIX,00.net
 DOMAIN-SUFFIX,000.link
@@ -58046,6 +58046,7 @@ DOMAIN-SUFFIX,liking.site
 DOMAIN-SUFFIX,likingfit.com
 DOMAIN-SUFFIX,likli.chat
 DOMAIN-SUFFIX,likli.net
+DOMAIN-SUFFIX,likun.im
 DOMAIN-SUFFIX,likuso.com
 DOMAIN-SUFFIX,lilacbbs.com
 DOMAIN-SUFFIX,lilaigroup.com
@@ -61923,6 +61924,7 @@ DOMAIN-SUFFIX,mesonart.com
 DOMAIN-SUFFIX,mesowe.com
 DOMAIN-SUFFIX,mesresearch.com
 DOMAIN-SUFFIX,messecloud.com
+DOMAIN-SUFFIX,meta-huanxuan.com
 DOMAIN-SUFFIX,meta-stone.com
 DOMAIN-SUFFIX,meta-verse.co
 DOMAIN-SUFFIX,meta-xuantan.com
@@ -85762,6 +85764,7 @@ DOMAIN-SUFFIX,tongmengge.com
 DOMAIN-SUFFIX,tongmengguo.com
 DOMAIN-SUFFIX,tongoiltools.com
 DOMAIN-SUFFIX,tongpiao.com
+DOMAIN-SUFFIX,tongpubg.cloud
 DOMAIN-SUFFIX,tongquee.com
 DOMAIN-SUFFIX,tongrenchina.org
 DOMAIN-SUFFIX,tongrentang.com
@@ -99088,6 +99091,7 @@ DOMAIN-SUFFIX,yihegroup.com
 DOMAIN-SUFFIX,yihekf.com
 DOMAIN-SUFFIX,yihengyt.com
 DOMAIN-SUFFIX,yiherubber.com
+DOMAIN-SUFFIX,yihetang.com
 DOMAIN-SUFFIX,yihexingyao.com
 DOMAIN-SUFFIX,yihong1718.com
 DOMAIN-SUFFIX,yihtc.com

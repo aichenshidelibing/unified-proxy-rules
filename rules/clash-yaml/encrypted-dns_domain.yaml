@@ -1,6 +1,6 @@
 # NAME: encrypted-dns_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 3577
+# RULES: 3573
 payload:
   - '+.003153.xyz'
   - '+.0815cloud.de'
@@ -2116,7 +2116,6 @@ payload:
   - '+.doh.xfinity.com'
   - '+.doh.xorlet.ru'
   - '+.doh.xyz'
-  - '+.doh.yspv.ru'
   - '+.doh.ywhost.com'
   - '+.doh.zhongbr.uk'
   - '+.doh.zknt.org'
@@ -2332,7 +2331,6 @@ payload:
   - '+.guard.thefather.cloud'
   - '+.guidetoworld.link'
   - '+.gustamadh.dynv6.net'
-  - '+.gva01.dnscry.pt'
   - '+.gw-ex.vrtmrz.net'
   - '+.gw1.dns.haynetwork.id'
   - '+.gztech.me'
@@ -3113,7 +3111,6 @@ payload:
   - '+.s1.srch.top'
   - '+.s1.yushuncompany.com'
   - '+.s2.d3mik.ru'
-  - '+.s2.eniqx.online'
   - '+.sabeendns.duckdns.org'
   - '+.sabzipolobamahi.nl'
   - '+.sacarino.es'
@@ -3255,7 +3252,6 @@ payload:
   - '+.t2c.240130034.xyz'
   - '+.takhtakh.domyah.net'
   - '+.tartanbahn.eu.org'
-  - '+.tbs01.dnscry.pt'
   - '+.teamspeak.adriason.co.uk'
   - '+.tecworx.at'
   - '+.teknorota.com'

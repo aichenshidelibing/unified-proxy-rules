@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: mihomo-classical-yaml
-# RULES: 107574
+# RULES: 107578
 payload:
   - DOMAIN-SUFFIX,0.zone
   - DOMAIN-SUFFIX,00.net
@@ -58047,6 +58047,7 @@ payload:
   - DOMAIN-SUFFIX,likingfit.com
   - DOMAIN-SUFFIX,likli.chat
   - DOMAIN-SUFFIX,likli.net
+  - DOMAIN-SUFFIX,likun.im
   - DOMAIN-SUFFIX,likuso.com
   - DOMAIN-SUFFIX,lilacbbs.com
   - DOMAIN-SUFFIX,lilaigroup.com
@@ -61924,6 +61925,7 @@ payload:
   - DOMAIN-SUFFIX,mesowe.com
   - DOMAIN-SUFFIX,mesresearch.com
   - DOMAIN-SUFFIX,messecloud.com
+  - DOMAIN-SUFFIX,meta-huanxuan.com
   - DOMAIN-SUFFIX,meta-stone.com
   - DOMAIN-SUFFIX,meta-verse.co
   - DOMAIN-SUFFIX,meta-xuantan.com
@@ -85763,6 +85765,7 @@ payload:
   - DOMAIN-SUFFIX,tongmengguo.com
   - DOMAIN-SUFFIX,tongoiltools.com
   - DOMAIN-SUFFIX,tongpiao.com
+  - DOMAIN-SUFFIX,tongpubg.cloud
   - DOMAIN-SUFFIX,tongquee.com
   - DOMAIN-SUFFIX,tongrenchina.org
   - DOMAIN-SUFFIX,tongrentang.com
@@ -99089,6 +99092,7 @@ payload:
   - DOMAIN-SUFFIX,yihekf.com
   - DOMAIN-SUFFIX,yihengyt.com
   - DOMAIN-SUFFIX,yiherubber.com
+  - DOMAIN-SUFFIX,yihetang.com
   - DOMAIN-SUFFIX,yihexingyao.com
   - DOMAIN-SUFFIX,yihong1718.com
   - DOMAIN-SUFFIX,yihtc.com
