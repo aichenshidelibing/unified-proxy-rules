@@ -1,0 +1,11 @@
+# NAME: notion
+# FORMAT: mihomo-domain-yaml
+# RULES: 7
+payload:
+  - '+.notion-static.com'
+  - '+.notion-status.com'
+  - '+.notion.com'
+  - '+.notion.new'
+  - '+.notion.site'
+  - '+.notion.so'
+  - '+.notionusercontent.com'

@@ -1,0 +1,6 @@
+# NAME: steam-cdn
+# FORMAT: mihomo-domain-text
+# RULES: 3
++.cm.steampowered.com
++.steamcdn-a.akamaihd.net
++.steamserver.net

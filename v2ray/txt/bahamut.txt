@@ -1,0 +1,8 @@
+# NAME: bahamut
+# FORMAT: v2ray-geosite-txt
+# RULES: 5
+bahamut.akamaized.net
+bahamut.com.tw
+gamer.com.tw
+full:gamer-cds.cdn.hinet.net
+full:gamer2-cds.cdn.hinet.net

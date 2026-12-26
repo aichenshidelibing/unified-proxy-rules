@@ -1,0 +1,8 @@
+# NAME: xai
+# FORMAT: mihomo-domain-text
+# RULES: 5
++.grok.com
++.grok.x.com
++.grokbot.com
++.grokipedia.com
++.x.ai

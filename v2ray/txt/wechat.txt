@@ -1,0 +1,33 @@
+# NAME: wechat
+# FORMAT: v2ray-geosite-txt
+# RULES: 30
+iot-tencent.com
+lbs.gtimg.com
+map.qq.com
+qlogo.cn
+qpic.cn
+servicewechat.com
+tenpay.com
+up-hl.3g.qq.com
+vweixinthumb.tc.qq.com
+wechat.com
+wechatlegal.net
+wechatos.net
+wechatpay.com
+weixin.com
+weixin.qq.com
+weixinbridge.com
+weixinsxy.com
+wx.gtimg.com
+wx.qq.com
+wxapp.tc.qq.com
+wxs.qq.com
+yun-hl.3g.qq.com
+full:apd-pcdnwxlogin.teg.tencent-cloud.net
+full:btrace.qq.com
+full:dldir1.qq.com
+full:slife.xy-asia.com
+full:soup.v.qq.com
+full:vweixinf.tc.qq.com
+full:weixin110.qq.com
+full:wup.imtt.qq.com

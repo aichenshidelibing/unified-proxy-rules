@@ -1,0 +1,8 @@
+# NAME: gitlab
+# FORMAT: v2ray-geosite-txt
+# RULES: 5
+gitlab-static.net
+gitlab.com
+gitlab.io
+gitlab.net
+full:gitlab-assets.oss-cn-hongkong.aliyuncs.com
