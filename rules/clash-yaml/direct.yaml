@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: mihomo-classical-yaml
-# RULES: 107582
+# RULES: 107585
 payload:
   - DOMAIN-SUFFIX,0.zone
   - DOMAIN-SUFFIX,00.net
@@ -56965,6 +56965,7 @@ payload:
   - DOMAIN-SUFFIX,lckfb.com
   - DOMAIN-SUFFIX,lckiss.com
   - DOMAIN-SUFFIX,lckkc.com
+  - DOMAIN-SUFFIX,lckmzx.com
   - DOMAIN-SUFFIX,lclawyer.net
   - DOMAIN-SUFFIX,lcloudcdn.com
   - DOMAIN-SUFFIX,lcmhbl.com
@@ -80548,6 +80549,7 @@ payload:
   - DOMAIN-SUFFIX,squarecn.com
   - DOMAIN-SUFFIX,squarefong.com
   - DOMAIN-SUFFIX,squirrelboiler.com
+  - DOMAIN-SUFFIX,sqwannet.com
   - DOMAIN-SUFFIX,sqwenhua.com
   - DOMAIN-SUFFIX,sqxww.com
   - DOMAIN-SUFFIX,sqyai.com
@@ -85111,6 +85113,7 @@ payload:
   - DOMAIN-SUFFIX,time-weekly.com
   - DOMAIN-SUFFIX,time-year.com
   - DOMAIN-SUFFIX,time163.com
+  - DOMAIN-SUFFIX,timebook.cc
   - DOMAIN-SUFFIX,timecha.com
   - DOMAIN-SUFFIX,timecloud.us
   - DOMAIN-SUFFIX,timecoo.com

@@ -1,6 +1,6 @@
 # NAME: direct_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 107353
+# RULES: 107356
 payload:
   - '+.0.zone'
   - '+.00.net'
@@ -56965,6 +56965,7 @@ payload:
   - '+.lckfb.com'
   - '+.lckiss.com'
   - '+.lckkc.com'
+  - '+.lckmzx.com'
   - '+.lclawyer.net'
   - '+.lcloudcdn.com'
   - '+.lcmhbl.com'
@@ -80548,6 +80549,7 @@ payload:
   - '+.squarecn.com'
   - '+.squarefong.com'
   - '+.squirrelboiler.com'
+  - '+.sqwannet.com'
   - '+.sqwenhua.com'
   - '+.sqxww.com'
   - '+.sqyai.com'
@@ -85111,6 +85113,7 @@ payload:
   - '+.time-weekly.com'
   - '+.time-year.com'
   - '+.time163.com'
+  - '+.timebook.cc'
   - '+.timecha.com'
   - '+.timecloud.us'
   - '+.timecoo.com'
