@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: mihomo-classical-yaml
-# RULES: 107578
+# RULES: 107582
 payload:
   - DOMAIN-SUFFIX,0.zone
   - DOMAIN-SUFFIX,00.net
@@ -4393,6 +4393,7 @@ payload:
   - DOMAIN-SUFFIX,510you.com
   - DOMAIN-SUFFIX,51110.com
   - DOMAIN-SUFFIX,51119.com
+  - DOMAIN-SUFFIX,51151.casacam.net
   - DOMAIN-SUFFIX,5117.com
   - DOMAIN-SUFFIX,511718.com
   - DOMAIN-SUFFIX,5117sell.com
@@ -5791,6 +5792,7 @@ payload:
   - DOMAIN-SUFFIX,5gzm.net
   - DOMAIN-SUFFIX,5h.com
   - DOMAIN-SUFFIX,5had0w.com
+  - DOMAIN-SUFFIX,5hffr1p22j.com
   - DOMAIN-SUFFIX,5hoom.com
   - DOMAIN-SUFFIX,5hte21mz.com
   - DOMAIN-SUFFIX,5i.com
@@ -8393,6 +8395,7 @@ payload:
   - DOMAIN-SUFFIX,a21fs.com
   - DOMAIN-SUFFIX,a2dongman.com
   - DOMAIN-SUFFIX,a4s6.com
+  - DOMAIN-SUFFIX,a4xvv2g18l.com
   - DOMAIN-SUFFIX,a5.net
   - DOMAIN-SUFFIX,a5399.com
   - DOMAIN-SUFFIX,a5600.com
@@ -9839,6 +9842,7 @@ payload:
   - DOMAIN-SUFFIX,aizools.com
   - DOMAIN-SUFFIX,aizuna.com
   - DOMAIN-SUFFIX,aizuopin.com
+  - DOMAIN-SUFFIX,aizuoye100.com
   - DOMAIN-SUFFIX,aizusheng.com
   - DOMAIN-SUFFIX,ajbcloud.com
   - DOMAIN-SUFFIX,ajbtv.com
@@ -48452,6 +48456,7 @@ payload:
   - DOMAIN-SUFFIX,int800.com
   - DOMAIN-SUFFIX,intaek.com
   - DOMAIN-SUFFIX,intdmp.com
+  - DOMAIN-SUFFIX,inte.net
   - DOMAIN-SUFFIX,intecheye.com
   - DOMAIN-SUFFIX,intedc.com
   - DOMAIN-SUFFIX,integrity-funds.com
@@ -54057,6 +54062,7 @@ payload:
   - DOMAIN-SUFFIX,k8smeetup.com
   - DOMAIN-SUFFIX,k8stech.net
   - DOMAIN-SUFFIX,k913.com
+  - DOMAIN-SUFFIX,k99.cc
   - DOMAIN-SUFFIX,ka016.com
   - DOMAIN-SUFFIX,ka20.com
   - DOMAIN-SUFFIX,ka5188.com
@@ -67225,7 +67231,6 @@ payload:
   - DOMAIN-SUFFIX,oi3g.com
   - DOMAIN-SUFFIX,oiapi.net
   - DOMAIN-SUFFIX,oiaqye7985.com
-  - DOMAIN-SUFFIX,oibpawormg.com
   - DOMAIN-SUFFIX,oicat.com
   - DOMAIN-SUFFIX,oicp.io
   - DOMAIN-SUFFIX,oicp.net
@@ -68076,7 +68081,6 @@ payload:
   - DOMAIN-SUFFIX,owo.cab
   - DOMAIN-SUFFIX,owocloud.net
   - DOMAIN-SUFFIX,owoit.com
-  - DOMAIN-SUFFIX,owpey1jjvm.com
   - DOMAIN-SUFFIX,owseals.com
   - DOMAIN-SUFFIX,owsgo.com
   - DOMAIN-SUFFIX,owspace.com

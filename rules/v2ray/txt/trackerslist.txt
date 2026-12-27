@@ -1,6 +1,6 @@
 # NAME: trackerslist
 # FORMAT: v2ray-geosite-txt
-# RULES: 119
+# RULES: 118
 full:004430.xyz
 full:1.tracker.eu.org
 full:1337.abcvg.info
@@ -47,7 +47,6 @@ full:t2.itrus.su
 full:torrent.tracker.durukanbal.com
 full:torrentsmd.com
 full:tr.abiir.top
-full:tr.abir.ga
 full:tr.highstar.shop
 full:tr.nyacat.pw
 full:tr3.ysagin.top
@@ -63,6 +62,7 @@ full:tracker.bluefrog.pw
 full:tracker.bunk.im
 full:tracker.cn.nyaa.net
 full:tracker.corpscorp.online
+full:tracker.cyberia.is
 full:tracker.dhitechnical.com
 full:tracker.dler.com
 full:tracker.dler.org
@@ -118,5 +118,4 @@ full:tracker2.itzmx.com
 full:tracker3.itzmx.com
 full:tracker4.itzmx.com
 full:whybother.torrentonline.cc
-full:www.2600.com
 full:www.wareztorrent.com
