@@ -1,6 +1,6 @@
 # NAME: proxy_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 26540
+# RULES: 26539
 payload:
   - '+.000webhost.com'
   - '+.01.org'
@@ -8000,7 +8000,6 @@ payload:
   - '+.eroshiko.net'
   - '+.erotelki.org'
   - '+.erotera.blogo.jp'
-  - '+.eroterest.net'
   - '+.erothots.co'
   - '+.erotic-artsites.com'
   - '+.erotic-hentai.com'

@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: v2ray-geosite-txt
-# RULES: 107362
+# RULES: 107328
 0.zone
 00.net
 000.link
@@ -992,7 +992,6 @@
 10034.com
 100520.com
 100580.com
-100669.com
 1008120.com
 10086.com
 10086.games
@@ -1245,7 +1244,6 @@
 117y.com
 118114.net
 118360.com
-1188.com
 118cy.com
 118inns.com
 118pan.com
@@ -1399,6 +1397,7 @@
 123hala.com
 123hao.com
 123huaiyun.com
+123jx.vip
 123kanfang.com
 123langlang.com
 123meiyan.com
@@ -1636,7 +1635,6 @@
 15ms.com
 15scsc.com
 15sn.com
-15tianqi.com
 15tqj.com
 15tqw.com
 15wkd6i45lq3.com
@@ -2411,7 +2409,6 @@
 2000new.com
 2000y.net
 20021002.xyz
-200218.com
 2003996ab2b800ac.com
 2003n.com
 2006q.com
@@ -2755,7 +2752,6 @@
 251400.com
 2523.com
 25285577.com
-2529.com
 253.com
 25395.vip
 253952.com
@@ -3666,7 +3662,6 @@
 379.com
 37937.com
 3794b0fa67e5f83b.com
-3798.com
 379art.com
 379bst.com
 37biao.com
@@ -5321,7 +5316,6 @@
 5385s.com
 53920.net
 539831.vip
-5399.com
 53ai.com
 53dns.com
 53dns.net
@@ -6246,7 +6240,6 @@
 6787.com
 67876.com
 6788888.net
-6789.net
 6789g.com
 6789sm.com
 678cn.com
@@ -8727,7 +8720,6 @@ adbgz.com
 adbiding.com
 adbnjg.com
 adbrkwai.com
-adbxb.com
 adcdn.com
 adcomeon.com
 adcotechina.com
@@ -8850,7 +8842,6 @@ adukwai.com
 adunicorn.com
 adunimax.com
 adunioncode.com
-adunite.com
 aduspot.com
 adutou.com
 advance.ai
@@ -9517,7 +9508,6 @@ ailemon.net
 ailete.com
 ailewan.com
 aileyun.net
-aili.com
 ailiangzhu.com
 ailiao360.com
 ailibang.com
@@ -12460,7 +12450,6 @@ baihui.live
 baihui168.com
 baihuibio.com
 baihuiyaoye.com
-baihuwang.com
 baiila.com
 baiinfo.com
 baijia.com
@@ -12596,7 +12585,6 @@ baitomould.com
 baitongplastics.com
 baitongwang.com
 baitu.com
-baitugu.com
 baituibao.com
 baiu.com
 baiven.com
@@ -12647,7 +12635,6 @@ baizhanke.com
 baizhanlive.com
 baizhi.cloud
 baizhouniao.com
-baizhu.cc
 baizlink.com
 bajasaechina.com
 bajie.la
@@ -20754,7 +20741,6 @@ chunxudianqi.com
 chunyiscdk.com
 chunyu.me
 chunyu.mobi
-chunyuqiufeng.com
 chunyuyisheng.com
 chunzuo.com
 chuolitech.com
@@ -27157,7 +27143,6 @@ disimy.com
 dislux.com
 dislytegame.com
 dismall.com
-displink.com
 distantmeaning.com
 distinctclinic.com
 distinctech.com
@@ -29241,7 +29226,6 @@ easipay.net
 easitcn.com
 easiu.com
 easonad.com
-easou.com
 east-regis.com
 east.net
 east263.com
@@ -30508,7 +30492,6 @@ erentalcarpro.com
 ereter.com
 ereuiib.com
 erfang-ic.com
-ergeapp.com
 ergecdn.com
 ergedd.com
 ergediandian.com
@@ -34130,7 +34113,6 @@ gamebto.com
 gamecat.fun
 gamecatstudio.com
 gamecomb.com
-gamecps.com
 gamed9.com
 gamedachen.com
 gamedo.org
@@ -34965,7 +34947,6 @@ gdxmsx.com
 gdxscode.com
 gdxsn.com
 gdxueyin.com
-gdxxb.com
 gdxy.vip
 gdxych.com
 gdybkjjt.com
@@ -35239,7 +35220,6 @@ geometryworkshopgames.com
 geons.host
 geosheen.com
 geospatialsmart.com
-geotmt.com
 geovisearth.com
 gepcc.com
 gephb.com
@@ -47852,7 +47832,6 @@ iks360.com
 ikuai8-wifi.com
 ikuai8.com
 ikuaicai.com
-ikuailian.com
 ikuaimi.com
 ikuaiyue.com
 ikuajing.com
@@ -50018,7 +49997,6 @@ jeejen.com
 jeepay.com
 jeepay.vip
 jeeplus.org
-jeepyy.com
 jeequan.com
 jeerun.com
 jeesci.com
@@ -52717,7 +52695,6 @@ jshyzh.net
 jshzfzjt.com
 jshzzx.com
 jsi.cc
-jsinfo.net
 jsinnopharm.com
 jsiport.com
 jsirfe.com
@@ -53155,7 +53132,6 @@ ju53.com
 ju8811.com
 ju8856.com
 juaiyou.com
-juandou.com
 juangua.com
 juantui.com
 juanyunkeji.com
@@ -53381,7 +53357,6 @@ junshipharma.com
 junshis.com
 junshishu.com
 junshitt.com
-junshizhanlue.com
 juntec.com
 juntu.com
 junwu262.com
@@ -53611,7 +53586,6 @@ jxdiguo.com
 jxdinfo.com
 jxdlzy.com
 jxdouliang.com
-jxdown.com
 jxdx.com
 jxdxxt.com
 jxdyf.com
@@ -54061,7 +54035,6 @@ k8ser.com
 k8smeetup.com
 k8stech.net
 k913.com
-k99.cc
 ka016.com
 ka20.com
 ka5188.com
@@ -55409,7 +55382,6 @@ koikreative.com
 koinocn.com
 kojtech.com
 kok.plus
-kokojia.com
 kolarmy888.com
 kolcc.com
 kole8.com
@@ -55875,7 +55847,6 @@ kuaizhe.com
 kuaizhihui.com
 kuaizi.co
 kuaizip.com
-kuaizitech.com
 kuaizitech.net
 kuaizupu.com
 kuajing.com
@@ -57754,7 +57725,6 @@ liankebio.com
 liankenet.com
 lianku.xin
 liankuaiche.com
-lianle.com
 lianli168.com
 lianlian.com
 lianlianlvyou.com
@@ -59730,7 +59700,6 @@ luolai.tech
 luolaoguai.com
 luolatu.com
 luoli.net
-luolikong.net
 luomanxincai.com
 luomapan.com
 luomi.com
@@ -65543,7 +65512,6 @@ nivtc.com
 niwangwang.com
 niwodai.com
 niwodai.net
-niwota.com
 niwoxuexi.com
 nixi.win
 nixingtao.com
@@ -70977,6 +70945,7 @@ qibingdaojia.com
 qibingwang.com
 qibo168.com
 qiboleqipai.com
+qibook.com
 qibosoft.com
 qibox.com
 qibuge.com
@@ -72132,6 +72101,7 @@ quanmin110.com
 quanminbagua.com
 quanminfu.com
 quanoukeji.com
+quanpt.com
 quanqinet.com
 quanqiuwa.com
 quanquanapp.net
@@ -74574,7 +74544,6 @@ s5ex.com
 s5s5.me
 s6uu.com
 s72c.com
-s8.pw
 s8dj.com
 s936.com
 s9377.com
@@ -78940,6 +78909,7 @@ sinochemjiangsu.com
 sinochemoilmarketing.com
 sinochempharma.com
 sinochip.net
+sinocld.com
 sinoclick.com
 sinocoalchem.com
 sinocopy.com
@@ -79858,7 +79828,6 @@ snycloud.com
 snylex.com
 snynas.com
 snzedu.com
-snzfj.net
 snzhny.com
 snzsxh.com
 so.car
@@ -83395,7 +83364,6 @@ tanwan.com
 tanwan123.net
 tanweime.com
 tanwuapp.com
-tanx.com
 tanxinyu.work
 tanxuling.com
 tanyu.mobi
@@ -88983,7 +88951,6 @@ vizo-dns.com
 vjia.com
 vjianshen1688.com
 vjiazu.com
-vjie.com
 vjifen.com
 vjread.com
 vjshi.com
@@ -93156,6 +93123,7 @@ wwwwqq.com
 wwxrmyy.com
 wwxxg.com
 wx-api.net
+wx-gascloud.com
 wx-jsj.com
 wx-xdxc.com
 wx-yn.com
@@ -100212,7 +100180,6 @@ ynzrf.com
 ynzs.com
 ynztkj.com
 ynztrq.com
-ynztzh.com
 ynzy-tobacco.com
 yo4399.com
 yo9.com
@@ -104408,7 +104375,6 @@ zhongjunstone.com
 zhongkaiedu.com
 zhongkao.com
 zhongkaohelp.com
-zhongkaowu.com
 zhongkecn.com
 zhongkeguan.com
 zhongkekc.com
@@ -107360,6 +107326,6 @@ full:zzq12345.gearhostpreview.com
 keyword:m-team
 keyword:quickconnect
 keyword:synology
-regexp:.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)$
-regexp:.+\.awsdns-cn-[0-9][a-e0-9]\.cn$
-regexp:^.+-mihayo\.akamaized\.net$
+regexp:.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)$:@cn
+regexp:.+\.awsdns-cn-[0-9][a-e0-9]\.cn$:@cn
+regexp:^.+-mihayo\.akamaized\.net$:@cn

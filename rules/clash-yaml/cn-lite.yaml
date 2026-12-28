@@ -1,6 +1,6 @@
 # NAME: cn-lite
 # FORMAT: mihomo-domain-yaml
-# RULES: 6275
+# RULES: 6274
 payload:
   - '+.00cdn.com'
   - '+.0123456789.com'
@@ -4808,7 +4808,6 @@ payload:
   - '+.tangeche.com'
   - '+.tantanapp.com'
   - '+.tanwan.com'
-  - '+.tanx.com'
   - '+.tao123.com'
   - '+.taobao'
   - '+.taobao.com'

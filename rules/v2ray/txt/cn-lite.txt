@@ -1,6 +1,6 @@
 # NAME: cn-lite
 # FORMAT: v2ray-geosite-txt
-# RULES: 6275
+# RULES: 6274
 00cdn.com
 0123456789.com
 0379home.com
@@ -4807,7 +4807,6 @@ tancdn.com
 tangeche.com
 tantanapp.com
 tanwan.com
-tanx.com
 tao123.com
 taobao
 taobao.com

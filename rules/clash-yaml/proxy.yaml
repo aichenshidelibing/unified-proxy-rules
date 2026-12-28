@@ -1,6 +1,6 @@
 # NAME: proxy
 # FORMAT: mihomo-classical-yaml
-# RULES: 26692
+# RULES: 26691
 payload:
   - DOMAIN-SUFFIX,000webhost.com
   - DOMAIN-SUFFIX,01.org
@@ -8000,7 +8000,6 @@ payload:
   - DOMAIN-SUFFIX,eroshiko.net
   - DOMAIN-SUFFIX,erotelki.org
   - DOMAIN-SUFFIX,erotera.blogo.jp
-  - DOMAIN-SUFFIX,eroterest.net
   - DOMAIN-SUFFIX,erothots.co
   - DOMAIN-SUFFIX,erotic-artsites.com
   - DOMAIN-SUFFIX,erotic-hentai.com

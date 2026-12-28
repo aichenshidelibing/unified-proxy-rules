@@ -1,6 +1,6 @@
 # NAME: cn-lite
 # FORMAT: surge-classical-list
-# RULES: 6275
+# RULES: 6274
 DOMAIN-SUFFIX,00cdn.com
 DOMAIN-SUFFIX,0123456789.com
 DOMAIN-SUFFIX,0379home.com
@@ -4807,7 +4807,6 @@ DOMAIN-SUFFIX,tancdn.com
 DOMAIN-SUFFIX,tangeche.com
 DOMAIN-SUFFIX,tantanapp.com
 DOMAIN-SUFFIX,tanwan.com
-DOMAIN-SUFFIX,tanx.com
 DOMAIN-SUFFIX,tao123.com
 DOMAIN-SUFFIX,taobao
 DOMAIN-SUFFIX,taobao.com
