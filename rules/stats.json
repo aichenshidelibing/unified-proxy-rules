@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 20:21:03 UTC",
+  "updated_at": "2026-12-28 04:41:33 UTC",
   "conflict_priority": [
     "reject",
     "proxy",
@@ -25,13 +25,13 @@
     "categories": 113,
     "active_categories": 113,
     "sources_failed": 0,
-    "raw_entries": 1363729,
-    "exact_duplicates_removed": 810979,
+    "raw_entries": 1364557,
+    "exact_duplicates_removed": 811389,
     "subdomain_collapsed": 6896,
     "cidr_collapsed": 3571,
     "conflict_removed": 4778,
-    "final_entries": 537505,
-    "reduction_percent": 60.59
+    "final_entries": 537923,
+    "reduction_percent": 60.58
   },
   "categories": [
     {
@@ -498,21 +498,21 @@
       "name": "cnip",
       "sources_loaded": 2,
       "sources_failed": 0,
-      "raw_entries": 14931,
+      "raw_entries": 14939,
       "invalid_entries": 0,
-      "after_exact_dedup": 13011,
+      "after_exact_dedup": 13019,
       "subdomain_collapsed": 0,
       "cidr_collapsed": 3483,
       "conflict_removed": 0,
-      "final_total": 9528,
+      "final_total": 9536,
       "breakdown": {
         "domain_suffix": 0,
         "domain_full": 0,
         "domain_wildcard": 0,
         "domain_keyword": 0,
         "domain_regex": 0,
-        "ip_cidr": 6405,
-        "ip_cidr6": 3123,
+        "ip_cidr": 6424,
+        "ip_cidr6": 3112,
         "process_name": 0,
         "other_classical": 0
       }
@@ -1901,15 +1901,15 @@
       "name": "reject",
       "sources_loaded": 5,
       "sources_failed": 0,
-      "raw_entries": 542327,
+      "raw_entries": 543147,
       "invalid_entries": 0,
-      "after_exact_dedup": 243311,
+      "after_exact_dedup": 243721,
       "subdomain_collapsed": 1576,
       "cidr_collapsed": 0,
       "conflict_removed": 0,
-      "final_total": 241735,
+      "final_total": 242145,
       "breakdown": {
-        "domain_suffix": 241735,
+        "domain_suffix": 242145,
         "domain_full": 0,
         "domain_wildcard": 0,
         "domain_keyword": 0,
@@ -2635,9 +2635,9 @@
     }
   ],
   "unique_totals": {
-    "total_unique": 406287,
-    "domains": 386810,
-    "ips": 19370,
+    "total_unique": 406705,
+    "domains": 387220,
+    "ips": 19378,
     "process_and_other": 107
   }
 }

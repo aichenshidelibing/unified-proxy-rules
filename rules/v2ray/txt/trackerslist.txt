@@ -44,12 +44,12 @@ full:t1.hloli.org
 full:t1.itrus.su
 full:t1.torrentstream.org
 full:t2.itrus.su
-full:torrent.tracker.durukanbal.com
 full:torrentsmd.com
 full:tr.abiir.top
+full:tr.abir.ga
+full:tr.btube3.com
 full:tr.highstar.shop
 full:tr.nyacat.pw
-full:tr3.ysagin.top
 full:tr4ck3r.duckdns.org
 full:track3r.site
 full:tracker-udp.gbitt.info
@@ -63,7 +63,6 @@ full:tracker.bunk.im
 full:tracker.cn.nyaa.net
 full:tracker.corpscorp.online
 full:tracker.cyberia.is
-full:tracker.dhitechnical.com
 full:tracker.dler.com
 full:tracker.dler.org
 full:tracker.ducks.party
@@ -117,5 +116,6 @@ full:tracker2.dler.org
 full:tracker2.itzmx.com
 full:tracker3.itzmx.com
 full:tracker4.itzmx.com
+full:v2.iperson.xyz
 full:whybother.torrentonline.cc
 full:www.wareztorrent.com
