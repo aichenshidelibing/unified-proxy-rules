@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: surge-classical-list
-# RULES: 107551
+# RULES: 107554
 DOMAIN-SUFFIX,0.zone
 DOMAIN-SUFFIX,00.net
 DOMAIN-SUFFIX,000.link
@@ -9564,6 +9564,7 @@ DOMAIN-SUFFIX,ainiu.net
 DOMAIN-SUFFIX,ainixing.com
 DOMAIN-SUFFIX,ainm.cc
 DOMAIN-SUFFIX,ainol.com
+DOMAIN-SUFFIX,ainomam.com
 DOMAIN-SUFFIX,ainyi.com
 DOMAIN-SUFFIX,aioclinic.com
 DOMAIN-SUFFIX,aioexpress.com
@@ -60145,6 +60146,7 @@ DOMAIN-SUFFIX,lynkco.com
 DOMAIN-SUFFIX,lynlzqy.com
 DOMAIN-SUFFIX,lynne.ink
 DOMAIN-SUFFIX,lynr.com
+DOMAIN-SUFFIX,lynywlkj.com
 DOMAIN-SUFFIX,lyobs.com
 DOMAIN-SUFFIX,lyouoa.com
 DOMAIN-SUFFIX,lypb.com
@@ -73923,6 +73925,7 @@ DOMAIN-SUFFIX,rongshuxia.com
 DOMAIN-SUFFIX,rongstone.com
 DOMAIN-SUFFIX,rongtai-arch.com
 DOMAIN-SUFFIX,rongtai-china.com
+DOMAIN-SUFFIX,rongtai8.com
 DOMAIN-SUFFIX,rongwenest.com
 DOMAIN-SUFFIX,rongwengroup.com
 DOMAIN-SUFFIX,rongxingroup.com

@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: v2ray-geosite-txt
-# RULES: 107328
+# RULES: 107331
 0.zone
 00.net
 000.link
@@ -9564,6 +9564,7 @@ ainiu.net
 ainixing.com
 ainm.cc
 ainol.com
+ainomam.com
 ainyi.com
 aioclinic.com
 aioexpress.com
@@ -60145,6 +60146,7 @@ lynkco.com
 lynlzqy.com
 lynne.ink
 lynr.com
+lynywlkj.com
 lyobs.com
 lyouoa.com
 lypb.com
@@ -73923,6 +73925,7 @@ rongshuxia.com
 rongstone.com
 rongtai-arch.com
 rongtai-china.com
+rongtai8.com
 rongwenest.com
 rongwengroup.com
 rongxingroup.com

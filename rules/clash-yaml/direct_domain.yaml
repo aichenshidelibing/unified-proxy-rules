@@ -1,6 +1,6 @@
 # NAME: direct_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 107322
+# RULES: 107325
 payload:
   - '+.0.zone'
   - '+.00.net'
@@ -9565,6 +9565,7 @@ payload:
   - '+.ainixing.com'
   - '+.ainm.cc'
   - '+.ainol.com'
+  - '+.ainomam.com'
   - '+.ainyi.com'
   - '+.aioclinic.com'
   - '+.aioexpress.com'
@@ -60146,6 +60147,7 @@ payload:
   - '+.lynlzqy.com'
   - '+.lynne.ink'
   - '+.lynr.com'
+  - '+.lynywlkj.com'
   - '+.lyobs.com'
   - '+.lyouoa.com'
   - '+.lypb.com'
@@ -73924,6 +73926,7 @@ payload:
   - '+.rongstone.com'
   - '+.rongtai-arch.com'
   - '+.rongtai-china.com'
+  - '+.rongtai8.com'
   - '+.rongwenest.com'
   - '+.rongwengroup.com'
   - '+.rongxingroup.com'
