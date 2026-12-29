@@ -1,6 +1,6 @@
 # NAME: trackerslist
 # FORMAT: v2ray-geosite-txt
-# RULES: 118
+# RULES: 116
 full:004430.xyz
 full:1.tracker.eu.org
 full:1337.abcvg.info
@@ -15,7 +15,6 @@ full:edgev.duckdns.org
 full:evan.im
 full:exodus.desync.com
 full:explodie.org
-full:hidden.torrentonline.cc
 full:ht.therarbg.to
 full:ipv4announce.sktorrent.eu
 full:kolankoalastree.newtrackon.co.nz
@@ -46,10 +45,10 @@ full:t1.torrentstream.org
 full:t2.itrus.su
 full:torrentsmd.com
 full:tr.abiir.top
-full:tr.abir.ga
 full:tr.btube3.com
 full:tr.highstar.shop
 full:tr.nyacat.pw
+full:tr3.ysagin.top
 full:tr4ck3r.duckdns.org
 full:track3r.site
 full:tracker-udp.gbitt.info
@@ -116,6 +115,5 @@ full:tracker2.dler.org
 full:tracker2.itzmx.com
 full:tracker3.itzmx.com
 full:tracker4.itzmx.com
-full:v2.iperson.xyz
 full:whybother.torrentonline.cc
 full:www.wareztorrent.com

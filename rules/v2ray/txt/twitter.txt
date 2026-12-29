@@ -1,6 +1,6 @@
 # NAME: twitter
 # FORMAT: v2ray-geosite-txt
-# RULES: 24
+# RULES: 25
 ads-twitter.com
 cms-twdigitalassets.com
 periscope.tv
@@ -25,3 +25,4 @@ twttr.net
 twvid.com
 vine.co
 x.com
+full:o30969.ingest.us.sentry.io

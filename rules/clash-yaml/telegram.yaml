@@ -1,6 +1,6 @@
 # NAME: telegram
 # FORMAT: mihomo-domain-yaml
-# RULES: 21
+# RULES: 22
 payload:
   - '+.cdn-telegram.org'
   - '+.comments.app'
@@ -8,6 +8,7 @@ payload:
   - '+.fragment.com'
   - '+.graph.org'
   - '+.quiz.directory'
+  - '+.stel.com'
   - '+.t.me'
   - '+.tdesktop.com'
   - '+.telega.one'

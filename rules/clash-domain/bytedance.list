@@ -1,6 +1,6 @@
 # NAME: bytedance
 # FORMAT: mihomo-domain-text
-# RULES: 922
+# RULES: 924
 +.365yg.com
 +.99uri.cn
 +.99uri.com
@@ -221,7 +221,9 @@
 +.cache666.com
 +.capcut.cn
 +.capcut.com
++.capcutapi.com
 +.capcutcdn-us.com
++.capcutstatic.com
 +.cdnbuild.com
 +.cdnbuild.net
 +.cdndns1.com

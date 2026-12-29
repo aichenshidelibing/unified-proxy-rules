@@ -1,6 +1,6 @@
 # NAME: twitter
 # FORMAT: mihomo-domain-yaml
-# RULES: 24
+# RULES: 25
 payload:
   - '+.ads-twitter.com'
   - '+.cms-twdigitalassets.com'
@@ -26,3 +26,4 @@ payload:
   - '+.twvid.com'
   - '+.vine.co'
   - '+.x.com'
+  - 'o30969.ingest.us.sentry.io'

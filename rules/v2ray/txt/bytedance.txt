@@ -1,6 +1,6 @@
 # NAME: bytedance
 # FORMAT: v2ray-geosite-txt
-# RULES: 922
+# RULES: 924
 365yg.com
 99uri.cn
 99uri.com
@@ -221,7 +221,9 @@ cache4ever.com
 cache666.com
 capcut.cn
 capcut.com
+capcutapi.com
 capcutcdn-us.com
+capcutstatic.com
 cdnbuild.com
 cdnbuild.net
 cdndns1.com

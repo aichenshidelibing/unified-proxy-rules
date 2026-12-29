@@ -1,6 +1,6 @@
 # NAME: encrypted-dns
 # FORMAT: v2ray-geosite-txt
-# RULES: 3570
+# RULES: 3566
 003153.xyz
 0815cloud.de
 0ms.dev
@@ -756,7 +756,6 @@ de.dns.privex.io
 de.dolbankoinc.lol
 de51.tcpdoor.net
 dedidl.com
-deep-henchman-excuse.cfd
 deflectordns.com
 dehb.ru
 delgombe.be
@@ -2114,7 +2113,6 @@ doh.xcom.pro
 doh.xfinity.com
 doh.xorlet.ru
 doh.xyz
-doh.yspv.ru
 doh.ywhost.com
 doh.zhongbr.uk
 doh.zknt.org
@@ -2336,7 +2334,6 @@ h.ra3.in
 h4g3z1-doh.web.app
 ha.o51r15.com
 hades001.spv.gg
-haf01.dnscry.pt
 han01.dnscry.pt
 hanniel.tech
 hashemis1.duckdns.org
@@ -3310,7 +3307,6 @@ trovs.ru
 truta.org
 trytackle.ddns.net
 ts-dns.homeip.net
-tsm01.dnscry.pt
 tsr01.dnscry.pt
 ttag.dns.nomu.pw
 tuandns.duckdns.org

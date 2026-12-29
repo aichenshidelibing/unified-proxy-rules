@@ -1,6 +1,6 @@
 # NAME: twitter
 # FORMAT: mihomo-domain-text
-# RULES: 24
+# RULES: 25
 +.ads-twitter.com
 +.cms-twdigitalassets.com
 +.periscope.tv
@@ -25,3 +25,4 @@
 +.twvid.com
 +.vine.co
 +.x.com
+o30969.ingest.us.sentry.io

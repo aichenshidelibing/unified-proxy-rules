@@ -1,6 +1,6 @@
 # NAME: bytedance
 # FORMAT: mihomo-domain-yaml
-# RULES: 922
+# RULES: 924
 payload:
   - '+.365yg.com'
   - '+.99uri.cn'
@@ -222,7 +222,9 @@ payload:
   - '+.cache666.com'
   - '+.capcut.cn'
   - '+.capcut.com'
+  - '+.capcutapi.com'
   - '+.capcutcdn-us.com'
+  - '+.capcutstatic.com'
   - '+.cdnbuild.com'
   - '+.cdnbuild.net'
   - '+.cdndns1.com'
