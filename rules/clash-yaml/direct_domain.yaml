@@ -1,6 +1,6 @@
 # NAME: direct_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 107340
+# RULES: 107347
 payload:
   - '+.0.zone'
   - '+.00.net'
@@ -2307,6 +2307,7 @@ payload:
   - '+.1kxun.com'
   - '+.1kyx.com'
   - '+.1law.vip'
+  - '+.1lg35zb.cc'
   - '+.1liantu.com'
   - '+.1ljx.com'
   - '+.1lou.com'
@@ -21670,6 +21671,7 @@ payload:
   - '+.cmsk1979.com'
   - '+.cmskchp.com'
   - '+.cmskcrm.com'
+  - '+.cmsrict.com'
   - '+.cmsta.org'
   - '+.cmstop.com'
   - '+.cmstp.com'
@@ -26603,6 +26605,7 @@ payload:
   - '+.dgjy.net'
   - '+.dgkfa.com'
   - '+.dgkj888.com'
+  - '+.dgkux3v.cc'
   - '+.dglpool.com'
   - '+.dglyjx.com'
   - '+.dglzd.com'
@@ -31322,6 +31325,7 @@ payload:
   - '+.fanai.com'
   - '+.fanbook.mobi'
   - '+.fancl-vip.com'
+  - '+.fanconn.com'
   - '+.fancyecommerce.com'
   - '+.fancygo.xyz'
   - '+.fandcode.com'
@@ -46231,6 +46235,7 @@ payload:
   - '+.hz-hospital.com'
   - '+.hz-jsyg.com'
   - '+.hz-kedi.com'
+  - '+.hz-lawyer.com'
   - '+.hz-moon.com'
   - '+.hz-oa.com'
   - '+.hz-pharm.com'
@@ -54994,6 +54999,7 @@ payload:
   - '+.kingdun.net'
   - '+.kingexplorer.com'
   - '+.kingfeer.com'
+  - '+.kingfinecn.com'
   - '+.kingfu-china.com'
   - '+.kingfulai.com'
   - '+.kinggoo.com'
@@ -55014,6 +55020,7 @@ payload:
   - '+.kingmagic.co'
   - '+.kingmagnet.com'
   - '+.kingmb.com'
+  - '+.kingmocn.com'
   - '+.kingmylab.com'
   - '+.kingnet.com'
   - '+.kingnetdc.com'

@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: mihomo-classical-yaml
-# RULES: 107569
+# RULES: 107576
 payload:
   - DOMAIN-SUFFIX,0.zone
   - DOMAIN-SUFFIX,00.net
@@ -2307,6 +2307,7 @@ payload:
   - DOMAIN-SUFFIX,1kxun.com
   - DOMAIN-SUFFIX,1kyx.com
   - DOMAIN-SUFFIX,1law.vip
+  - DOMAIN-SUFFIX,1lg35zb.cc
   - DOMAIN-SUFFIX,1liantu.com
   - DOMAIN-SUFFIX,1ljx.com
   - DOMAIN-SUFFIX,1lou.com
@@ -21670,6 +21671,7 @@ payload:
   - DOMAIN-SUFFIX,cmsk1979.com
   - DOMAIN-SUFFIX,cmskchp.com
   - DOMAIN-SUFFIX,cmskcrm.com
+  - DOMAIN-SUFFIX,cmsrict.com
   - DOMAIN-SUFFIX,cmsta.org
   - DOMAIN-SUFFIX,cmstop.com
   - DOMAIN-SUFFIX,cmstp.com
@@ -26603,6 +26605,7 @@ payload:
   - DOMAIN-SUFFIX,dgjy.net
   - DOMAIN-SUFFIX,dgkfa.com
   - DOMAIN-SUFFIX,dgkj888.com
+  - DOMAIN-SUFFIX,dgkux3v.cc
   - DOMAIN-SUFFIX,dglpool.com
   - DOMAIN-SUFFIX,dglyjx.com
   - DOMAIN-SUFFIX,dglzd.com
@@ -31322,6 +31325,7 @@ payload:
   - DOMAIN-SUFFIX,fanai.com
   - DOMAIN-SUFFIX,fanbook.mobi
   - DOMAIN-SUFFIX,fancl-vip.com
+  - DOMAIN-SUFFIX,fanconn.com
   - DOMAIN-SUFFIX,fancyecommerce.com
   - DOMAIN-SUFFIX,fancygo.xyz
   - DOMAIN-SUFFIX,fandcode.com
@@ -46231,6 +46235,7 @@ payload:
   - DOMAIN-SUFFIX,hz-hospital.com
   - DOMAIN-SUFFIX,hz-jsyg.com
   - DOMAIN-SUFFIX,hz-kedi.com
+  - DOMAIN-SUFFIX,hz-lawyer.com
   - DOMAIN-SUFFIX,hz-moon.com
   - DOMAIN-SUFFIX,hz-oa.com
   - DOMAIN-SUFFIX,hz-pharm.com
@@ -54994,6 +54999,7 @@ payload:
   - DOMAIN-SUFFIX,kingdun.net
   - DOMAIN-SUFFIX,kingexplorer.com
   - DOMAIN-SUFFIX,kingfeer.com
+  - DOMAIN-SUFFIX,kingfinecn.com
   - DOMAIN-SUFFIX,kingfu-china.com
   - DOMAIN-SUFFIX,kingfulai.com
   - DOMAIN-SUFFIX,kinggoo.com
@@ -55014,6 +55020,7 @@ payload:
   - DOMAIN-SUFFIX,kingmagic.co
   - DOMAIN-SUFFIX,kingmagnet.com
   - DOMAIN-SUFFIX,kingmb.com
+  - DOMAIN-SUFFIX,kingmocn.com
   - DOMAIN-SUFFIX,kingmylab.com
   - DOMAIN-SUFFIX,kingnet.com
   - DOMAIN-SUFFIX,kingnetdc.com
