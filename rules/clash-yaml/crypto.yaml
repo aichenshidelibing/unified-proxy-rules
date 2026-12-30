@@ -1,6 +1,6 @@
 # NAME: crypto
 # FORMAT: mihomo-domain-yaml
-# RULES: 248
+# RULES: 249
 payload:
   - '+.1inch.io'
   - '+.aave.com'
@@ -172,6 +172,7 @@ payload:
   - '+.mexc.com'
   - '+.mexcsensors.com'
   - '+.mytokenapi.com'
+  - '+.nano.org'
   - '+.nexo.com'
   - '+.nexo.io'
   - '+.nftstatic.com'

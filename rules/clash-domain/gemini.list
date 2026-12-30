@@ -1,6 +1,6 @@
 # NAME: gemini
 # FORMAT: mihomo-domain-text
-# RULES: 63
+# RULES: 64
 +.ai.dev
 +.ai.google.dev
 +.ai.studio
@@ -19,6 +19,7 @@
 +.gemini.gstatic.com
 +.gemma.ai
 +.generativeai.google
++.google.ai
 +.jules.google
 +.jules.google.com
 +.labs.google

@@ -1,6 +1,6 @@
 # NAME: bytedance
 # FORMAT: mihomo-domain-yaml
-# RULES: 924
+# RULES: 925
 payload:
   - '+.365yg.com'
   - '+.99uri.cn'
@@ -274,6 +274,7 @@ payload:
   - '+.dongchediapp.com'
   - '+.doubao-dev.com'
   - '+.doubao.com'
+  - '+.doubao.link'
   - '+.doubaoapps.com'
   - '+.doubaocdn.com'
   - '+.doubo03.com'

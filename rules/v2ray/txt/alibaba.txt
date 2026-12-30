@@ -1,6 +1,6 @@
 # NAME: alibaba
 # FORMAT: v2ray-geosite-txt
-# RULES: 377
+# RULES: 379
 11222.cn
 1688.com
 25pp.com
@@ -139,6 +139,7 @@ cdngslb.com
 cheng.xin
 cloudeagle.cn
 cn-beijing.aliyuncs.com
+cn-beijing.maas.aliyuncs.com
 cn-chengdu.aliyuncs.com
 cn-guangzhou.aliyuncs.com
 cn-hangzhou.aliyuncs.com
@@ -148,6 +149,7 @@ cnzz.com
 cueme.cn
 damai.cn
 danniao.com
+dashscope.aliyuncs.com
 dayu.com
 ddurl.to
 dfkhgj.com

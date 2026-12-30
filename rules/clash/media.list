@@ -1,6 +1,6 @@
 # NAME: media
 # FORMAT: surge-classical-list
-# RULES: 1232
+# RULES: 1234
 DOMAIN-SUFFIX,112263.com
 DOMAIN-SUFFIX,12diasdepresentesdeitunes.com
 DOMAIN-SUFFIX,12diasderegalosdeitunes.cl
@@ -790,6 +790,8 @@ DOMAIN-SUFFIX,starwarsgalacticstarcruiser.com
 DOMAIN-SUFFIX,starwarskids.com
 DOMAIN-SUFFIX,streamingdisney.net
 DOMAIN-SUFFIX,subscene.com
+DOMAIN-SUFFIX,suno.ai
+DOMAIN-SUFFIX,suno.com
 DOMAIN-SUFFIX,syosetu.com
 DOMAIN-SUFFIX,teinon.net
 DOMAIN-SUFFIX,tgdaily.co.kr

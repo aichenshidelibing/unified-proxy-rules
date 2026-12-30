@@ -1,6 +1,6 @@
 # NAME: ai
 # FORMAT: mihomo-domain-yaml
-# RULES: 255
+# RULES: 256
 payload:
   - '+.agentclientprotocol.com'
   - '+.ai.dev'
@@ -97,6 +97,7 @@ payload:
   - '+.gemma.ai'
   - '+.generativeai.google'
   - '+.githubcopilot.com'
+  - '+.google.ai'
   - '+.grazie.ai'
   - '+.grazie.aws.intellij.net'
   - '+.grok.com'

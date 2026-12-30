@@ -1,6 +1,6 @@
 # NAME: ai
 # FORMAT: mihomo-domain-text
-# RULES: 255
+# RULES: 256
 +.agentclientprotocol.com
 +.ai.dev
 +.ai.google.dev
@@ -96,6 +96,7 @@
 +.gemma.ai
 +.generativeai.google
 +.githubcopilot.com
++.google.ai
 +.grazie.ai
 +.grazie.aws.intellij.net
 +.grok.com

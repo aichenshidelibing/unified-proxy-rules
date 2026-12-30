@@ -1,6 +1,6 @@
 # NAME: dev
 # FORMAT: mihomo-domain-text
-# RULES: 687
+# RULES: 688
 +.01.org
 +.accountkit.com
 +.acpica.com
@@ -35,6 +35,7 @@
 +.askubuntu.com
 +.atom.io
 +.atscaleconference.com
++.azurecr.cn
 +.azurecr.io
 +.badgen.net
 +.bintray.com

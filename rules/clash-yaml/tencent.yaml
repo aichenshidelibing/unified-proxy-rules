@@ -1,6 +1,6 @@
 # NAME: tencent
 # FORMAT: mihomo-domain-yaml
-# RULES: 558
+# RULES: 560
 payload:
   - '+.17roco.com'
   - '+.97ting.com'
@@ -432,6 +432,7 @@ payload:
   - '+.tencentcloudapi.com'
   - '+.tencentcloudclub.com'
   - '+.tencentcloudcr.com'
+  - '+.tencentcloudmaas.com'
   - '+.tencentcloudmarket.com'
   - '+.tencentcloudns.com'
   - '+.tencentcloudsec.com'
@@ -451,6 +452,7 @@ payload:
   - '+.tencentgames.com'
   - '+.tencentid.com'
   - '+.tencentidentity.com'
+  - '+.tencentmaas.com'
   - '+.tencentmiying.com'
   - '+.tencentmusic.com'
   - '+.tencentproxy.com'

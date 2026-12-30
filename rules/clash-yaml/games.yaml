@@ -1,6 +1,6 @@
 # NAME: games
 # FORMAT: mihomo-domain-yaml
-# RULES: 913
+# RULES: 914
 payload:
   - '+.100classicbooks.com'
   - '+.2k.com'
@@ -639,6 +639,7 @@ payload:
   - '+.starcraft2.com'
   - '+.starfox.com'
   - '+.stargazer-games.com'
+  - '+.starrails.com'
   - '+.starwarsbattlefront.com'
   - '+.starwarsbattlefront2.com'
   - '+.starwarsfallenorder.com'

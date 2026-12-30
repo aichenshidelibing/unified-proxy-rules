@@ -1,6 +1,6 @@
 # NAME: media
 # FORMAT: v2ray-geosite-txt
-# RULES: 1232
+# RULES: 1234
 112263.com
 12diasdepresentesdeitunes.com
 12diasderegalosdeitunes.cl
@@ -790,6 +790,8 @@ starwarsgalacticstarcruiser.com
 starwarskids.com
 streamingdisney.net
 subscene.com
+suno.ai
+suno.com
 syosetu.com
 teinon.net
 tgdaily.co.kr

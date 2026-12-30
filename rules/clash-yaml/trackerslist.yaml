@@ -1,6 +1,6 @@
 # NAME: trackerslist
 # FORMAT: mihomo-domain-yaml
-# RULES: 116
+# RULES: 120
 payload:
   - '004430.xyz'
   - '1.tracker.eu.org'
@@ -16,6 +16,7 @@ payload:
   - 'evan.im'
   - 'exodus.desync.com'
   - 'explodie.org'
+  - 'hidden.torrentonline.cc'
   - 'ht.therarbg.to'
   - 'ipv4announce.sktorrent.eu'
   - 'kolankoalastree.newtrackon.co.nz'
@@ -46,6 +47,7 @@ payload:
   - 't2.itrus.su'
   - 'torrentsmd.com'
   - 'tr.abiir.top'
+  - 'tr.abir.ga'
   - 'tr.btube3.com'
   - 'tr.highstar.shop'
   - 'tr.nyacat.pw'
@@ -54,6 +56,7 @@ payload:
   - 'track3r.site'
   - 'tracker-udp.gbitt.info'
   - 'tracker.23794.top'
+  - 'tracker.2550505.my'
   - 'tracker.7471.top'
   - 'tracker.aburaya.live'
   - 'tracker.augrains.com'
@@ -76,6 +79,7 @@ payload:
   - 'tracker.gmi.gd'
   - 'tracker.ilibr.org'
   - 'tracker.internetwarriors.net'
+  - 'tracker.iperson.xyz'
   - 'tracker.ixuexi.click'
   - 'tracker.jdx3.org'
   - 'tracker.kagami.blog'

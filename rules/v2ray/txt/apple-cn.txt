@@ -1,6 +1,6 @@
 # NAME: apple-cn
 # FORMAT: v2ray-geosite-txt
-# RULES: 249
+# RULES: 250
 a1.mzstatic.com
 a2.mzstatic.com
 a3.mzstatic.com
@@ -233,6 +233,7 @@ full:cl2-cdn.origin-apple.com.akadns.net
 full:communities.apple.com
 full:configuration.ls.apple.com
 full:crl-lb.apple.com.akadns.net
+full:device-config.pcms.apple.com
 full:discussionschinese.apple.com
 full:fides-pol.apple.com
 full:gspe12-cn-ssl.ls.apple.com

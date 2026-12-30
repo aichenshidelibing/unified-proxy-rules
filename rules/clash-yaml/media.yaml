@@ -1,6 +1,6 @@
 # NAME: media
 # FORMAT: mihomo-domain-yaml
-# RULES: 1232
+# RULES: 1234
 payload:
   - '+.112263.com'
   - '+.12diasdepresentesdeitunes.com'
@@ -791,6 +791,8 @@ payload:
   - '+.starwarskids.com'
   - '+.streamingdisney.net'
   - '+.subscene.com'
+  - '+.suno.ai'
+  - '+.suno.com'
   - '+.syosetu.com'
   - '+.teinon.net'
   - '+.tgdaily.co.kr'

@@ -1,6 +1,6 @@
 # NAME: bytedance
 # FORMAT: v2ray-geosite-txt
-# RULES: 924
+# RULES: 925
 365yg.com
 99uri.cn
 99uri.com
@@ -273,6 +273,7 @@ dongchedi.com
 dongchediapp.com
 doubao-dev.com
 doubao.com
+doubao.link
 doubaoapps.com
 doubaocdn.com
 doubo03.com

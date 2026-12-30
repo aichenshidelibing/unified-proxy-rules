@@ -1,6 +1,6 @@
 # NAME: alibaba
 # FORMAT: mihomo-domain-yaml
-# RULES: 377
+# RULES: 379
 payload:
   - '+.11222.cn'
   - '+.1688.com'
@@ -140,6 +140,7 @@ payload:
   - '+.cheng.xin'
   - '+.cloudeagle.cn'
   - '+.cn-beijing.aliyuncs.com'
+  - '+.cn-beijing.maas.aliyuncs.com'
   - '+.cn-chengdu.aliyuncs.com'
   - '+.cn-guangzhou.aliyuncs.com'
   - '+.cn-hangzhou.aliyuncs.com'
@@ -149,6 +150,7 @@ payload:
   - '+.cueme.cn'
   - '+.damai.cn'
   - '+.danniao.com'
+  - '+.dashscope.aliyuncs.com'
   - '+.dayu.com'
   - '+.ddurl.to'
   - '+.dfkhgj.com'

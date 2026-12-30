@@ -1,6 +1,6 @@
 # NAME: crypto
 # FORMAT: mihomo-domain-text
-# RULES: 248
+# RULES: 249
 +.1inch.io
 +.aave.com
 +.asproex.com
@@ -171,6 +171,7 @@
 +.mexc.com
 +.mexcsensors.com
 +.mytokenapi.com
++.nano.org
 +.nexo.com
 +.nexo.io
 +.nftstatic.com

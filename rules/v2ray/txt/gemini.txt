@@ -1,6 +1,6 @@
 # NAME: gemini
 # FORMAT: v2ray-geosite-txt
-# RULES: 63
+# RULES: 64
 ai.dev
 ai.google.dev
 ai.studio
@@ -19,6 +19,7 @@ gemini.google.com
 gemini.gstatic.com
 gemma.ai
 generativeai.google
+google.ai
 jules.google
 jules.google.com
 labs.google

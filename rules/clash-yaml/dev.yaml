@@ -1,6 +1,6 @@
 # NAME: dev
 # FORMAT: mihomo-domain-yaml
-# RULES: 687
+# RULES: 688
 payload:
   - '+.01.org'
   - '+.accountkit.com'
@@ -36,6 +36,7 @@ payload:
   - '+.askubuntu.com'
   - '+.atom.io'
   - '+.atscaleconference.com'
+  - '+.azurecr.cn'
   - '+.azurecr.io'
   - '+.badgen.net'
   - '+.bintray.com'

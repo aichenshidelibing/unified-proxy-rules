@@ -1,6 +1,6 @@
 # NAME: google
 # FORMAT: mihomo-domain-yaml
-# RULES: 866
+# RULES: 867
 payload:
   - '+.0emm.com'
   - '+.1e100.net'
@@ -249,6 +249,7 @@ payload:
   - '+.google-syndication.com'
   - '+.google.ad'
   - '+.google.ae'
+  - '+.google.ai'
   - '+.google.al'
   - '+.google.am'
   - '+.google.as'
