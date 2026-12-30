@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 15:54:27 UTC",
+  "updated_at": "2026-12-30 21:47:51 UTC",
   "conflict_priority": [
     "reject",
     "proxy",
@@ -25,12 +25,12 @@
     "categories": 113,
     "active_categories": 113,
     "sources_failed": 0,
-    "raw_entries": 1375445,
+    "raw_entries": 1375439,
     "exact_duplicates_removed": 817234,
     "subdomain_collapsed": 7878,
-    "cidr_collapsed": 3573,
+    "cidr_collapsed": 3574,
     "conflict_removed": 4863,
-    "final_entries": 541696,
+    "final_entries": 541689,
     "reduction_percent": 60.62
   },
   "categories": [
@@ -751,20 +751,20 @@
       "name": "encrypted-dns",
       "sources_loaded": 1,
       "sources_failed": 0,
-      "raw_entries": 5930,
+      "raw_entries": 5924,
       "invalid_entries": 0,
-      "after_exact_dedup": 5930,
+      "after_exact_dedup": 5924,
       "subdomain_collapsed": 0,
-      "cidr_collapsed": 87,
+      "cidr_collapsed": 88,
       "conflict_removed": 0,
-      "final_total": 5843,
+      "final_total": 5836,
       "breakdown": {
-        "domain_suffix": 3551,
+        "domain_suffix": 3547,
         "domain_full": 14,
         "domain_wildcard": 0,
         "domain_keyword": 0,
         "domain_regex": 0,
-        "ip_cidr": 2039,
+        "ip_cidr": 2036,
         "ip_cidr6": 239,
         "process_name": 0,
         "other_classical": 0
@@ -2635,9 +2635,9 @@
     }
   ],
   "unique_totals": {
-    "total_unique": 410427,
-    "domains": 390344,
-    "ips": 19976,
+    "total_unique": 410420,
+    "domains": 390340,
+    "ips": 19973,
     "process_and_other": 107
   }
 }
