@@ -3116,6 +3116,124 @@
         "iqiyi",
         "youku"
       ]
+    },
+    "ehentai": {
+      "description": "E-Hentai / ExHentai / H@H 独立域名集",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: ehentai.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/ehentai.list",
+          "format": "mihomo_text"
+        },
+        {
+          "name": "blackmatrix7/ios_rule_script: EHGallery.list",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/EHGallery/EHGallery.list",
+          "format": "classical"
+        },
+        {
+          "name": "aichenshidelibing/clash: EhGallery.list",
+          "url": "https://raw.githubusercontent.com/aichenshidelibing/clash/main/EhGallery.list",
+          "format": "classical"
+        }
+      ]
+    },
+    "nsfw": {
+      "description": "18+ / NSFW 全量整合包（聚合 E-Hentai / PlayHorny / MetaCubeX category-porn / 18Comic / PicACG / Kemono / Coomer / MissAV / Jable / JavDB / JavBus / Pornhub / XVideos / XNXX 等）",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: category-porn.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-porn.list",
+          "format": "mihomo_text"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: 18comic.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/18comic.list",
+          "format": "mihomo_text"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: picacg.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/picacg.list",
+          "format": "mihomo_text"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: kemono.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/kemono.list",
+          "format": "mihomo_text"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: coomer.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/coomer.list",
+          "format": "mihomo_text"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: dmm-porn.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/dmm-porn.list",
+          "format": "mihomo_text"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: jable.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/jable.list",
+          "format": "mihomo_text"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: javbus.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/javbus.list",
+          "format": "mihomo_text"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: javdb.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/javdb.list",
+          "format": "mihomo_text"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: missav.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/missav.list",
+          "format": "mihomo_text"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: netflav.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/netflav.list",
+          "format": "mihomo_text"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: sehuatang.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/sehuatang.list",
+          "format": "mihomo_text"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: pornhub.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/pornhub.list",
+          "format": "mihomo_text"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: xvideos.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/xvideos.list",
+          "format": "mihomo_text"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: xnxx.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/xnxx.list",
+          "format": "mihomo_text"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: youporn.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youporn.list",
+          "format": "mihomo_text"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: theporndude.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/theporndude.list",
+          "format": "mihomo_text"
+        },
+        {
+          "name": "custom/categories/nsfw.list",
+          "path": "custom/categories/nsfw.list",
+          "format": "classical"
+        }
+      ],
+      "include_categories": [
+        "ehentai"
+      ]
     }
   }
 }

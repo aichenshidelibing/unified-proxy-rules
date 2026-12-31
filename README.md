@@ -22,7 +22,7 @@
 
 ## ⭐ 核心大类整合包（推荐优先使用，发布页默认置顶）
 
-在 [GitHub Releases (`latest`)](https://github.com/aichenshidelibing/unified-proxy-rules/releases/tag/latest) 发布页中，以下 **10 个大类整合包**均带有 `00-` ~ `09-` 前缀**默认置顶显示在最上方**（内容与 `rules/clash/<分类名>.list` 完全一致），可直接一键订阅：
+在 [GitHub Releases (`latest`)](https://github.com/aichenshidelibing/unified-proxy-rules/releases/tag/latest) 发布页中，以下 **11 个大类整合包**均带有 `00-` ~ `10-` 前缀**默认置顶显示在最上方**（内容与 `rules/clash/<分类名>.list` 完全一致），可直接一键订阅：
 
 | 发布页置顶文件 | 标准路径 (`rules/clash/`) | 建议策略 | 整合内容说明 |
 | :--- | :--- | :--- | :--- |
@@ -36,10 +36,11 @@
 | **`07-games.list`** | `games.list` | `PROXY` 代理 | **海外游戏平台整合包**：聚合 Steam、Epic、EA、Ubisoft、Blizzard、Riot、PlayStation、Xbox、Nintendo、HoYoverse |
 | **`08-model-markets.list`** | `model-markets.list` | `PROXY` 代理 | **AI 模型市场整合包**：聚合 HuggingFace、Civitai、Kaggle、Ollama、Replicate、OpenRouter、Together、Fireworks、Fal.ai、LM Arena、ModelScope 等 |
 | **`09-skill-markets.list`** | `skill-markets.list` | `PROXY` 代理 | **Skill / Agent / MCP 市场整合包**：聚合 SkillsMP、ClawHub、Smithery、MCP.so、Glama、PulseMCP、Composio、LobeHub、Coze、Dify、n8n、LangSmith 等 |
+| **`10-nsfw.list`** | `nsfw.list` | 代理 / 按需分流 | **18+ / NSFW 全量整合包**：聚合 E-Hentai/ExHentai (`ehentai`)、PlayHorny (`playhorny.com`)、MetaCubeX `category-porn` 全量、18Comic、PicACG、Hanime、nHentai、Kemono/Coomer、MissAV/Jable/JavDB/JavBus、OnlyFans 等 |
 
 ---
 
-## 细粒度规则分类总览（237 个独立 APP 与组合总表，统一 `.list` 后缀）
+## 细粒度规则分类总览（239 个独立 APP 与组合总表，统一 `.list` 后缀）
 
 > 所有分类在 `rules/clash/<分类名>.list` 下**统一使用 `.list` 后缀**。每个大类既提供**各 APP 独立 `.list`**，也提供自动去重合并后的**大类组合总表**。
 
@@ -52,6 +53,7 @@
 | **CDN / Cloudflare / 人机验证（Captcha）** | **`cdn-captcha.list`** | `cloudflare`（CF 独立）、`cloudflareip`、`cdn`（Akamai / Fastly / CloudFront / BunnyCDN / jsDelivr / unpkg / Gcore / CDN77 等独立）、`captcha`（Turnstile / reCAPTCHA / hCaptcha / Arkose / GeeTest / DataDome / PerimeterX 等独立） |
 | **AI 平台细分** | **`ai.list`** | `openai`、`claude`、`gemini`、`copilot`、`perplexity`、`xai`、`cursor`、`windsurf`、`poe`、`deepseek`、`groq`、`elevenlabs`、`suno`、`manus`、`meta-ai`、`midjourney`、`civitai`、`openrouter`、`mistral`、`cohere`、`runway`、`characterai`、`dify`、`ollama`、`replicate`、`huggingface` |
 | **影音流媒与二次元** | **`media.list`** | `youtube`、`youtubemusic`、`netflix`、`netflixip`、`disney`、`appletv`、`applemusic`、`primevideo`、`max`、`hulu`、`twitch`、`spotify`、`tiktok`、`biliintl`、`bahamut`、`niconico`、`pixiv`、`paramount`、`peacock`、`crunchyroll`、`vimeo`、`soundcloud`、`deezer`、`tidal`、`pandora`、`emby`、`plex`、`dazn`、`abema`、`bbc`、`tvb`、`viu`、`kkbox`、`kktv`、`hamivideo`、`litv`、`kick`、`rumble`、`mubi`、`dailymotion`（国内：`bilibili`、`iptv-cn`） |
+| **18+ / NSFW 分类** | **`nsfw.list`** | `nsfw`（含 `playhorny.com` + MetaCubeX `category-porn` 全量 + ACG/成人影音）、`ehentai`（E-Hentai / ExHentai 独立） |
 | **社交媒体与即时通讯** | **`social.list`** | `telegram`、`telegramip`、`twitter`、`twitterip`、`discord`、`reddit`、`facebook`、`facebookip`、`instagram`、`threads`、`whatsapp`、`line`、`slack`、`zoom`、`snapchat`、`pinterest`、`linkedin`、`tumblr`、`bluesky`、`mastodon`、`signal`、`viber`、`kakao`、`clubhouse`、`quora`、`medium`、`substack`、`patreon`、`messenger`、`teams` |
 | **科技巨头通用服务** | — | `google`、`google-cn`、`googlefcm`、`googleip`、`apple`、`apple-cn`、`icloud`、`microsoft`、`microsoft-cn`、`onedrive`、`amazon`、`paypal`、`adobe` |
 | **游戏平台与下载 CDN** | **`games.list`** | `games-cn`、`steam`、`steam-cn`、`steam-cdn`、`game-download-cdn`、`epic`、`ea`、`ubisoft`、`blizzard`、`riot`、`playstation`、`xbox`、`nintendo`、`hoyoverse` |

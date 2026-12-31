@@ -551,6 +551,7 @@ def write_build_reports(
         ("07-games.list", "games", "海外游戏平台整合包", "代理 (PROXY)", "聚合 Steam、Epic、EA、Ubisoft、Blizzard、Riot、PlayStation、Xbox、Nintendo、HoYoverse 等海外游戏平台与联机域名"),
         ("08-model-markets.list", "model-markets", "AI 模型市场整合包", "代理 (PROXY)", "聚合 HuggingFace、Civitai、Kaggle、Ollama、Replicate、OpenRouter、Together、Fireworks、Fal.ai、LM Arena、ModelScope、RunPod 等模型权重与推理市场"),
         ("09-skill-markets.list", "skill-markets", "Skill / Agent / MCP 市场整合包", "代理 (PROXY)", "聚合 SkillsMP、ClawHub、Smithery、MCP.so、Glama、PulseMCP、Composio、LobeHub、Coze、Dify、n8n、LangSmith、Firecrawl 等 Skill 与 MCP 工具市场"),
+        ("10-nsfw.list", "nsfw", "18+ / NSFW 全量整合包", "代理 / 按需分流", "聚合 E-Hentai/ExHentai (`ehentai`)、PlayHorny (`playhorny.com`)、MetaCubeX `category-porn` 全量、18Comic、PicACG、Hanime、nHentai、Kemono/Coomer、MissAV/Jable/JavDB/JavBus、OnlyFans、Pornhub/XVideos/XNXX 等 18+ 站点"),
     ]
     base_dl = "https://github.com/aichenshidelibing/unified-proxy-rules/releases/download/latest"
     base_raw = "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/clash"
@@ -566,7 +567,7 @@ def write_build_reports(
         "",
         "## ⭐ 核心大类整合包（已置顶于下方 Assets 列表最顶部）",
         "",
-        "下方 Assets 列表中以 **`00-` ~ `09-`** 开头的 10 个文件为**默认置顶的大类整合包**（与其不带数字前缀的同名 `.list` 内容完全一致，方便在发布页第一时间直接下载或复制链接）：",
+        "下方 Assets 列表中以 **`00-` ~ `10-`** 开头的 11 个文件为**默认置顶的大类整合包**（与其不带数字前缀的同名 `.list` 内容完全一致，方便在发布页第一时间直接下载或复制链接）：",
         "",
         "| 置顶文件名 | 分类名称 | 规则条数 | 建议策略 | 整合内容说明 | 直链 |",
         "| :--- | :--- | ---: | :--- | :--- | :--- |",

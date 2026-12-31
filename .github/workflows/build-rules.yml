@@ -128,7 +128,7 @@ jobs:
           cp dist/stats.json /tmp/release-assets/stats.json
           cp dist/surge/*.list /tmp/release-assets/
 
-          # Pin core composite bundles at the very top of GitHub Release Assets (00- ~ 09- sort first)
+          # Pin core composite bundles at the very top of GitHub Release Assets (00- ~ 10- sort first)
           cp dist/surge/china-all.list /tmp/release-assets/00-china-all.list
           cp dist/surge/tech.list /tmp/release-assets/01-tech.list
           cp dist/surge/ai.list /tmp/release-assets/02-ai.list
@@ -139,6 +139,7 @@ jobs:
           cp dist/surge/games.list /tmp/release-assets/07-games.list
           cp dist/surge/model-markets.list /tmp/release-assets/08-model-markets.list
           cp dist/surge/skill-markets.list /tmp/release-assets/09-skill-markets.list
+          cp dist/surge/nsfw.list /tmp/release-assets/10-nsfw.list
 
           # Hard guard: ensure zero archives and zero .mrs/.srs/.dat files are uploaded
           if find /tmp/release-assets -type f \( -name '*.tar.gz' -o -name '*.tgz' -o -name '*.zip' -o -name '*.gz' -o -name '*.7z' -o -name '*.mrs' -o -name '*.srs' -o -name '*.dat' \) | grep -q .; then
