@@ -112228,9 +112228,9 @@ DOMAIN-KEYWORD,synology
 DOMAIN-KEYWORD,taobao
 DOMAIN-KEYWORD,torrent
 DOMAIN-KEYWORD,weibo
-DOMAIN-REGEX,.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)$:@cn
-DOMAIN-REGEX,.+\.awsdns-cn-[0-9][a-e0-9]\.cn$:@cn
-DOMAIN-REGEX,^.+-mihayo\.akamaized\.net$:@cn
+DOMAIN-REGEX,.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)$
+DOMAIN-REGEX,.+\.awsdns-cn-[0-9][a-e0-9]\.cn$
+DOMAIN-REGEX,^.+-mihayo\.akamaized\.net$
 IP-CIDR,5.5.5.5/32,no-resolve
 IP-CIDR,5.161.218.233/32,no-resolve
 IP-CIDR,45.121.184.0/24,no-resolve
