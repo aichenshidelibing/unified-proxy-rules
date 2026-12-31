@@ -501,11 +501,20 @@ def write_build_reports(
             "",
             f"- **通用古典 `.list` (`rules/clash/`)**: `{exported_files['clash_list']}` 个文件（与有效分类数严格 1:1 一致）",
             f"- **Mihomo 精简 `.list` (`rules/clash-domain/`)**: `{exported_files['clash_domain_list']}` 个文件（混合分类自动拆出 `*_ip.list`，不含纯进程 `applications`）",
-            f"- **Clash YAML (`rules/clash-yaml/`)**: `{exported_files['clash_yaml']}` 个文件（混合分类含主文件 + `_domain.yaml` + `_ip.yaml`）",
-            f"- **sing-box JSON (`rules/sing-box/`)**: `{exported_files['singbox_json']}` 个文件",
-            f"- **V2Ray 纯文本**: `txt/` `{exported_files['v2ray_txt']}` 个 + `ip/` `{exported_files['v2ray_ip']}` 个",
+        ]
+    )
+    if exported_files["clash_yaml"] or exported_files["singbox_json"] or exported_files["v2ray_txt"]:
+        md_lines.extend(
+            [
+                f"- **Clash YAML (`rules/clash-yaml/`)**: `{exported_files['clash_yaml']}` 个文件（混合分类含主文件 + `_domain.yaml` + `_ip.yaml`）",
+                f"- **sing-box JSON (`rules/sing-box/`)**: `{exported_files['singbox_json']}` 个文件",
+                f"- **V2Ray 纯文本**: `txt/` `{exported_files['v2ray_txt']}` 个 + `ip/` `{exported_files['v2ray_ip']}` 个",
+            ]
+        )
+    md_lines.extend(
+        [
             "",
-            "## 二进制编译状态",
+            "## 构建模式与状态",
             "",
         ]
     )

@@ -301,7 +301,10 @@ def _parse_classical_directive(line: str, rs: RuleSet) -> bool:
     elif rule_type in ("DOMAIN-KEYWORD", "HOST-KEYWORD"):
         rs.domain_keyword.add(value.lower())
     elif rule_type == "DOMAIN-REGEX":
-        rx = _V2RAY_ATTR_RE.sub("", value).strip()
+        # Preserve commas inside regex quantifiers like `{0,2}`
+        raw_rx = line.split(",", 1)[1].strip().strip("'\"")
+        raw_rx = re.sub(r",\s*(?:DIRECT|PROXY|REJECT|no-resolve)\s*$", "", raw_rx, flags=re.IGNORECASE)
+        rx = _V2RAY_ATTR_RE.sub("", raw_rx).strip()
         try:
             if rx:
                 re.compile(rx)

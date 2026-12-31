@@ -499,6 +499,44 @@ class TestProtobufAndExports(unittest.TestCase):
             self.assertNotIn("gemini.google.com", ai_text)
             self.assertNotIn("aistudio.google.com", ai_text)
 
+            # Verify run_verify rejects leaked V2Ray tags in DOMAIN-REGEX
+            (out_dir / "surge" / "ai.list").write_text(
+                "# NAME: ai\n# FORMAT: surge-classical-list\n# RULES: 1\nDOMAIN-REGEX,^bad\\.cn$:@cn\n",
+                encoding="utf-8",
+            )
+            self.assertEqual(cli_main(["verify", "--output", str(out_dir), "--list-only"]), 1)
+
+    def test_exclude_categories_handles_ip_subnets(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "config").mkdir()
+            (root / "custom" / "categories").mkdir(parents=True)
+            (root / "custom" / "categories" / "tg.list").write_text("IP-CIDR,91.108.4.0/22\n", encoding="utf-8")
+            (root / "custom" / "categories" / "social.list").write_text(
+                "DOMAIN-SUFFIX,x.com\nIP-CIDR,91.108.4.0/24\n",
+                encoding="utf-8",
+            )
+            (root / "config" / "sources.json").write_text(
+                json.dumps(
+                    {
+                        "conflict_resolution": {"priority": ["reject", "proxy", "direct"], "mode": "subdomain"},
+                        "categories": {
+                            "tg": {"description": "TG", "sources": []},
+                            "social": {"description": "Social", "sources": [], "exclude_categories": ["tg"]},
+                        },
+                    }
+                ),
+                encoding="utf-8",
+            )
+            out_dir = root / "dist"
+            self.assertEqual(
+                cli_main(["build", "--repo-root", str(root), "--output", str(out_dir), "--local-only", "--list-only"]),
+                0,
+            )
+            social_text = (out_dir / "surge" / "social.list").read_text(encoding="utf-8")
+            self.assertIn("DOMAIN-SUFFIX,x.com", social_text)
+            self.assertNotIn("91.108.4.0/24", social_text)
+
 
 if __name__ == "__main__":
     unittest.main()

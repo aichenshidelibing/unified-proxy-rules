@@ -95,7 +95,6 @@ unified-proxy-rules/
 完整客户端配置模板见 [`examples/`](examples/)：
 - Clash / Mihomo / OpenClash（`.list`）：[`examples/mihomo-rule-providers.yaml`](examples/mihomo-rule-providers.yaml)
 - Surge / Loon / Shadowrocket / Quantumult X（`.list`）：[`examples/surge-qx-snippet.conf`](examples/surge-qx-snippet.conf)
-- sing-box（`.srs` / `.json`）：[`examples/sing-box-route.json`](examples/sing-box-route.json)
 
 ---
 

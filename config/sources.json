@@ -13,6 +13,10 @@
       "cn-lite": [
         "reject",
         "proxy"
+      ],
+      "china-media": [
+        "reject",
+        "proxy"
       ]
     },
     "mode": "subdomain",

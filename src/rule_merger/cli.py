@@ -3,7 +3,9 @@
 from __future__ import annotations
 
 import argparse
+import ipaddress
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -16,7 +18,7 @@ from .compiler import (
 from .exporters import export_all_formats, write_build_reports
 from .fetcher import SourceSpec, fetch_all, load_private_sources
 from .models import CategoryStats, RuleSet
-from .optimizer import optimize_ruleset, resolve_conflicts
+from .optimizer import _subtract_higher_priority, optimize_ruleset, resolve_conflicts
 from .parser import parse_content
 from .protobuf_dat import decode_geoip_dat, decode_geosite_dat
 
@@ -94,25 +96,21 @@ def _expand_selected_categories(
     return expanded
 
 
-def _domain_covered_by_suffixes(domain: str, suffixes: set[str]) -> bool:
-    if domain in suffixes:
-        return True
-    parts = domain.split(".")
-    for i in range(1, len(parts) - 1):
-        if ".".join(parts[i:]) in suffixes:
-            return True
-    return False
-
-
 def _apply_exclude_categories(
     categories_cfg: dict,
     rulesets: dict[str, RuleSet],
     stats_map: dict[str, CategoryStats],
     selected_cats: set[str] | None,
+    only_composite: bool | None = None,
 ) -> None:
-    """Remove any rules matching `exclude_categories` (exact or subdomain) from target categories."""
+    """Remove any rules matching `exclude_categories` (exact, subdomain, or IP subnet) from target categories."""
     for cat_name, cat_def in categories_cfg.items():
         if selected_cats is not None and cat_name not in selected_cats:
+            continue
+        is_composite = bool(cat_def.get("include_categories"))
+        if only_composite is True and not is_composite:
+            continue
+        if only_composite is False and is_composite:
             continue
         excludes = list(cat_def.get("exclude_categories", []))
         if not excludes or cat_name not in rulesets:
@@ -122,8 +120,8 @@ def _apply_exclude_categories(
         excl_full: set[str] = set()
         excl_kw: set[str] = set()
         excl_rx: set[str] = set()
-        excl_v4: set[str] = set()
-        excl_v6: set[str] = set()
+        excl_v4: list[ipaddress.IPv4Network] = []
+        excl_v6: list[ipaddress.IPv6Network] = []
         for ex_name in excludes:
             ex_rs = rulesets.get(ex_name)
             if not ex_rs:
@@ -132,22 +130,17 @@ def _apply_exclude_categories(
             excl_full.update(ex_rs.domain_full)
             excl_kw.update(ex_rs.domain_keyword)
             excl_rx.update(ex_rs.domain_regex)
-            excl_v4.update(ex_rs.ip_cidr)
-            excl_v6.update(ex_rs.ip_cidr6)
+            excl_v4.extend(ipaddress.IPv4Network(c, strict=False) for c in ex_rs.ip_cidr)
+            excl_v6.extend(ipaddress.IPv6Network(c, strict=False) for c in ex_rs.ip_cidr6)
 
-        removed = 0
-        if excl_suffix or excl_full:
-            before = len(rs.domain_suffix)
-            rs.domain_suffix = {d for d in rs.domain_suffix if not _domain_covered_by_suffixes(d, excl_suffix)}
-            removed += before - len(rs.domain_suffix)
-
-            before = len(rs.domain_full)
-            rs.domain_full = {
-                d for d in rs.domain_full
-                if d not in excl_full and not _domain_covered_by_suffixes(d, excl_suffix)
-            }
-            removed += before - len(rs.domain_full)
-
+        removed = _subtract_higher_priority(
+            rs,
+            excl_suffix,
+            excl_full,
+            excl_v4,
+            excl_v6,
+            mode="subdomain",
+        )
         if excl_kw:
             before = len(rs.domain_keyword)
             rs.domain_keyword -= excl_kw
@@ -156,14 +149,6 @@ def _apply_exclude_categories(
             before = len(rs.domain_regex)
             rs.domain_regex -= excl_rx
             removed += before - len(rs.domain_regex)
-        if excl_v4:
-            before = len(rs.ip_cidr)
-            rs.ip_cidr -= excl_v4
-            removed += before - len(rs.ip_cidr)
-        if excl_v6:
-            before = len(rs.ip_cidr6)
-            rs.ip_cidr6 -= excl_v6
-            removed += before - len(rs.ip_cidr6)
 
         if removed > 0 and cat_name in stats_map:
             stats_map[cat_name].conflict_removed += removed
@@ -384,6 +369,9 @@ def run_build(args: argparse.Namespace) -> int:
             rs.ip_cidr, _ = collapse_cidrs(rs.ip_cidr, 4)
             rs.ip_cidr6, _ = collapse_cidrs(rs.ip_cidr6, 6)
 
+    # Apply base-category exclusions BEFORE composite merging so composites inherit clean members
+    _apply_exclude_categories(categories_cfg, rulesets, stats_map, selected_cats, only_composite=False)
+
     # Resolve composite categories (`include_categories`) AFTER conflict resolution
     # so composites inherit already-cleaned `direct`/`cn` while preserving explicit members (e.g. `antivirus`)
     composite_cats = [
@@ -395,8 +383,8 @@ def run_build(args: argparse.Namespace) -> int:
         if cat in rulesets:
             optimize_ruleset(rulesets[cat], stats_map[cat])
 
-    # Apply explicit category exclusions (`exclude_categories`, e.g. removing Google/Gemini from `ai`, TG from `social`)
-    _apply_exclude_categories(categories_cfg, rulesets, stats_map, selected_cats)
+    # Apply composite-category exclusions (e.g. removing Google/Gemini from `ai`, TG from `social`)
+    _apply_exclude_categories(categories_cfg, rulesets, stats_map, selected_cats, only_composite=True)
 
     # Snapshot final counts for all categories
     for cat, rs in rulesets.items():
@@ -505,6 +493,27 @@ def run_verify(args: argparse.Namespace) -> int:
                     f"Count mismatch for `{cname}`: stats={final_total}, "
                     f"header={header_count}, actual_lines={len(rule_lines)}"
                 )
+            for rline in rule_lines:
+                if "," not in rline:
+                    errors.append(f"Malformed rule in `{cname}.list`: {rline}")
+                    break
+                rtype, rest = rline.split(",", 1)
+                rval = rest if rtype == "DOMAIN-REGEX" else rest.split(",", 1)[0]
+                if not rval.strip():
+                    errors.append(f"Malformed rule in `{cname}.list`: {rline}")
+                    break
+                if rtype in ("USER-AGENT", "URL-REGEX"):
+                    errors.append(f"Unsupported Clash directive in `{cname}.list`: {rline}")
+                    break
+                if rtype == "DOMAIN-REGEX":
+                    if ":@" in rval or " @" in rval:
+                        errors.append(f"V2Ray tag leaked into regex in `{cname}.list`: {rline}")
+                        break
+                    try:
+                        re.compile(rval)
+                    except re.error as exc:
+                        errors.append(f"Invalid DOMAIN-REGEX in `{cname}.list`: {rval} ({exc})")
+                        break
 
     # Verify all sing-box JSON files are valid JSON
     sb_dir = out_dir / "sing-box" / "json"
