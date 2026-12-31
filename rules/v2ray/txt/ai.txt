@@ -1,6 +1,6 @@
 # NAME: ai
 # FORMAT: v2ray-geosite-txt
-# RULES: 256
+# RULES: 257
 agentclientprotocol.com
 ai.dev
 ai.google.dev
@@ -198,6 +198,7 @@ v0.dev
 vibes.ai
 windsurf.build
 windsurf.com
+workbuddy.ai
 x.ai
 youmind.ai
 youmind.com

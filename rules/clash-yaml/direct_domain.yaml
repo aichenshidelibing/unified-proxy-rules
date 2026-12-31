@@ -1,6 +1,6 @@
 # NAME: direct_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 107347
+# RULES: 107346
 payload:
   - '+.0.zone'
   - '+.00.net'
@@ -92413,7 +92413,6 @@ payload:
   - '+.wordscheck.com'
   - '+.wordstorming.com'
   - '+.wordsunny.com'
-  - '+.workbuddy.ai'
   - '+.workbuddy.host'
   - '+.workbuddy.link'
   - '+.workec.com'

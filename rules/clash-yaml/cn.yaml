@@ -1,6 +1,6 @@
 # NAME: cn
 # FORMAT: mihomo-domain-yaml
-# RULES: 106890
+# RULES: 106889
 payload:
   - '+.0.zone'
   - '+.00.net'
@@ -92124,7 +92124,6 @@ payload:
   - '+.wordscheck.com'
   - '+.wordstorming.com'
   - '+.wordsunny.com'
-  - '+.workbuddy.ai'
   - '+.workbuddy.host'
   - '+.workbuddy.link'
   - '+.workec.com'

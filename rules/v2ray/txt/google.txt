@@ -1,6 +1,6 @@
 # NAME: google
 # FORMAT: v2ray-geosite-txt
-# RULES: 867
+# RULES: 869
 0emm.com
 1e100.net
 1ucrs.com
@@ -13,6 +13,7 @@ adgoogle.net
 admeld.com
 admob-cn.com
 admob.com
+adsbygoogle.com
 adsense.com
 adsensecustomsearchads.com
 adsenseformobileapps.com
@@ -471,6 +472,7 @@ googleearth.com
 googlefiber.com
 googlefiber.net
 googlefinland.com
+googlegroups.com
 googlemail.com
 googlemaps.com
 googleoptimize-cn.com

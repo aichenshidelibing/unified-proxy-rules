@@ -1,6 +1,6 @@
 # NAME: reject-lite
 # FORMAT: v2ray-geosite-txt
-# RULES: 904
+# RULES: 905
 1rx.io
 2mdn-cn.net
 2mdn.net
@@ -123,6 +123,7 @@ ads.yandex
 ads.yandex.ru
 ads.youtube.com
 adsadvisor.io
+adsbygoogle.com
 adscdn.baidu.com
 adsclick.qq.com
 adse.wsa.ximalaya.com

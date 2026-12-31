@@ -1,6 +1,6 @@
 # NAME: proxy_domain
 # FORMAT: mihomo-domain-yaml
-# RULES: 26562
+# RULES: 26568
 payload:
   - '+.000webhost.com'
   - '+.01.org'
@@ -904,6 +904,7 @@ payload:
   - '+.adpl.org.hk'
   - '+.adporn.cc'
   - '+.adpornu.xyz'
+  - '+.adsbygoogle.com'
   - '+.adskcloud.com'
   - '+.adskcloud.net'
   - '+.adskeng.net'
@@ -3901,6 +3902,7 @@ payload:
   - '+.blurams.com'
   - '+.blylq.buzz'
   - '+.blz-contentstack.com'
+  - '+.blzstatic.com'
   - '+.bm-bank.ru'
   - '+.bmdru.com'
   - '+.bmi.ir'
@@ -17032,6 +17034,7 @@ payload:
   - '+.nudelive.com'
   - '+.nudematurewomenpics.com'
   - '+.nudemilfporn.com'
+  - '+.nudeov.com'
   - '+.nudes7.com'
   - '+.nudespree.com'
   - '+.nudeteen.org'
@@ -18943,6 +18946,7 @@ payload:
   - '+.prostores.com'
   - '+.prostudiobeatscybersale.com'
   - '+.prothots.com'
+  - '+.protobuf.dev'
   - '+.proton.me'
   - '+.protondb.com'
   - '+.protonmail.ch'
@@ -20125,6 +20129,7 @@ payload:
   - '+.screenwisetrendspanel.com'
   - '+.screw-my-wife.com'
   - '+.scribd.com'
+  - '+.scriptcat.org'
   - '+.scripts-for-ucoz.ru'
   - '+.scriptspot.com'
   - '+.scrolller.com'
@@ -24854,6 +24859,7 @@ payload:
   - '+.wordpress.tv'
   - '+.work2icu.org'
   - '+.workatruna.com'
+  - '+.workbuddy.ai'
   - '+.workerempowerment.org'
   - '+.workers.dev'
   - '+.workplace.com'

@@ -1,6 +1,6 @@
 # NAME: ai
 # FORMAT: mihomo-domain-yaml
-# RULES: 256
+# RULES: 257
 payload:
   - '+.agentclientprotocol.com'
   - '+.ai.dev'
@@ -199,6 +199,7 @@ payload:
   - '+.vibes.ai'
   - '+.windsurf.build'
   - '+.windsurf.com'
+  - '+.workbuddy.ai'
   - '+.x.ai'
   - '+.youmind.ai'
   - '+.youmind.com'

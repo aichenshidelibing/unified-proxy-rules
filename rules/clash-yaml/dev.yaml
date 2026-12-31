@@ -1,6 +1,6 @@
 # NAME: dev
 # FORMAT: mihomo-domain-yaml
-# RULES: 688
+# RULES: 689
 payload:
   - '+.01.org'
   - '+.accountkit.com'
@@ -409,6 +409,7 @@ payload:
   - '+.poshtestgallery.com'
   - '+.postgresql.org'
   - '+.postman.com'
+  - '+.protobuf.dev'
   - '+.pub.dev'
   - '+.putty.org'
   - '+.pwabuilder.com'

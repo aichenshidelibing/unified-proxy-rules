@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: v2ray-geosite-txt
-# RULES: 107353
+# RULES: 107352
 0.zone
 00.net
 000.link
@@ -92412,7 +92412,6 @@ wordscan.net
 wordscheck.com
 wordstorming.com
 wordsunny.com
-workbuddy.ai
 workbuddy.host
 workbuddy.link
 workec.com

@@ -1,6 +1,6 @@
 # NAME: reject-lite
 # FORMAT: mihomo-domain-yaml
-# RULES: 904
+# RULES: 905
 payload:
   - '+.1rx.io'
   - '+.2mdn-cn.net'
@@ -124,6 +124,7 @@ payload:
   - '+.ads.yandex.ru'
   - '+.ads.youtube.com'
   - '+.adsadvisor.io'
+  - '+.adsbygoogle.com'
   - '+.adscdn.baidu.com'
   - '+.adsclick.qq.com'
   - '+.adse.wsa.ximalaya.com'

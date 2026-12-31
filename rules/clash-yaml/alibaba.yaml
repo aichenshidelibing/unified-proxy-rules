@@ -1,6 +1,6 @@
 # NAME: alibaba
 # FORMAT: mihomo-domain-yaml
-# RULES: 379
+# RULES: 380
 payload:
   - '+.11222.cn'
   - '+.1688.com'
@@ -169,6 +169,7 @@ payload:
   - '+.doservice.com'
   - '+.dratio.com'
   - '+.duanqu.com'
+  - '+.effirst.com'
   - '+.ele.me'
   - '+.ele.to'
   - '+.eleme.cn'

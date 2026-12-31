@@ -1,6 +1,6 @@
 # NAME: google
 # FORMAT: mihomo-domain-yaml
-# RULES: 867
+# RULES: 869
 payload:
   - '+.0emm.com'
   - '+.1e100.net'
@@ -14,6 +14,7 @@ payload:
   - '+.admeld.com'
   - '+.admob-cn.com'
   - '+.admob.com'
+  - '+.adsbygoogle.com'
   - '+.adsense.com'
   - '+.adsensecustomsearchads.com'
   - '+.adsenseformobileapps.com'
@@ -472,6 +473,7 @@ payload:
   - '+.googlefiber.com'
   - '+.googlefiber.net'
   - '+.googlefinland.com'
+  - '+.googlegroups.com'
   - '+.googlemail.com'
   - '+.googlemaps.com'
   - '+.googleoptimize-cn.com'

@@ -1,6 +1,6 @@
 # NAME: cn
 # FORMAT: surge-classical-list
-# RULES: 106890
+# RULES: 106889
 DOMAIN-SUFFIX,0.zone
 DOMAIN-SUFFIX,00.net
 DOMAIN-SUFFIX,000.link
@@ -92123,7 +92123,6 @@ DOMAIN-SUFFIX,wordscan.net
 DOMAIN-SUFFIX,wordscheck.com
 DOMAIN-SUFFIX,wordstorming.com
 DOMAIN-SUFFIX,wordsunny.com
-DOMAIN-SUFFIX,workbuddy.ai
 DOMAIN-SUFFIX,workbuddy.host
 DOMAIN-SUFFIX,workbuddy.link
 DOMAIN-SUFFIX,workec.com

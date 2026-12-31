@@ -1,6 +1,6 @@
 # NAME: dev
 # FORMAT: v2ray-geosite-txt
-# RULES: 688
+# RULES: 689
 01.org
 accountkit.com
 acpica.com
@@ -408,6 +408,7 @@ polymerproject.org
 poshtestgallery.com
 postgresql.org
 postman.com
+protobuf.dev
 pub.dev
 putty.org
 pwabuilder.com
