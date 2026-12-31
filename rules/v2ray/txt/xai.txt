@@ -1,8 +1,0 @@
-# NAME: xai
-# FORMAT: v2ray-geosite-txt
-# RULES: 5
-grok.com
-grok.x.com
-grokbot.com
-grokipedia.com
-x.ai

@@ -1,9 +1,0 @@
-# NAME: quora
-# FORMAT: v2ray-geosite-txt
-# RULES: 6
-poe.com
-poecdn.net
-qr.ae
-quora.com
-quoracdn.net
-full:www.quora.com.cdn.cloudflare.net

@@ -1,5 +1,0 @@
-# NAME: homebrew
-# FORMAT: v2ray-geosite-txt
-# RULES: 2
-brew.sh
-full:homebrew.bintray.com

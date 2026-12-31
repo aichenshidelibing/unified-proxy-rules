@@ -1,4 +1,0 @@
-# NAME: mistral
-# FORMAT: v2ray-geosite-txt
-# RULES: 1
-mistral.ai

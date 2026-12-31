@@ -1,8 +1,0 @@
-# NAME: replit
-# FORMAT: mihomo-domain-yaml
-# RULES: 4
-payload:
-  - '+.repl.co'
-  - '+.repl.it'
-  - '+.replit.com'
-  - '+.replit.dev'

@@ -1,6 +1,0 @@
-# NAME: youtubemusic
-# FORMAT: mihomo-domain-yaml
-# RULES: 2
-payload:
-  - '+.music.youtube.com'
-  - '+.music.youtubekids.com'

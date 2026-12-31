@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 06:36:00 UTC",
+  "updated_at": "2026-12-31 06:39:47 UTC",
   "conflict_priority": [
     "reject",
     "proxy",
@@ -7,19 +7,17 @@
   ],
   "conflict_mode": "subdomain",
   "compilers": {
-    "V2Ray (.dat)": "built `geosite.dat` (222 categories) & `geoip.dat` (25 categories)",
-    "Mihomo (.mrs)": "compiled 239 `.mrs` files",
-    "sing-box (.srs)": "compiled 232 `.srs` files"
+    "Mode": "pure `.list` only (no .mrs / .srs / .dat)"
   },
   "exported_files": {
     "clash_list": 232,
     "clash_domain_list": 239,
-    "clash_yaml": 252,
-    "mihomo_mrs": 239,
-    "singbox_json": 232,
-    "singbox_srs": 232,
-    "v2ray_txt": 222,
-    "v2ray_ip": 17
+    "clash_yaml": 0,
+    "mihomo_mrs": 0,
+    "singbox_json": 0,
+    "singbox_srs": 0,
+    "v2ray_txt": 0,
+    "v2ray_ip": 0
   },
   "totals": {
     "categories": 232,

@@ -1,7 +1,0 @@
-# NAME: tidal
-# FORMAT: mihomo-domain-yaml
-# RULES: 3
-payload:
-  - '+.tidal.com'
-  - '+.tidalhifi.com'
-  - '+.wimpmusic.com'

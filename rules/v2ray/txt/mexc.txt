@@ -1,7 +1,0 @@
-# NAME: mexc
-# FORMAT: v2ray-geosite-txt
-# RULES: 4
-mexc.co
-mexc.com
-mexcsensors.com
-mocortech.com

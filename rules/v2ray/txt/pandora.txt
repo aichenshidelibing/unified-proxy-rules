@@ -1,5 +1,0 @@
-# NAME: pandora
-# FORMAT: v2ray-geosite-txt
-# RULES: 2
-p-cdn.us
-pandora.com

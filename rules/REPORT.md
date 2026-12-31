@@ -1,6 +1,6 @@
 # Unified Proxy Rules 构建报告
 
-- **更新时间**: `2026-12-31 06:36:00 UTC`
+- **更新时间**: `2026-12-31 06:39:47 UTC`
 - **冲突策略**: `reject > proxy > direct`（模式: `subdomain`）
 - **分类总数**: `232`（有效分类 `232` / 失败源 `0`）
 - **全库跨分类唯一规则总数**: `411,023` 条（域名类 `390,905` | IP 段 `20,010` | 进程与其他 `108`）
@@ -11,15 +11,13 @@
 
 - **通用古典 `.list` (`rules/clash/`)**: `232` 个文件（与有效分类数严格 1:1 一致）
 - **Mihomo 精简 `.list` (`rules/clash-domain/`)**: `239` 个文件（混合分类自动拆出 `*_ip.list`，不含纯进程 `applications`）
-- **Clash YAML (`rules/clash-yaml/`)**: `252` 个文件（混合分类含主文件 + `_domain.yaml` + `_ip.yaml`）
-- **sing-box JSON (`rules/sing-box/`)**: `232` 个文件
-- **V2Ray 纯文本**: `txt/` `222` 个 + `ip/` `17` 个
+- **Clash YAML (`rules/clash-yaml/`)**: `0` 个文件（混合分类含主文件 + `_domain.yaml` + `_ip.yaml`）
+- **sing-box JSON (`rules/sing-box/`)**: `0` 个文件
+- **V2Ray 纯文本**: `txt/` `0` 个 + `ip/` `0` 个
 
 ## 二进制编译状态
 
-- **V2Ray (.dat)**: built `geosite.dat` (222 categories) & `geoip.dat` (25 categories)
-- **Mihomo (.mrs)**: compiled 239 `.mrs` files
-- **sing-box (.srs)**: compiled 232 `.srs` files
+- **Mode**: pure `.list` only (no .mrs / .srs / .dat)
 
 ## 各分类统计明细
 

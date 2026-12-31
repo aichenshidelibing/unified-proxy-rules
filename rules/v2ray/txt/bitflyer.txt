@@ -1,5 +1,0 @@
-# NAME: bitflyer
-# FORMAT: v2ray-geosite-txt
-# RULES: 2
-bitflyer.com
-bitflyer.jp

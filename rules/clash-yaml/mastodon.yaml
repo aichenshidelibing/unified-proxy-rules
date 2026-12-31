@@ -1,8 +1,0 @@
-# NAME: mastodon
-# FORMAT: mihomo-domain-yaml
-# RULES: 4
-payload:
-  - '+.joinmastodon.org'
-  - '+.mastodon.online'
-  - '+.mastodon.social'
-  - '+.mstdn.social'

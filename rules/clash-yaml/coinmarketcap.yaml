@@ -1,6 +1,0 @@
-# NAME: coinmarketcap
-# FORMAT: mihomo-domain-yaml
-# RULES: 2
-payload:
-  - '+.coinmarketcap.com'
-  - '+.coinmarketcap.io'

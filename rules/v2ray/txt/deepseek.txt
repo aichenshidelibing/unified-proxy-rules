@@ -1,5 +1,0 @@
-# NAME: deepseek
-# FORMAT: v2ray-geosite-txt
-# RULES: 2
-deepseek.com
-deepseeksvc.com

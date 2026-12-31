@@ -1,5 +1,0 @@
-# NAME: mistral
-# FORMAT: mihomo-domain-yaml
-# RULES: 1
-payload:
-  - '+.mistral.ai'

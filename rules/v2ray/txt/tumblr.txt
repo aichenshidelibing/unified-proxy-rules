@@ -1,4 +1,0 @@
-# NAME: tumblr
-# FORMAT: v2ray-geosite-txt
-# RULES: 1
-tumblr.com

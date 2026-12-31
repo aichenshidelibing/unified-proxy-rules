@@ -1,6 +1,0 @@
-# NAME: clubhouse
-# FORMAT: v2ray-geosite-txt
-# RULES: 3
-clubhouse.com
-clubhouseapi.com
-joinclubhouse.com

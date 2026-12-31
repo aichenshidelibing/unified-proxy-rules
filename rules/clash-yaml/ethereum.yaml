@@ -1,8 +1,0 @@
-# NAME: ethereum
-# FORMAT: mihomo-domain-yaml
-# RULES: 4
-payload:
-  - '+.devcon.org'
-  - '+.ethereum.foundation'
-  - '+.ethereum.org'
-  - '+.etherscan.io'

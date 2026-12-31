@@ -1,6 +1,0 @@
-# NAME: dailymotion
-# FORMAT: v2ray-geosite-txt
-# RULES: 3
-dailymotion.com
-dm-event.net
-dmcdn.net

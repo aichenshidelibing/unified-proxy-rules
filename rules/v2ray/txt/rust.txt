@@ -1,7 +1,0 @@
-# NAME: rust
-# FORMAT: v2ray-geosite-txt
-# RULES: 4
-crates.io
-docs.rs
-rust-lang.org
-rustup.rs

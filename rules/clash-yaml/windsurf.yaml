@@ -1,8 +1,0 @@
-# NAME: windsurf
-# FORMAT: mihomo-domain-yaml
-# RULES: 4
-payload:
-  - '+.codeium.com'
-  - '+.codeiumdata.com'
-  - '+.windsurf.build'
-  - '+.windsurf.com'

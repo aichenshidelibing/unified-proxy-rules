@@ -1,7 +1,0 @@
-# NAME: bitbucket
-# FORMAT: mihomo-domain-yaml
-# RULES: 3
-payload:
-  - '+.bitbucket-pipelines.prod.public.atl-paas.net'
-  - '+.bitbucket.io'
-  - '+.bitbucket.org'

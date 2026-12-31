@@ -1,8 +1,0 @@
-# NAME: supabase
-# FORMAT: mihomo-domain-yaml
-# RULES: 4
-payload:
-  - '+.supabase.co'
-  - '+.supabase.com'
-  - '+.supabase.in'
-  - '+.supabase.io'

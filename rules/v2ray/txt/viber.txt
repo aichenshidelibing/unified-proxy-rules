@@ -1,9 +1,0 @@
-# NAME: viber
-# FORMAT: v2ray-geosite-txt
-# RULES: 6
-s-bid.rmp.rakuten.com
-vbcdn.com
-vbcdn.net
-viber.co
-viber.com
-viber.me

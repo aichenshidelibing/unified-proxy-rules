@@ -1,8 +1,0 @@
-# NAME: kkbox
-# FORMAT: v2ray-geosite-txt
-# RULES: 5
-kfs.io
-kk.stream
-kkbox.com
-kkbox.com.tw
-kktix.com

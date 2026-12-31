@@ -1,5 +1,0 @@
-# NAME: medium
-# FORMAT: v2ray-geosite-txt
-# RULES: 2
-medium.com
-medium.systems

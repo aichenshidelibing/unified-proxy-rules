@@ -1,5 +1,0 @@
-# NAME: cohere
-# FORMAT: v2ray-geosite-txt
-# RULES: 2
-cohere.ai
-cohere.com

@@ -1,5 +1,0 @@
-# NAME: runway
-# FORMAT: v2ray-geosite-txt
-# RULES: 2
-runway.ml
-runwayml.com

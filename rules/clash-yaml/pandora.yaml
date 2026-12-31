@@ -1,6 +1,0 @@
-# NAME: pandora
-# FORMAT: mihomo-domain-yaml
-# RULES: 2
-payload:
-  - '+.p-cdn.us'
-  - '+.pandora.com'

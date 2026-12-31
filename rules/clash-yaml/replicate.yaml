@@ -1,6 +1,0 @@
-# NAME: replicate
-# FORMAT: mihomo-domain-yaml
-# RULES: 2
-payload:
-  - '+.replicate.com'
-  - '+.replicate.delivery'

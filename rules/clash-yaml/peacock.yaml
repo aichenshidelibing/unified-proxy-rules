@@ -1,5 +1,0 @@
-# NAME: peacock
-# FORMAT: mihomo-domain-yaml
-# RULES: 1
-payload:
-  - '+.peacocktv.com'

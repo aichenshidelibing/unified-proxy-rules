@@ -1,6 +1,0 @@
-# NAME: steam-cdn
-# FORMAT: v2ray-geosite-txt
-# RULES: 3
-cm.steampowered.com
-steamcdn-a.akamaihd.net
-steamserver.net

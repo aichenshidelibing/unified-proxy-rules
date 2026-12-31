@@ -1,7 +1,0 @@
-# NAME: upbit
-# FORMAT: mihomo-domain-yaml
-# RULES: 3
-payload:
-  - '+.dunamu.com'
-  - '+.upbit.com'
-  - '+.upbitcare.com'

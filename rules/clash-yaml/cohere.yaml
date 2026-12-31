@@ -1,6 +1,0 @@
-# NAME: cohere
-# FORMAT: mihomo-domain-yaml
-# RULES: 2
-payload:
-  - '+.cohere.ai'
-  - '+.cohere.com'

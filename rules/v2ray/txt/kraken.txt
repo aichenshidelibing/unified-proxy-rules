@@ -1,5 +1,0 @@
-# NAME: kraken
-# FORMAT: v2ray-geosite-txt
-# RULES: 2
-kraken.com
-kraken.onl

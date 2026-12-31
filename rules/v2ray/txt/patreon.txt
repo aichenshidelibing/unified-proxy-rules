@@ -1,7 +1,0 @@
-# NAME: patreon
-# FORMAT: v2ray-geosite-txt
-# RULES: 4
-patreon.com
-patreoncommunity.com
-patreonusercontent.com
-full:live-patreon-marketing.pantheonsite.io

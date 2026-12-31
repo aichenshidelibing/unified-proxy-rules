@@ -1,7 +1,0 @@
-# NAME: windsurf
-# FORMAT: v2ray-geosite-txt
-# RULES: 4
-codeium.com
-codeiumdata.com
-windsurf.build
-windsurf.com

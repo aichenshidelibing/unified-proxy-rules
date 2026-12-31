@@ -1,6 +1,0 @@
-# NAME: zoom
-# FORMAT: v2ray-geosite-txt
-# RULES: 3
-zoom.com
-zoom.com.cn
-zoom.us

@@ -1,6 +1,0 @@
-# NAME: opensea
-# FORMAT: v2ray-geosite-txt
-# RULES: 3
-opensea.io
-openseauserdata.com
-seadn.io

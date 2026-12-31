@@ -1,5 +1,0 @@
-# NAME: kubernetes
-# FORMAT: v2ray-geosite-txt
-# RULES: 2
-k8s.io
-kubernetes.io

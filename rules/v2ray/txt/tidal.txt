@@ -1,6 +1,0 @@
-# NAME: tidal
-# FORMAT: v2ray-geosite-txt
-# RULES: 3
-tidal.com
-tidalhifi.com
-wimpmusic.com

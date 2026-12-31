@@ -1,6 +1,0 @@
-# NAME: deribit
-# FORMAT: mihomo-domain-yaml
-# RULES: 2
-payload:
-  - '+.deribit.com'
-  - 'deribit.cdn.prismic.io'

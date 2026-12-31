@@ -1,6 +1,0 @@
-# NAME: upbit
-# FORMAT: v2ray-geosite-txt
-# RULES: 3
-dunamu.com
-upbit.com
-upbitcare.com

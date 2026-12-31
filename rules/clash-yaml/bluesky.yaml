@@ -1,7 +1,0 @@
-# NAME: bluesky
-# FORMAT: mihomo-domain-yaml
-# RULES: 3
-payload:
-  - '+.bsky.app'
-  - '+.bsky.network'
-  - '+.bsky.social'

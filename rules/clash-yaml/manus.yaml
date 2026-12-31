@@ -1,6 +1,0 @@
-# NAME: manus
-# FORMAT: mihomo-domain-yaml
-# RULES: 2
-payload:
-  - '+.manus.im'
-  - '+.manuscdn.com'

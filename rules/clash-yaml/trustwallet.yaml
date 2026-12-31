@@ -1,5 +1,0 @@
-# NAME: trustwallet
-# FORMAT: mihomo-domain-yaml
-# RULES: 1
-payload:
-  - '+.trustwallet.com'

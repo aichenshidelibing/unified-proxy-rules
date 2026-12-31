@@ -1,7 +1,0 @@
-# NAME: hyperliquid
-# FORMAT: mihomo-domain-yaml
-# RULES: 3
-payload:
-  - '+.hyperfoundation.org'
-  - '+.hyperliquid.xyz'
-  - '+.hypurrscan.io'

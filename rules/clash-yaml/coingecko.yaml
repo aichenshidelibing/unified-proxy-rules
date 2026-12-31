@@ -1,6 +1,0 @@
-# NAME: coingecko
-# FORMAT: mihomo-domain-yaml
-# RULES: 2
-payload:
-  - '+.coingecko.com'
-  - '+.geckoterminal.com'

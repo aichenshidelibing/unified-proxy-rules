@@ -1,6 +1,0 @@
-# NAME: deepseek
-# FORMAT: mihomo-domain-yaml
-# RULES: 2
-payload:
-  - '+.deepseek.com'
-  - '+.deepseeksvc.com'

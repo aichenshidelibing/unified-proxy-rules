@@ -1,7 +1,0 @@
-# NAME: supabase
-# FORMAT: v2ray-geosite-txt
-# RULES: 4
-supabase.co
-supabase.com
-supabase.in
-supabase.io

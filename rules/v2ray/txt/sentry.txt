@@ -1,7 +1,0 @@
-# NAME: sentry
-# FORMAT: v2ray-geosite-txt
-# RULES: 4
-getsentry.com
-sentry-cdn.com
-sentry.dev
-sentry.io

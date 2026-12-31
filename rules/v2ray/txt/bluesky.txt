@@ -1,6 +1,0 @@
-# NAME: bluesky
-# FORMAT: v2ray-geosite-txt
-# RULES: 3
-bsky.app
-bsky.network
-bsky.social

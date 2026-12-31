@@ -1,5 +1,0 @@
-# NAME: vultr
-# FORMAT: mihomo-domain-yaml
-# RULES: 1
-payload:
-  - '+.vultr.com'

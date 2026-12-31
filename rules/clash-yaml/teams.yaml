@@ -1,8 +1,0 @@
-# NAME: teams
-# FORMAT: mihomo-domain-yaml
-# RULES: 4
-payload:
-  - '+.teams.cdn.live.net'
-  - '+.teams.live.com'
-  - '+.teams.microsoft.com'
-  - 'teams.events.data.microsoft.com'

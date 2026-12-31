@@ -1,6 +1,0 @@
-# NAME: kraken
-# FORMAT: mihomo-domain-yaml
-# RULES: 2
-payload:
-  - '+.kraken.com'
-  - '+.kraken.onl'

@@ -1,5 +1,0 @@
-# NAME: deribit
-# FORMAT: v2ray-geosite-txt
-# RULES: 2
-deribit.com
-full:deribit.cdn.prismic.io

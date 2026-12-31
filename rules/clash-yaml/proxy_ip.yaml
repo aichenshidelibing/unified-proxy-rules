@@ -1,5 +1,0 @@
-# NAME: proxy_ip
-# FORMAT: mihomo-ipcidr-yaml
-# RULES: 1
-payload:
-  - '207.241.224.2/32'

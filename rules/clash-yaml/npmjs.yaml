@@ -1,7 +1,0 @@
-# NAME: npmjs
-# FORMAT: mihomo-domain-yaml
-# RULES: 3
-payload:
-  - '+.npm.community'
-  - '+.npmjs.com'
-  - '+.npmjs.org'

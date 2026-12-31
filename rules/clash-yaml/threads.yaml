@@ -1,6 +1,0 @@
-# NAME: threads
-# FORMAT: mihomo-domain-yaml
-# RULES: 2
-payload:
-  - '+.threads.com'
-  - '+.threads.net'

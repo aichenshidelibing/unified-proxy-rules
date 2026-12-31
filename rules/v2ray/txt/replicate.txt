@@ -1,5 +1,0 @@
-# NAME: replicate
-# FORMAT: v2ray-geosite-txt
-# RULES: 2
-replicate.com
-replicate.delivery

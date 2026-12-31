@@ -1,6 +1,0 @@
-# NAME: kubernetes
-# FORMAT: mihomo-domain-yaml
-# RULES: 2
-payload:
-  - '+.k8s.io'
-  - '+.kubernetes.io'

@@ -1,5 +1,0 @@
-# NAME: poe
-# FORMAT: v2ray-geosite-txt
-# RULES: 2
-poe.com
-poecdn.net

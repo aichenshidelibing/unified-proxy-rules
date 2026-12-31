@@ -1,7 +1,0 @@
-# NAME: crypto-com
-# FORMAT: mihomo-domain-yaml
-# RULES: 3
-payload:
-  - '+.cronos.org'
-  - '+.crypto.com'
-  - '+.mona.co'

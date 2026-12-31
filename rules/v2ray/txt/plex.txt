@@ -1,7 +1,0 @@
-# NAME: plex
-# FORMAT: v2ray-geosite-txt
-# RULES: 4
-plex.com
-plex.services
-plex.tv
-plexapp.com

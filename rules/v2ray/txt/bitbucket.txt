@@ -1,6 +1,0 @@
-# NAME: bitbucket
-# FORMAT: v2ray-geosite-txt
-# RULES: 3
-bitbucket-pipelines.prod.public.atl-paas.net
-bitbucket.io
-bitbucket.org
