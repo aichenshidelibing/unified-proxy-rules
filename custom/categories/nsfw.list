@@ -1,6 +1,14 @@
 # 18+ / NSFW 补充域名（与 MetaCubeX category-porn / ehentai / 18comic / picacg / kemono / coomer / missav / jable / javbus / javdb 等合并）
-# 用户指定
+# 用户指定：PlayHorny 及其静态资源 CDN / 防走失 / 运营关联域名
 DOMAIN-SUFFIX,playhorny.com
+DOMAIN-SUFFIX,nexusgamelab.net
+DOMAIN-SUFFIX,509420.org
+DOMAIN-SUFFIX,mega-games.co
+DOMAIN-SUFFIX,plweb.fun
+DOMAIN,res-asts.shoukeji.com
+DOMAIN,playhorny.pse.is
+DOMAIN,oauth.qoo-app.com
+DOMAIN,oauth.qoo-sdk.com
 
 # E-Hentai / ExHentai / H@H
 DOMAIN-SUFFIX,e-hentai.org
