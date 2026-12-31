@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: surge-classical-list
-# RULES: 112450
+# RULES: 112451
 DOMAIN-SUFFIX,0.zone
 DOMAIN-SUFFIX,00.net
 DOMAIN-SUFFIX,000.link
@@ -56966,6 +56966,7 @@ DOMAIN-SUFFIX,kaayou.com
 DOMAIN-SUFFIX,kaayou.net
 DOMAIN-SUFFIX,kaayun.com
 DOMAIN-SUFFIX,kaba365.com
+DOMAIN-SUFFIX,kabaojiedan.com
 DOMAIN-SUFFIX,kabapay.com
 DOMAIN-SUFFIX,kabasiji.com
 DOMAIN-SUFFIX,kaboy.net

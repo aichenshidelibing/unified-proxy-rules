@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 10:51:41 UTC",
+  "updated_at": "2026-12-31 10:56:55 UTC",
   "conflict_priority": [
     "reject",
     "proxy",
@@ -10,8 +10,8 @@
     "Mode": "pure `.list` only (no .mrs / .srs / .dat)"
   },
   "exported_files": {
-    "clash_list": 237,
-    "clash_domain_list": 246,
+    "clash_list": 239,
+    "clash_domain_list": 250,
     "clash_yaml": 0,
     "mihomo_mrs": 0,
     "singbox_json": 0,
@@ -20,16 +20,16 @@
     "v2ray_ip": 0
   },
   "totals": {
-    "categories": 237,
-    "active_categories": 237,
+    "categories": 239,
+    "active_categories": 239,
     "sources_failed": 0,
-    "raw_entries": 3240526,
-    "exact_duplicates_removed": 2531891,
-    "subdomain_collapsed": 10776,
+    "raw_entries": 3247267,
+    "exact_duplicates_removed": 2532085,
+    "subdomain_collapsed": 10778,
     "cidr_collapsed": 6768,
     "conflict_removed": 5030,
-    "final_entries": 685820,
-    "reduction_percent": 78.84
+    "final_entries": 692365,
+    "reduction_percent": 78.68
   },
   "categories": [
     {
@@ -772,15 +772,15 @@
       "name": "china-all",
       "sources_loaded": 28,
       "sources_failed": 0,
-      "raw_entries": 1267362,
+      "raw_entries": 1267364,
       "invalid_entries": 40,
-      "after_exact_dedup": 128707,
+      "after_exact_dedup": 128708,
       "subdomain_collapsed": 1911,
       "cidr_collapsed": 1081,
       "conflict_removed": 0,
-      "final_total": 125715,
+      "final_total": 125716,
       "breakdown": {
-        "domain_suffix": 113161,
+        "domain_suffix": 113162,
         "domain_full": 573,
         "domain_wildcard": 0,
         "domain_keyword": 19,
@@ -1393,15 +1393,15 @@
       "name": "direct",
       "sources_loaded": 26,
       "sources_failed": 0,
-      "raw_entries": 671545,
+      "raw_entries": 671547,
       "invalid_entries": 40,
-      "after_exact_dedup": 118117,
-      "subdomain_collapsed": 3215,
+      "after_exact_dedup": 118119,
+      "subdomain_collapsed": 3216,
       "cidr_collapsed": 0,
       "conflict_removed": 2452,
-      "final_total": 112450,
+      "final_total": 112451,
       "breakdown": {
-        "domain_suffix": 111846,
+        "domain_suffix": 111847,
         "domain_full": 359,
         "domain_wildcard": 0,
         "domain_keyword": 19,
@@ -1522,6 +1522,29 @@
         "domain_keyword": 0,
         "domain_regex": 0,
         "ip_cidr": 0,
+        "ip_cidr6": 0,
+        "process_name": 0,
+        "other_classical": 0
+      }
+    },
+    {
+      "name": "ehentai",
+      "sources_loaded": 3,
+      "sources_failed": 0,
+      "raw_entries": 22,
+      "invalid_entries": 0,
+      "after_exact_dedup": 14,
+      "subdomain_collapsed": 0,
+      "cidr_collapsed": 0,
+      "conflict_removed": 0,
+      "final_total": 14,
+      "breakdown": {
+        "domain_suffix": 13,
+        "domain_full": 0,
+        "domain_wildcard": 0,
+        "domain_keyword": 0,
+        "domain_regex": 0,
+        "ip_cidr": 1,
         "ip_cidr6": 0,
         "process_name": 0,
         "other_classical": 0
@@ -3362,6 +3385,29 @@
         "domain_keyword": 0,
         "domain_regex": 0,
         "ip_cidr": 0,
+        "ip_cidr6": 0,
+        "process_name": 0,
+        "other_classical": 0
+      }
+    },
+    {
+      "name": "nsfw",
+      "sources_loaded": 19,
+      "sources_failed": 0,
+      "raw_entries": 6715,
+      "invalid_entries": 0,
+      "after_exact_dedup": 6530,
+      "subdomain_collapsed": 1,
+      "cidr_collapsed": 0,
+      "conflict_removed": 0,
+      "final_total": 6529,
+      "breakdown": {
+        "domain_suffix": 6525,
+        "domain_full": 3,
+        "domain_wildcard": 0,
+        "domain_keyword": 0,
+        "domain_regex": 0,
+        "ip_cidr": 1,
         "ip_cidr6": 0,
         "process_name": 0,
         "other_classical": 0
@@ -5485,9 +5531,9 @@
     }
   ],
   "unique_totals": {
-    "total_unique": 419194,
-    "domains": 395843,
-    "ips": 23243,
+    "total_unique": 419228,
+    "domains": 395876,
+    "ips": 23244,
     "process_and_other": 108
   }
 }
