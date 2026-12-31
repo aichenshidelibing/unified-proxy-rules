@@ -25,6 +25,7 @@ _WILDCARD_LABEL_RE = re.compile(r"^[a-z0-9_*+-]+$")
 _ADGUARD_RE = re.compile(r"^\|\|([^\^/$*]+)\^?(?:\$.*)?$")
 _HOSTS_RE = re.compile(r"^(?:0\.0\.0\.0|127\.0\.0\.1|::1|::)\s+(\S+)$")
 _YAML_ITEM_RE = re.compile(r"^\s*-\s+(.+?)\s*$")
+_V2RAY_ATTR_RE = re.compile(r"(?::|\s+)@[a-zA-Z0-9_!-]+(?:\s+@[a-zA-Z0-9_!-]+)*$")
 _CLASSICAL_TYPES = {
     "DOMAIN",
     "DOMAIN-SUFFIX",
@@ -48,8 +49,6 @@ _CLASSICAL_TYPES = {
     "IN-PORT",
     "NETWORK",
     "PROTOCOL",
-    "URL-REGEX",
-    "USER-AGENT",
 }
 
 
@@ -302,9 +301,13 @@ def _parse_classical_directive(line: str, rs: RuleSet) -> bool:
     elif rule_type in ("DOMAIN-KEYWORD", "HOST-KEYWORD"):
         rs.domain_keyword.add(value.lower())
     elif rule_type == "DOMAIN-REGEX":
+        rx = _V2RAY_ATTR_RE.sub("", value).strip()
         try:
-            re.compile(value)
-            rs.domain_regex.add(value)
+            if rx:
+                re.compile(rx)
+                rs.domain_regex.add(rx)
+            else:
+                rs.invalid_count += 1
         except re.error:
             rs.invalid_count += 1
     elif rule_type in ("IP-CIDR", "IP-CIDR6", "IP6-CIDR"):
@@ -394,10 +397,9 @@ def parse_content(
         # 2. V2Ray / domain-list-community prefixes
         if line.startswith(("full:", "domain:", "keyword:", "regexp:")):
             prefix, rest = line.split(":", 1)
+            rest = _V2RAY_ATTR_RE.sub("", rest.strip()).strip()
             if prefix != "regexp":
-                rest = rest.split()[0].strip()
-            else:
-                rest = rest.strip()
+                rest = rest.split()[0].strip() if rest else ""
             if prefix == "full":
                 dom = normalize_domain(rest)
                 if dom:
@@ -417,8 +419,11 @@ def parse_content(
                     rs.invalid_count += 1
             elif prefix == "regexp":
                 try:
-                    re.compile(rest)
-                    rs.domain_regex.add(rest)
+                    if rest:
+                        re.compile(rest)
+                        rs.domain_regex.add(rest)
+                    else:
+                        rs.invalid_count += 1
                 except re.error:
                     rs.invalid_count += 1
             continue

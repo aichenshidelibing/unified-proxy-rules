@@ -268,6 +268,17 @@
           "name": "MetaCubeX/meta-rules-dat: category-game-platforms-download.list",
           "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-game-platforms-download.list",
           "format": "mihomo_text"
+        },
+        {
+          "name": "blackmatrix7/ios_rule_script: ChinaMedia.list (domains)",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/ChinaMedia/ChinaMedia.list",
+          "format": "classical",
+          "filter": "domain_only"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: category-entertainment-cn.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-entertainment-cn.list",
+          "format": "mihomo_text"
         }
       ]
     },
@@ -453,7 +464,7 @@
       ]
     },
     "ai": {
-      "description": "AI 服务组合总表（聚合 OpenAI / Claude / Gemini / Copilot / Perplexity / xAI / Cursor / Windsurf / Poe / Midjourney / DeepSeek / ElevenLabs / Suno / Model Markets 等）",
+      "description": "AI 服务组合总表（已剔除 Google & Gemini，聚合 OpenAI / Claude / Copilot / Perplexity / xAI / Cursor / Windsurf / Poe / DeepSeek / Groq / ElevenLabs / Suno / Midjourney / OpenRouter / Mistral / Runway / Dify 等）",
       "sources": [
         {
           "name": "DustinWin/ruleset_geodata: ai.json",
@@ -469,7 +480,6 @@
       "include_categories": [
         "openai",
         "claude",
-        "gemini",
         "copilot",
         "perplexity",
         "xai",
@@ -493,6 +503,11 @@
         "dify",
         "ollama",
         "replicate"
+      ],
+      "exclude_categories": [
+        "google",
+        "gemini",
+        "google-all"
       ]
     },
     "openai": {
@@ -516,7 +531,7 @@
       ]
     },
     "gemini": {
-      "description": "Google Gemini / AI Studio 域名",
+      "description": "Google Gemini / AI Studio 独立域名集",
       "sources": [
         {
           "name": "MetaCubeX/meta-rules-dat: google-gemini.list",
@@ -576,13 +591,16 @@
       ]
     },
     "telegram": {
-      "description": "Telegram 域名",
+      "description": "Telegram 独立整合包（聚合 Telegram 全部域名与全部服务器 IP 网段，已从 social 独立）",
       "sources": [
         {
           "name": "MetaCubeX/meta-rules-dat: telegram.list",
           "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/telegram.list",
           "format": "mihomo_text"
         }
+      ],
+      "include_categories": [
+        "telegramip"
       ]
     },
     "telegramip": {
@@ -716,13 +734,18 @@
       ]
     },
     "google": {
-      "description": "Google 全系海外服务域名（修复为真正全量 Google）",
+      "description": "Google 主服务独立域名（已分离 YouTube 与 Gemini）",
       "sources": [
         {
           "name": "MetaCubeX/meta-rules-dat: google.list",
           "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.list",
           "format": "mihomo_text"
         }
+      ],
+      "exclude_categories": [
+        "youtube",
+        "youtubemusic",
+        "gemini"
       ]
     },
     "google-cn": {
@@ -1046,7 +1069,7 @@
       ]
     },
     "youtube": {
-      "description": "YouTube 域名",
+      "description": "YouTube 独立域名集",
       "sources": [
         {
           "name": "DustinWin/ruleset_geodata: youtube.json",
@@ -2013,34 +2036,6 @@
         }
       ]
     },
-    "model-markets": {
-      "description": "AI 模型市场组合合集（HuggingFace / Civitai / Kaggle / Ollama / Replicate / OpenRouter / Together / Fireworks / Fal 等）",
-      "sources": [
-        {
-          "name": "custom/categories/model-markets.list",
-          "path": "custom/categories/model-markets.list",
-          "format": "classical"
-        }
-      ],
-      "include_categories": [
-        "huggingface",
-        "civitai",
-        "kaggle",
-        "ollama",
-        "replicate",
-        "openrouter"
-      ]
-    },
-    "skill-markets": {
-      "description": "Skill / Agent / MCP 市场与工具生态域名（SkillsMP / ClawHub / Smithery / MCP.so / Glama / Composio / LobeHub / Dify / n8n 等）",
-      "sources": [
-        {
-          "name": "custom/categories/skill-markets.list",
-          "path": "custom/categories/skill-markets.list",
-          "format": "classical"
-        }
-      ]
-    },
     "bitbucket": {
       "description": "Bitbucket 代码托管域名",
       "sources": [
@@ -2882,15 +2877,24 @@
       ]
     },
     "tech": {
-      "description": "科技与开发类组合总表（以 GitHub 为核心，聚合模型市场、Skill/MCP 市场、云平台、代码托管、包仓库与科技社区）",
-      "sources": [],
+      "description": "科技与开发整合包（以 GitHub 为核心，直接整合模型市场、Skill/MCP 市场、云平台、代码托管、包仓库与科技社区）",
+      "sources": [
+        {
+          "name": "custom/tech-extra/model-markets.list",
+          "path": "custom/tech-extra/model-markets.list",
+          "format": "classical"
+        },
+        {
+          "name": "custom/tech-extra/skill-markets.list",
+          "path": "custom/tech-extra/skill-markets.list",
+          "format": "classical"
+        }
+      ],
       "include_categories": [
         "github",
         "gitlab",
         "bitbucket",
         "dev",
-        "model-markets",
-        "skill-markets",
         "huggingface",
         "civitai",
         "kaggle",
@@ -2932,10 +2936,9 @@
       ]
     },
     "social": {
-      "description": "海外社交媒体与即时通讯组合总表（Telegram / X / Discord / Reddit / Meta / Instagram / WhatsApp / LINE / Snapchat / Bluesky 等）",
+      "description": "海外社交媒体与即时通讯组合总表（不含 Telegram，聚合 X / Discord / Reddit / Meta / Instagram / Threads / WhatsApp / LINE / Snapchat / Bluesky 等）",
       "sources": [],
       "include_categories": [
-        "telegram",
         "twitter",
         "discord",
         "reddit",
@@ -2962,6 +2965,10 @@
         "patreon",
         "messenger",
         "teams"
+      ],
+      "exclude_categories": [
+        "telegram",
+        "telegramip"
       ]
     },
     "captcha": {
@@ -3084,7 +3091,7 @@
       ]
     },
     "china-all": {
-      "description": "国内全量直连整合包（聚合国内域名、国内 IP、局域网、国内大厂、Apple/Google/Microsoft CN、国内游戏与下载 CDN、PT/BT Tracker、国内测速及杀毒软件更新）",
+      "description": "国内全量直连整合包（聚合国内域名、国内 IP、局域网、国内流媒体、国内大厂、Apple/Google/Microsoft CN、国内游戏与下载 CDN、PT/BT Tracker、国内测速及杀毒软件更新）",
       "sources": [],
       "include_categories": [
         "direct",
@@ -3114,7 +3121,8 @@
         "huawei",
         "bilibili",
         "iqiyi",
-        "youku"
+        "youku",
+        "china-media"
       ]
     },
     "ehentai": {
@@ -3233,6 +3241,33 @@
       ],
       "include_categories": [
         "ehentai"
+      ]
+    },
+    "google-all": {
+      "description": "Google 全家桶混合整合包（聚合 Google 主服务 / YouTube / YouTube Music / Gemini / Google FCM / Google IP）",
+      "sources": [],
+      "include_categories": [
+        "google",
+        "youtube",
+        "youtubemusic",
+        "gemini",
+        "googlefcm",
+        "googleip"
+      ]
+    },
+    "china-media": {
+      "description": "中国大陆主流影音流媒体域名（合并 blackmatrix7 ChinaMedia 与 MetaCubeX category-entertainment-cn）",
+      "sources": [
+        {
+          "name": "blackmatrix7/ios_rule_script: ChinaMedia.list",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/ChinaMedia/ChinaMedia.list",
+          "format": "classical"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: category-entertainment-cn.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-entertainment-cn.list",
+          "format": "mihomo_text"
+        }
       ]
     }
   }

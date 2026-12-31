@@ -79,7 +79,7 @@ def _expand_selected_categories(
     categories_cfg: dict,
     selected_cats: set[str] | None,
 ) -> set[str] | None:
-    """Transitively expand `--categories` to include all `include_categories` dependencies."""
+    """Transitively expand `--categories` to include all `include_categories` and `exclude_categories` dependencies."""
     if selected_cats is None:
         return None
     expanded = set(selected_cats)
@@ -87,11 +87,86 @@ def _expand_selected_categories(
     while queue:
         cur = queue.pop()
         cat_def = categories_cfg.get(cur, {})
-        for child in cat_def.get("include_categories", []):
+        for child in list(cat_def.get("include_categories", [])) + list(cat_def.get("exclude_categories", [])):
             if child not in expanded:
                 expanded.add(child)
                 queue.append(child)
     return expanded
+
+
+def _domain_covered_by_suffixes(domain: str, suffixes: set[str]) -> bool:
+    if domain in suffixes:
+        return True
+    parts = domain.split(".")
+    for i in range(1, len(parts) - 1):
+        if ".".join(parts[i:]) in suffixes:
+            return True
+    return False
+
+
+def _apply_exclude_categories(
+    categories_cfg: dict,
+    rulesets: dict[str, RuleSet],
+    stats_map: dict[str, CategoryStats],
+    selected_cats: set[str] | None,
+) -> None:
+    """Remove any rules matching `exclude_categories` (exact or subdomain) from target categories."""
+    for cat_name, cat_def in categories_cfg.items():
+        if selected_cats is not None and cat_name not in selected_cats:
+            continue
+        excludes = list(cat_def.get("exclude_categories", []))
+        if not excludes or cat_name not in rulesets:
+            continue
+        rs = rulesets[cat_name]
+        excl_suffix: set[str] = set()
+        excl_full: set[str] = set()
+        excl_kw: set[str] = set()
+        excl_rx: set[str] = set()
+        excl_v4: set[str] = set()
+        excl_v6: set[str] = set()
+        for ex_name in excludes:
+            ex_rs = rulesets.get(ex_name)
+            if not ex_rs:
+                continue
+            excl_suffix.update(ex_rs.domain_suffix)
+            excl_full.update(ex_rs.domain_full)
+            excl_kw.update(ex_rs.domain_keyword)
+            excl_rx.update(ex_rs.domain_regex)
+            excl_v4.update(ex_rs.ip_cidr)
+            excl_v6.update(ex_rs.ip_cidr6)
+
+        removed = 0
+        if excl_suffix or excl_full:
+            before = len(rs.domain_suffix)
+            rs.domain_suffix = {d for d in rs.domain_suffix if not _domain_covered_by_suffixes(d, excl_suffix)}
+            removed += before - len(rs.domain_suffix)
+
+            before = len(rs.domain_full)
+            rs.domain_full = {
+                d for d in rs.domain_full
+                if d not in excl_full and not _domain_covered_by_suffixes(d, excl_suffix)
+            }
+            removed += before - len(rs.domain_full)
+
+        if excl_kw:
+            before = len(rs.domain_keyword)
+            rs.domain_keyword -= excl_kw
+            removed += before - len(rs.domain_keyword)
+        if excl_rx:
+            before = len(rs.domain_regex)
+            rs.domain_regex -= excl_rx
+            removed += before - len(rs.domain_regex)
+        if excl_v4:
+            before = len(rs.ip_cidr)
+            rs.ip_cidr -= excl_v4
+            removed += before - len(rs.ip_cidr)
+        if excl_v6:
+            before = len(rs.ip_cidr6)
+            rs.ip_cidr6 -= excl_v6
+            removed += before - len(rs.ip_cidr6)
+
+        if removed > 0 and cat_name in stats_map:
+            stats_map[cat_name].conflict_removed += removed
 
 
 def _merge_composite_categories(
@@ -319,6 +394,9 @@ def run_build(args: argparse.Namespace) -> int:
     for cat in composite_cats:
         if cat in rulesets:
             optimize_ruleset(rulesets[cat], stats_map[cat])
+
+    # Apply explicit category exclusions (`exclude_categories`, e.g. removing Google/Gemini from `ai`, TG from `social`)
+    _apply_exclude_categories(categories_cfg, rulesets, stats_map, selected_cats)
 
     # Snapshot final counts for all categories
     for cat, rs in rulesets.items():

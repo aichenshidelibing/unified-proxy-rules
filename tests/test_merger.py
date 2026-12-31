@@ -454,6 +454,51 @@ class TestProtobufAndExports(unittest.TestCase):
             self.assertFalse((out_dir / "v2ray").exists())
             self.assertFalse((out_dir / "mihomo" / "yaml").exists())
 
+    def test_v2ray_regex_attr_stripped_and_exclude_categories(self) -> None:
+        rs = parse_content(
+            "regexp:^.+\\.awsdns-cn-[0-9]+\\.cn$:@cn\nUSER-AGENT,BadAgent*\n",
+            "direct",
+            format_hint="v2ray_txt",
+        )
+        self.assertEqual(rs.domain_regex, {r"^.+\.awsdns-cn-[0-9]+\.cn$"})
+        self.assertEqual(rs.other_classical, set())
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "config").mkdir()
+            (root / "custom" / "categories").mkdir(parents=True)
+            (root / "custom" / "categories" / "ai.list").write_text(
+                "DOMAIN-SUFFIX,openai.com\nDOMAIN-SUFFIX,gemini.google.com\nDOMAIN-SUFFIX,aistudio.google.com\n",
+                encoding="utf-8",
+            )
+            (root / "custom" / "categories" / "google.list").write_text(
+                "DOMAIN-SUFFIX,google.com\n",
+                encoding="utf-8",
+            )
+            (root / "config" / "sources.json").write_text(
+                json.dumps(
+                    {
+                        "conflict_resolution": {"priority": ["reject", "proxy", "direct"], "mode": "subdomain"},
+                        "categories": {
+                            "google": {"description": "Google", "sources": []},
+                            "ai": {
+                                "description": "AI without Google",
+                                "sources": [],
+                                "exclude_categories": ["google"],
+                            },
+                        },
+                    }
+                ),
+                encoding="utf-8",
+            )
+            out_dir = root / "dist"
+            rc = cli_main(["build", "--repo-root", str(root), "--output", str(out_dir), "--local-only", "--list-only"])
+            self.assertEqual(rc, 0)
+            ai_text = (out_dir / "surge" / "ai.list").read_text(encoding="utf-8")
+            self.assertIn("DOMAIN-SUFFIX,openai.com", ai_text)
+            self.assertNotIn("gemini.google.com", ai_text)
+            self.assertNotIn("aistudio.google.com", ai_text)
+
 
 if __name__ == "__main__":
     unittest.main()

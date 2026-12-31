@@ -20,23 +20,23 @@
 
 ---
 
-## ⭐ 核心大类整合包（推荐优先使用，发布页默认置顶）
+## ⭐ 核心大类整合包（发布页置顶，全部支持 `raw.githubusercontent.com` 直接调用）
 
-在 [GitHub Releases (`latest`)](https://github.com/aichenshidelibing/unified-proxy-rules/releases/tag/latest) 发布页中，以下 **11 个大类整合包**均带有 `00-` ~ `10-` 前缀**默认置顶显示在最上方**（内容与 `rules/clash/<分类名>.list` 完全一致），可直接一键订阅：
+以下 **11 个大类整合包**同步发布在 `main` 分支的 `rules/bundles/` 目录以及 [GitHub Releases (`latest`)](https://github.com/aichenshidelibing/unified-proxy-rules/releases/tag/latest) 最顶部（`00-` ~ `10-` 编号），可直接复制 `raw.githubusercontent.com` 链接调用：
 
-| 发布页置顶文件 | 标准路径 (`rules/clash/`) | 建议策略 | 整合内容说明 |
+| 置顶文件名 | 建议策略 | 整合内容说明 | `raw.githubusercontent.com` 直链 |
 | :--- | :--- | :--- | :--- |
-| **`00-china-all.list`** | `china-all.list` | `DIRECT` 直连 | **国内全量直连整合包**：国内域名(`cn`/`direct` 含 ChinaMax & MetaCubeX CN)、国内 IP(`cnip`)、局域网(`private`/`privateip`)、国内大厂、Apple/Google/Microsoft CN、国内游戏与下载 CDN、PT/BT Tracker、国内测速、**杀毒软件更新(`antivirus`，含卡巴斯基/火绒/360/金山/ESET/Bitdefender/Avast 等)** |
-| **`01-tech.list`** | `tech.list` | `PROXY` 代理 | **科技与开发整合包**：以 GitHub 为核心，聚合 GitLab、模型市场、Skill/MCP 市场、Docker、Cloudflare、AWS/Azure/GCP、Vercel、Netlify、Supabase、npm/PyPI/Go/Rust、JetBrains、StackOverflow、Linux、Notion、学术论文等 |
-| **`02-ai.list`** | `ai.list` | `PROXY` 代理 | **AI 服务整合包**：聚合 OpenAI/ChatGPT、Claude、Gemini、Copilot、Perplexity、xAI/Grok、Cursor、Windsurf、Poe、DeepSeek、Groq、ElevenLabs、Suno、Manus、Midjourney、Civitai、OpenRouter、Mistral、Runway、Dify 等 |
-| **`03-crypto.list`** | `crypto.list` | `PROXY` 代理 | **加密货币整合包**：聚合 Binance、OKX、Bybit、Coinbase、Kraken、Bitget、Gate.io、KuCoin、HTX、MEXC、Upbit、Bitfinex、Hyperliquid、MetaMask、TrustWallet、Phantom、Uniswap、Polymarket、DexScreener、CoinGecko、TradingView 等 |
-| **`04-media.list`** | `media.list` | `PROXY` 代理 | **海外影音流媒整合包**：聚合 YouTube/Music、Netflix、Disney+、Apple TV+/Music、Prime Video、HBO Max、Hulu、Twitch、Spotify、TikTok、Emby、Plex、Crunchyroll、Paramount+、Peacock、SoundCloud、Tidal、DAZN、Abema、BBC、TVB、Viu、巴哈姆特等 |
-| **`05-social.list`** | `social.list` | `PROXY` 代理 | **海外社交媒体整合包**：聚合 Telegram、X/Twitter、Discord、Reddit、Facebook、Instagram、Threads、WhatsApp、LINE、Slack、Zoom、Snapchat、Pinterest、LinkedIn、Bluesky、Mastodon、Signal、Medium、Substack、Patreon 等 |
-| **`06-cdn-captcha.list`** | `cdn-captcha.list` | 洁净节点 / `PROXY` | **CF + CDN + 人机验证三合一**：聚合 `cloudflare` + 各大海外 `cdn` + 各类人机验证 `captcha`，适合指定洁净/住宅 IP 节点减少人机验证弹窗 |
-| **`07-games.list`** | `games.list` | `PROXY` 代理 | **海外游戏平台整合包**：聚合 Steam、Epic、EA、Ubisoft、Blizzard、Riot、PlayStation、Xbox、Nintendo、HoYoverse |
-| **`08-model-markets.list`** | `model-markets.list` | `PROXY` 代理 | **AI 模型市场整合包**：聚合 HuggingFace、Civitai、Kaggle、Ollama、Replicate、OpenRouter、Together、Fireworks、Fal.ai、LM Arena、ModelScope 等 |
-| **`09-skill-markets.list`** | `skill-markets.list` | `PROXY` 代理 | **Skill / Agent / MCP 市场整合包**：聚合 SkillsMP、ClawHub、Smithery、MCP.so、Glama、PulseMCP、Composio、LobeHub、Coze、Dify、n8n、LangSmith 等 |
-| **`10-nsfw.list`** | `nsfw.list` | 代理 / 按需分流 | **18+ / NSFW 全量整合包**：聚合 E-Hentai/ExHentai (`ehentai`)、PlayHorny (`playhorny.com`)、MetaCubeX `category-porn` 全量、18Comic、PicACG、Hanime、nHentai、Kemono/Coomer、MissAV/Jable/JavDB/JavBus、OnlyFans 等 |
+| **`00-china-all.list`** | `DIRECT` 直连 | **国内全量直连整合包**：国内域名(`cn`/`direct` 含 ChinaMax & MetaCubeX CN)、国内 IP(`cnip`)、局域网(`private`/`privateip`)、**国内流媒体(`china-media`)**、国内大厂、Apple/Google/Microsoft CN、国内游戏与下载 CDN、PT/BT Tracker、国内测速、**杀毒软件更新(`antivirus`，含卡巴斯基/火绒/360/金山/ESET/Bitdefender/Avast 等)** | `https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/bundles/00-china-all.list` |
+| **`01-tech.list`** | `PROXY` 代理 | **科技与开发整合包**：以 GitHub 为核心，直接内置**模型市场**（HuggingFace/Civitai/Kaggle/Ollama/Replicate/OpenRouter 等）与 **Skill/MCP 市场**（SkillsMP/ClawHub/Smithery/MCP.so/Glama/Dify/n8n 等），及 GitLab、Docker、Cloudflare、AWS/Azure/GCP、Vercel、Supabase、npm/PyPI/Go/Rust、JetBrains、Linux、Notion 等 | `https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/bundles/01-tech.list` |
+| **`02-ai.list`** | `PROXY` 代理 | **AI 服务整合包（不含 Google/Gemini）**：已自动剔除全部 Google & Gemini 域名，聚合 OpenAI/ChatGPT、Claude、Copilot、Perplexity、xAI/Grok、Cursor、Windsurf、Poe、DeepSeek、Groq、ElevenLabs、Suno、Manus、Midjourney、Civitai、OpenRouter、Mistral、Runway、Dify 等 | `https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/bundles/02-ai.list` |
+| **`03-google-all.list`** | `PROXY` 代理 | **Google 全家桶混合整合包**：聚合 Google 主服务(`google`) + YouTube(`youtube`/`youtubemusic`) + Gemini(`gemini`) + FCM + Google IP（同时提供独立 `google.list`、`youtube.list`、`gemini.list`） | `https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/bundles/03-google-all.list` |
+| **`04-telegram.list`** | `PROXY` 代理 | **Telegram 独立整合包**：已从 `social` 独立拆出，包含 Telegram 全部域名 + 全部服务器 IP 段 | `https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/bundles/04-telegram.list` |
+| **`05-social.list`** | `PROXY` 代理 | **海外社交媒体整合包（不含 TG）**：已剔除 Telegram，聚合 X/Twitter、Discord、Reddit、Facebook、Instagram、Threads、WhatsApp、LINE、Slack、Zoom、Snapchat、Pinterest、LinkedIn、Bluesky、Mastodon、Signal、Medium、Substack、Patreon 等 | `https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/bundles/05-social.list` |
+| **`06-crypto.list`** | `PROXY` 代理 | **加密货币整合包**：聚合 Binance、OKX、Bybit、Coinbase、Kraken、Bitget、Gate.io、KuCoin、HTX、MEXC、Upbit、Bitfinex、Hyperliquid、MetaMask、TrustWallet、Phantom、Uniswap、Polymarket、DexScreener、CoinGecko、TradingView 等 | `https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/bundles/06-crypto.list` |
+| **`07-media.list`** | `PROXY` 代理 | **海外影音流媒整合包**：聚合 YouTube/Music、Netflix、Disney+、Apple TV+/Music、Prime Video、HBO Max、Hulu、Twitch、Spotify、TikTok、Emby、Plex、Crunchyroll、Paramount+、Peacock、SoundCloud、Tidal、DAZN、Abema、BBC、TVB、Viu、巴哈姆特等 | `https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/bundles/07-media.list` |
+| **`08-cdn-captcha.list`** | 洁净节点 / `PROXY` | **CF + CDN + 人机验证三合一**：聚合 `cloudflare` + 各大海外 `cdn` + 各类人机验证 `captcha`，适合指定洁净/住宅 IP 节点减少人机验证弹窗 | `https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/bundles/08-cdn-captcha.list` |
+| **`09-games.list`** | `PROXY` 代理 | **海外游戏平台整合包**：聚合 Steam、Epic、EA、Ubisoft、Blizzard、Riot、PlayStation、Xbox、Nintendo、HoYoverse | `https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/bundles/09-games.list` |
+| **`10-nsfw.list`** | 代理 / 按需分流 | **18+ / NSFW 全量整合包**：聚合 E-Hentai/ExHentai (`ehentai`)、PlayHorny (`playhorny.com` + `nexusgamelab.net` 等)、MetaCubeX `category-porn` 全量、18Comic、PicACG、Hanime、nHentai、Kemono/Coomer、MissAV/Jable/JavDB/JavBus、OnlyFans 等 | `https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/bundles/10-nsfw.list` |
 
 ---
 
@@ -67,7 +67,8 @@
 ```text
 unified-proxy-rules/
 ├── rules/                      # ★ 自动生成的全部合并规则（每 8 小时自动同步更新）
-│   ├── clash/                  # ★ 主力推荐：通用古典 .list（Clash/Mihomo/OpenClash/Surge/Loon/QX/小火箭全兼容，与有效分类严格 1:1）
+│   ├── bundles/                # ★ 11 个置顶大类整合包（00-china-all.list ~ 10-nsfw.list，可直接通过 raw.githubusercontent.com 调用）
+│   ├── clash/                  # ★ 全量 239 个通用古典 .list（Clash/Mihomo/OpenClash/Surge/Loon/QX/小火箭全兼容，与有效分类严格 1:1）
 │   ├── clash-domain/           # Mihomo/Clash 精简 text 格式 .list（+.example.com / CIDR，混合分类自动拆出 *_ip.list）
 │   ├── REPORT.md               # 每次构建的去重、折叠、冲突、跨分类唯一总数与各目录文件数核对表
 │   └── stats.json              # 机器可读统计数据
