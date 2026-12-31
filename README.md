@@ -20,19 +20,23 @@
 
 ---
 
-## 细粒度规则分类总览（100+ 细分规则集）
+## 细粒度规则分类总览（230+ 独立 APP 与组合总表，统一 `.list` 后缀）
 
-| 分组 | 包含分类 |
-| :--- | :--- |
-| **核心综合与广告防泄漏** | `reject`（全量广告）、`reject-lite`（轻量广告）、`privacy`（隐私遥测）、`httpdns-cn`（国内 HTTPDNS 拦截）、`proxy`、`direct`、`gfw`、`tld-not-cn`、`cn`、`cn-lite` |
-| **局域网与基础 IP/进程** | `private`、`privateip`、`cnip`、`applications` |
-| **AI 平台细分** | `ai`（总集）、`openai`、`claude`、`gemini`、`copilot`、`perplexity`、`xai`、`cursor`、`huggingface` |
-| **社交与通讯** | `telegram`、`telegramip`、`twitter`、`twitterip`、`discord`、`reddit`、`facebook`、`facebookip`、`instagram`、`whatsapp`、`line`、`slack`、`zoom` |
-| **科技大厂 / 云与开发** | `google`（全量海外）、`google-cn`、`googlefcm`、`googleip`、`apple`（全量海外）、`apple-cn`、`icloud`、`microsoft`（全量海外）、`microsoft-cn`、`onedrive`、`github`、`gitlab`、`dev`、`docker`、`cloudflare`、`cloudflareip`、`aws`、`vercel`、`amazon`、`paypal`、`scholar`、`wikimedia`、`notion`、`adobe`、`crypto` |
-| **流媒体与二次元** | `media`、`youtube`、`netflix`、`netflixip`、`disney`、`appletv`、`primevideo`、`max`、`hulu`、`twitch`、`spotify`、`tiktok`、`bilibili`、`biliintl`、`bahamut`、`niconico`、`pixiv`、`iptv-cn` |
-| **游戏平台与下载 CDN** | `games`、`games-cn`、`steam`、`steam-cn`、`steam-cdn`、`game-download-cdn`、`epic`、`ea`、`ubisoft`、`blizzard`、`riot`、`playstation`、`xbox`、`nintendo`、`hoyoverse` |
-| **国内大厂细分** | `wechat`、`tencent`、`alibaba`、`bytedance`、`douyin`、`baidu`、`jd`、`netease`、`xiaomi`、`huawei`、`iqiyi`、`youku` |
-| **网络工具与辅助** | `encrypted-dns`、`fakeip-filter`、`networktest`、`speedtest`、`trackerslist`、`tailscale-stun`、`talkatone` |
+> 所有分类在 `rules/clash/<分类名>.list` 下**统一使用 `.list` 后缀**。每个大类既提供**各 APP 独立 `.list`**，也提供自动去重合并后的**大类组合总表**（`crypto.list`、`tech.list`、`model-markets.list`、`skill-markets.list`、`ai.list`、`media.list`、`social.list`、`games.list`）。
+
+| 分组 | 组合总表 | 包含独立分类（均为 `<分类名>.list`） |
+| :--- | :--- | :--- |
+| **核心综合与广告防泄漏** | `reject` / `proxy` / `direct` | `reject`、`reject-lite`、`privacy`、`httpdns-cn`、`proxy`、`direct`、`gfw`、`tld-not-cn`、`cn`、`cn-lite` |
+| **局域网与基础 IP/进程** | — | `private`、`privateip`、`cnip`、`applications` |
+| **加密货币（交易所/钱包/DeFi/行情）** | **`crypto.list`** | `binance`、`okx`、`bybit`、`coinbase`、`kraken`、`bitget`、`gateio`、`kucoin`、`htx`、`mexc`、`upbit`、`bitfinex`、`bitflyer`、`deribit`、`crypto-com`、`hyperliquid`、`metamask`、`trustwallet`、`phantom`、`uniswap`、`ethereum`、`opensea`、`polymarket`、`dexscreener`、`coingecko`、`coinmarketcap`、`etherscan`、`tradingview` |
+| **科技 / 开发（GitHub / 模型市场 / Skill 市场 / 云）** | **`tech.list`** / **`model-markets.list`** / **`skill-markets.list`** | `github`、`gitlab`、`bitbucket`、`dev`、`huggingface`、`civitai`、`kaggle`、`ollama`、`replicate`、`openrouter`、`model-markets`、`skill-markets`、`docker`、`cloudflare`、`cloudflareip`、`aws`、`azure`、`gcp`、`vercel`、`netlify`、`supabase`、`digitalocean`、`vultr`、`heroku`、`oracle`、`npmjs`、`pypi`、`golang`、`rust`、`jetbrains`、`stackoverflow`、`kubernetes`、`hashicorp`、`homebrew`、`atlassian`、`figma`、`linear`、`replit`、`sentry`、`nvidia`、`linux`、`mozilla`、`notion`、`scholar`、`wikimedia` |
+| **AI 平台细分** | **`ai.list`** | `openai`、`claude`、`gemini`、`copilot`、`perplexity`、`xai`、`cursor`、`windsurf`、`poe`、`deepseek`、`groq`、`elevenlabs`、`suno`、`manus`、`meta-ai`、`midjourney`、`civitai`、`openrouter`、`mistral`、`cohere`、`runway`、`characterai`、`dify`、`ollama`、`replicate`、`huggingface` |
+| **影音流媒与二次元** | **`media.list`** | `youtube`、`youtubemusic`、`netflix`、`netflixip`、`disney`、`appletv`、`applemusic`、`primevideo`、`max`、`hulu`、`twitch`、`spotify`、`tiktok`、`biliintl`、`bahamut`、`niconico`、`pixiv`、`paramount`、`peacock`、`crunchyroll`、`vimeo`、`soundcloud`、`deezer`、`tidal`、`pandora`、`emby`、`plex`、`dazn`、`abema`、`bbc`、`tvb`、`viu`、`kkbox`、`kktv`、`hamivideo`、`litv`、`kick`、`rumble`、`mubi`、`dailymotion`（国内：`bilibili`、`iptv-cn`） |
+| **社交媒体与即时通讯** | **`social.list`** | `telegram`、`telegramip`、`twitter`、`twitterip`、`discord`、`reddit`、`facebook`、`facebookip`、`instagram`、`threads`、`whatsapp`、`line`、`slack`、`zoom`、`snapchat`、`pinterest`、`linkedin`、`tumblr`、`bluesky`、`mastodon`、`signal`、`viber`、`kakao`、`clubhouse`、`quora`、`medium`、`substack`、`patreon`、`messenger`、`teams` |
+| **科技巨头通用服务** | — | `google`、`google-cn`、`googlefcm`、`googleip`、`apple`、`apple-cn`、`icloud`、`microsoft`、`microsoft-cn`、`onedrive`、`amazon`、`paypal`、`adobe` |
+| **游戏平台与下载 CDN** | **`games.list`** | `games-cn`、`steam`、`steam-cn`、`steam-cdn`、`game-download-cdn`、`epic`、`ea`、`ubisoft`、`blizzard`、`riot`、`playstation`、`xbox`、`nintendo`、`hoyoverse` |
+| **国内大厂细分** | — | `wechat`、`tencent`、`alibaba`、`bytedance`、`douyin`、`baidu`、`jd`、`netease`、`xiaomi`、`huawei`、`iqiyi`、`youku` |
+| **网络工具与辅助** | — | `encrypted-dns`、`fakeip-filter`、`networktest`、`speedtest`、`trackerslist`、`tailscale-stun`、`talkatone` |
 
 ---
 

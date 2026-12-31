@@ -364,6 +364,57 @@ class TestProtobufAndExports(unittest.TestCase):
             self.assertEqual(sb_direct["rules"][0]["domain_suffix"], ["china.cn"])
             self.assertEqual(sb_direct["rules"][0]["ip_cidr"], ["1.0.0.0/23"])
 
+    def test_composite_include_categories(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "config").mkdir()
+            (root / "custom" / "categories").mkdir(parents=True)
+            (root / "custom" / "categories" / "binance.list").write_text(
+                "DOMAIN-SUFFIX,binance.com\nDOMAIN-SUFFIX,sub.binance.com\n",
+                encoding="utf-8",
+            )
+            (root / "custom" / "categories" / "okx.list").write_text(
+                "DOMAIN-SUFFIX,okx.com\n",
+                encoding="utf-8",
+            )
+            (root / "config" / "sources.json").write_text(
+                json.dumps(
+                    {
+                        "conflict_resolution": {"priority": ["reject", "proxy", "direct"], "mode": "subdomain"},
+                        "categories": {
+                            "binance": {"description": "Binance", "sources": []},
+                            "okx": {"description": "OKX", "sources": []},
+                            "crypto": {
+                                "description": "Composite Crypto",
+                                "sources": [],
+                                "include_categories": ["binance", "okx"],
+                            },
+                        },
+                    }
+                ),
+                encoding="utf-8",
+            )
+            out_dir = root / "dist"
+            rc_build = cli_main(
+                [
+                    "build",
+                    "--repo-root",
+                    str(root),
+                    "--output",
+                    str(out_dir),
+                    "--local-only",
+                    "--skip-compile",
+                ]
+            )
+            self.assertEqual(rc_build, 0)
+            rc_verify = cli_main(["verify", "--output", str(out_dir)])
+            self.assertEqual(rc_verify, 0)
+
+            crypto_list = (out_dir / "surge" / "crypto.list").read_text(encoding="utf-8")
+            self.assertIn("DOMAIN-SUFFIX,binance.com", crypto_list)
+            self.assertIn("DOMAIN-SUFFIX,okx.com", crypto_list)
+            self.assertNotIn("DOMAIN-SUFFIX,sub.binance.com", crypto_list)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -1,0 +1,12 @@
+# Google Cloud Platform (GCP)
+DOMAIN-SUFFIX,cloud.google.com
+DOMAIN-SUFFIX,googleapis.com
+DOMAIN-SUFFIX,gcr.io
+DOMAIN-SUFFIX,pkg.dev
+DOMAIN-SUFFIX,run.app
+DOMAIN-SUFFIX,cloudfunctions.net
+DOMAIN-SUFFIX,appspot.com
+DOMAIN-SUFFIX,firebase.google.com
+DOMAIN-SUFFIX,firebaseapp.com
+DOMAIN-SUFFIX,firebaseio.com
+DOMAIN-SUFFIX,web.app

@@ -1,0 +1,27 @@
+# 模型市场与权重/推理平台补充域名（与 huggingface/civitai/kaggle/ollama/replicate/openrouter 聚合）
+DOMAIN-SUFFIX,modelscope.ai
+DOMAIN-SUFFIX,modelscope.cn
+DOMAIN-SUFFIX,together.ai
+DOMAIN-SUFFIX,together.xyz
+DOMAIN-SUFFIX,fireworks.ai
+DOMAIN-SUFFIX,fal.ai
+DOMAIN-SUFFIX,fal.media
+DOMAIN-SUFFIX,lmarena.ai
+DOMAIN-SUFFIX,lmsys.org
+DOMAIN-SUFFIX,tensor.art
+DOMAIN-SUFFIX,seaart.ai
+DOMAIN-SUFFIX,liblib.art
+DOMAIN-SUFFIX,prompthero.com
+DOMAIN-SUFFIX,promptbase.com
+DOMAIN-SUFFIX,deepinfra.com
+DOMAIN-SUFFIX,siliconflow.com
+DOMAIN-SUFFIX,novita.ai
+DOMAIN-SUFFIX,hyperbolic.xyz
+DOMAIN-SUFFIX,cerebras.ai
+DOMAIN-SUFFIX,sambanova.ai
+DOMAIN-SUFFIX,baseten.co
+DOMAIN-SUFFIX,modal.com
+DOMAIN-SUFFIX,runpod.io
+DOMAIN-SUFFIX,vast.ai
+DOMAIN-SUFFIX,lambdalabs.com
+DOMAIN-SUFFIX,weights.gg

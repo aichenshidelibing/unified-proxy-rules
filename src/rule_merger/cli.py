@@ -75,6 +75,71 @@ def _collect_local_custom_sources(repo_root: Path) -> tuple[list[SourceSpec], di
     return normal, force
 
 
+def _expand_selected_categories(
+    categories_cfg: dict,
+    selected_cats: set[str] | None,
+) -> set[str] | None:
+    """Transitively expand `--categories` to include all `include_categories` dependencies."""
+    if selected_cats is None:
+        return None
+    expanded = set(selected_cats)
+    queue = list(selected_cats)
+    while queue:
+        cur = queue.pop()
+        cat_def = categories_cfg.get(cur, {})
+        for child in cat_def.get("include_categories", []):
+            if child not in expanded:
+                expanded.add(child)
+                queue.append(child)
+    return expanded
+
+
+def _merge_composite_categories(
+    categories_cfg: dict,
+    rulesets: dict[str, RuleSet],
+    stats_map: dict[str, CategoryStats],
+    selected_cats: set[str] | None,
+) -> None:
+    """Resolve `include_categories` in topological order so composite groups aggregate members."""
+    resolved: set[str] = set()
+    visiting: set[str] = set()
+
+    def _resolve(cat_name: str) -> None:
+        if cat_name in resolved:
+            return
+        if cat_name in visiting:
+            raise ValueError(f"Circular include_categories dependency detected at `{cat_name}`")
+        cat_def = categories_cfg.get(cat_name)
+        if not cat_def:
+            resolved.add(cat_name)
+            return
+        includes = list(cat_def.get("include_categories", []))
+        if not includes:
+            resolved.add(cat_name)
+            return
+
+        visiting.add(cat_name)
+        if cat_name not in rulesets:
+            rulesets[cat_name] = RuleSet(name=cat_name)
+            stats_map[cat_name] = CategoryStats(name=cat_name)
+
+        for child in includes:
+            _resolve(child)
+            child_rs = rulesets.get(child)
+            if child_rs is not None and child_rs.total_rules > 0:
+                rulesets[cat_name].merge_from(child_rs)
+                stats_map[cat_name].sources_loaded += 1
+
+        visiting.remove(cat_name)
+        resolved.add(cat_name)
+
+    for cat_name, cat_def in categories_cfg.items():
+        if selected_cats is not None and cat_name not in selected_cats:
+            continue
+        if cat_def.get("include_categories"):
+            _resolve(cat_name)
+
+
 def run_build(args: argparse.Namespace) -> int:
     repo_root = Path(args.repo_root).resolve()
     config_path = Path(args.config)
@@ -85,25 +150,31 @@ def run_build(args: argparse.Namespace) -> int:
         out_dir = repo_root / out_dir
 
     cfg = _load_config(config_path)
-    selected_cats = (
+    categories_cfg: dict = cfg.get("categories", {})
+    raw_selected = (
         {c.strip() for c in args.categories.split(",") if c.strip()}
         if args.categories
         else None
     )
+    selected_cats = _expand_selected_categories(categories_cfg, raw_selected)
 
     specs: list[SourceSpec] = []
-    categories_cfg: dict = cfg.get("categories", {})
+    seen_local_keys: set[tuple[str, str]] = set()
 
     if not args.local_only:
         for cat_name, cat_def in categories_cfg.items():
             if selected_cats is not None and cat_name not in selected_cats:
                 continue
             for src in cat_def.get("sources", []):
+                local_path = src.get("path")
+                if local_path:
+                    norm_local = str((repo_root / local_path).resolve()) if not Path(local_path).is_absolute() else str(Path(local_path).resolve())
+                    seen_local_keys.add((cat_name, norm_local))
                 specs.append(
                     SourceSpec(
                         category=cat_name,
                         url=src.get("url"),
-                        local_path=src.get("path"),
+                        local_path=local_path,
                         format_hint=src.get("format", "auto"),
                         label=src.get("name", ""),
                         optional=bool(src.get("optional", False)),
@@ -120,8 +191,14 @@ def run_build(args: argparse.Namespace) -> int:
     )
 
     for s in local_normal + secret_normal:
-        if selected_cats is None or s.category in selected_cats:
-            specs.append(s)
+        if selected_cats is not None and s.category not in selected_cats:
+            continue
+        if s.local_path:
+            norm_local = str(Path(s.local_path).resolve())
+            if (s.category, norm_local) in seen_local_keys:
+                continue
+            seen_local_keys.add((s.category, norm_local))
+        specs.append(s)
 
     force_specs_flat: list[SourceSpec] = []
     for cat in ("direct", "proxy", "reject"):
@@ -195,6 +272,9 @@ def run_build(args: argparse.Namespace) -> int:
             continue
         parsed = parse_content(res.content, category_name=res.spec.category, format_hint=res.spec.format_hint)
         force_overrides[target].merge_from(parsed)
+
+    # Resolve composite categories (`include_categories`) before optimization
+    _merge_composite_categories(categories_cfg, rulesets, stats_map, selected_cats)
 
     # Optimize each category independently (dedup + subdomain tree collapse + CIDR merge)
     print(f"[build] Optimizing {len(rulesets)} categories...")

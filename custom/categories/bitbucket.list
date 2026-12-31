@@ -1,0 +1,4 @@
+# Bitbucket 代码托管
+DOMAIN-SUFFIX,bitbucket.org
+DOMAIN-SUFFIX,bitbucket.io
+DOMAIN-SUFFIX,bitbucket-pipelines.prod.public.atl-paas.net

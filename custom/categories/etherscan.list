@@ -1,0 +1,11 @@
+# Etherscan 及主流多链区块浏览器
+DOMAIN-SUFFIX,etherscan.io
+DOMAIN-SUFFIX,bscscan.com
+DOMAIN-SUFFIX,polygonscan.com
+DOMAIN-SUFFIX,arbiscan.io
+DOMAIN-SUFFIX,basescan.org
+DOMAIN-SUFFIX,optimistic.etherscan.io
+DOMAIN-SUFFIX,tronscan.org
+DOMAIN-SUFFIX,tonscan.org
+DOMAIN-SUFFIX,blockchair.com
+DOMAIN-SUFFIX,mempool.space
