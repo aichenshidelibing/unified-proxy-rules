@@ -2,7 +2,7 @@
 
 [![Build and Publish Unified Proxy Rules](https://github.com/aichenshidelibing/unified-proxy-rules/actions/workflows/build-rules.yml/badge.svg)](https://github.com/aichenshidelibing/unified-proxy-rules/actions/workflows/build-rules.yml)
 
-自动聚合、深度去重、防泄漏冲突消解并发布**全平台细粒度代理分流规则集**。所有合并后的规则文件**全部以展开单文件直接发布（全仓库与 Release 均零压缩包）**，**Clash / Mihomo / OpenClash / Surge / Loon / Quantumult X / Shadowrocket 统一优先使用 `.list` 格式**，同时完整兼容 `.yaml`、sing-box `.json`/`.srs`、V2Ray `.txt`/`geosite.dat`/`geoip.dat` 及 Mihomo `.mrs`。
+自动聚合、深度去重、防泄漏冲突消解并发布**全量 `.list` 细粒度代理分流规则集**。所有合并后的规则文件**全部统一为展开的 `.list` 单文件发布（零压缩包、不生成 `.mrs` / `.srs` / `.dat` 二进制文件）**，开箱即用兼容 **Clash / Mihomo / OpenClash / Surge / Loon / Quantumult X / Shadowrocket**。
 
 ---
 
@@ -40,39 +40,34 @@
 
 ---
 
-## 仓库目录结构（零压缩包，直接浏览或订阅）
+## 仓库目录结构（纯 `.list` 展开单文件，零压缩包）
 
 ```text
 unified-proxy-rules/
 ├── rules/                      # ★ 自动生成的全部合并规则（每 8 小时自动同步更新）
 │   ├── clash/                  # ★ 主力推荐：通用古典 .list（Clash/Mihomo/OpenClash/Surge/Loon/QX/小火箭全兼容，与有效分类严格 1:1）
 │   ├── clash-domain/           # Mihomo/Clash 精简 text 格式 .list（+.example.com / CIDR，混合分类自动拆出 *_ip.list）
-│   ├── clash-yaml/             # Clash / Mihomo YAML 格式 .yaml（兼容旧版 Clash）
-│   ├── sing-box/               # sing-box Rule-Set JSON 格式 .json
-│   ├── v2ray/
-│   │   ├── txt/                # V2Ray / Xray 纯文本域名列表 .txt
-│   │   └── ip/                 # V2Ray / Xray 纯文本 IP 列表 .txt
 │   ├── REPORT.md               # 每次构建的去重、折叠、冲突、跨分类唯一总数与各目录文件数核对表
 │   └── stats.json              # 机器可读统计数据
-├── config/sources.json         # 上游数据源清单与冲突优先级配置
+├── config/sources.json         # 上游数据源清单、组合总表与冲突优先级配置
 ├── custom/                     # 个人补充规则与最高优先级强制覆盖规则（详见 custom/README.md）
 └── examples/                   # 开箱即用的各客户端配置模板
 ```
 
-> **二进制格式与零压缩包发布**：`geosite.dat`、`geoip.dat`、sing-box `.srs` 与 Mihomo `.mrs` 均以**未压缩单文件**同步发布到 [`release` 分支](https://github.com/aichenshidelibing/unified-proxy-rules/tree/release) 和 [GitHub Releases (`latest`)](https://github.com/aichenshidelibing/unified-proxy-rules/releases/tag/latest)，不产生任何 `.tar.gz` 或 `.zip` 压缩包。
+> **纯 `.list` 发布**：[`release` 分支](https://github.com/aichenshidelibing/unified-proxy-rules/tree/release) 与 [GitHub Releases (`latest`)](https://github.com/aichenshidelibing/unified-proxy-rules/releases/tag/latest) 均只发布展开的 `.list` 文件与校验元数据，不生成 `.mrs` / `.srs` / `.dat` 及任何压缩包。
 
 ---
 
-## 订阅直链地址（以 `.list` 为例）
+## 订阅直链地址（全 `.list`）
 
-- **GitHub Raw（`main` 分支）**：
+- **GitHub Raw（`main` 分支，通用古典 `.list`）**：
   `https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/clash/<分类名>.list`
 - **jsDelivr CDN 加速（国内网络推荐）**：
   `https://fastly.jsdelivr.net/gh/aichenshidelibing/unified-proxy-rules@main/rules/clash/<分类名>.list`
 - **Mihomo/Clash `domain`/`ipcidr` 精简 `.list`**：
   `https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/clash-domain/<分类名>.list`
-- **二进制单文件（`geosite.dat` / `geoip.dat` / `<分类名>.srs` / `<分类名>.mrs`）**：
-  `https://github.com/aichenshidelibing/unified-proxy-rules/releases/download/latest/<文件名>`
+- **GitHub Releases 单文件 `.list`**：
+  `https://github.com/aichenshidelibing/unified-proxy-rules/releases/download/latest/<分类名>.list`
 
 完整客户端配置模板见 [`examples/`](examples/)：
 - Clash / Mihomo / OpenClash（`.list`）：[`examples/mihomo-rule-providers.yaml`](examples/mihomo-rule-providers.yaml)

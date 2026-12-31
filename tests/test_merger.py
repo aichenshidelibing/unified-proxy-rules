@@ -415,6 +415,45 @@ class TestProtobufAndExports(unittest.TestCase):
             self.assertIn("DOMAIN-SUFFIX,okx.com", crypto_list)
             self.assertNotIn("DOMAIN-SUFFIX,sub.binance.com", crypto_list)
 
+    def test_list_only_mode_emits_zero_mrs_or_srs(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "config").mkdir()
+            (root / "custom" / "categories").mkdir(parents=True)
+            (root / "custom" / "categories" / "github.list").write_text(
+                "DOMAIN-SUFFIX,github.com\n",
+                encoding="utf-8",
+            )
+            (root / "config" / "sources.json").write_text(
+                json.dumps(
+                    {
+                        "conflict_resolution": {"priority": ["reject", "proxy", "direct"], "mode": "subdomain"},
+                        "categories": {"github": {"description": "GitHub", "sources": []}},
+                    }
+                ),
+                encoding="utf-8",
+            )
+            out_dir = root / "dist"
+            rc_build = cli_main(
+                [
+                    "build",
+                    "--repo-root",
+                    str(root),
+                    "--output",
+                    str(out_dir),
+                    "--local-only",
+                    "--list-only",
+                ]
+            )
+            self.assertEqual(rc_build, 0)
+            rc_verify = cli_main(["verify", "--output", str(out_dir), "--list-only"])
+            self.assertEqual(rc_verify, 0)
+            self.assertTrue((out_dir / "surge" / "github.list").exists())
+            self.assertTrue((out_dir / "mihomo" / "text" / "github.list").exists())
+            self.assertFalse((out_dir / "sing-box").exists())
+            self.assertFalse((out_dir / "v2ray").exists())
+            self.assertFalse((out_dir / "mihomo" / "yaml").exists())
+
 
 if __name__ == "__main__":
     unittest.main()

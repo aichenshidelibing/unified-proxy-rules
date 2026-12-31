@@ -84,14 +84,16 @@ def compile_v2ray_dat(rulesets: dict[str, RuleSet], out_dir: Path) -> tuple[int,
 
 
 def write_sha256sums(out_dir: Path) -> Path:
-    """Generate `SHA256SUMS.txt` for all binary artifacts (`.dat`, `.mrs`, `.srs`)."""
-    binaries: list[Path] = []
+    """Generate `SHA256SUMS.txt` for compiled binaries, or `.list` files in `--list-only` mode."""
+    targets: list[Path] = []
     for ext in ("*.dat", "*.mrs", "*.srs"):
-        binaries.extend(out_dir.rglob(ext))
-    binaries = sorted(set(binaries))
+        targets.extend(out_dir.rglob(ext))
+    if not targets:
+        targets.extend(out_dir.rglob("*.list"))
+    targets = sorted(set(targets))
 
     lines: list[str] = []
-    for path in binaries:
+    for path in targets:
         digest = hashlib.sha256(path.read_bytes()).hexdigest()
         rel = path.relative_to(out_dir).as_posix()
         lines.append(f"{digest}  {rel}")

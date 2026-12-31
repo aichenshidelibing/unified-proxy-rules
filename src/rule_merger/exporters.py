@@ -307,11 +307,47 @@ def export_surge_list(rs: RuleSet, out_dir: Path, timestamp: str) -> Path | None
     return out_path
 
 
+def export_mihomo_text_only(rs: RuleSet, out_dir: Path, timestamp: str) -> None:
+    """Export only Mihomo plain text `.list` files (`+.domain` / CIDR) without YAML/MRS."""
+    text_dir = out_dir / "mihomo" / "text"
+    behavior = rs.primary_behavior()
+    domain_items = _build_mihomo_domain_items(rs)
+    ip_items = _build_mihomo_ip_items(rs)
+
+    if behavior == "domain" and domain_items:
+        _write_text_lines(
+            text_dir / f"{rs.name}.list",
+            _header_lines(rs.name, "mihomo-domain-text", len(domain_items), timestamp),
+            domain_items,
+        )
+    elif behavior == "ipcidr" and ip_items:
+        _write_text_lines(
+            text_dir / f"{rs.name}.list",
+            _header_lines(rs.name, "mihomo-ipcidr-text", len(ip_items), timestamp),
+            ip_items,
+        )
+    else:
+        if domain_items:
+            _write_text_lines(
+                text_dir / f"{rs.name}.list",
+                _header_lines(rs.name, "mihomo-domain-text", len(domain_items), timestamp),
+                domain_items,
+            )
+        if ip_items:
+            ip_text_name = f"{rs.name}_ip.list" if domain_items else f"{rs.name}.list"
+            _write_text_lines(
+                text_dir / ip_text_name,
+                _header_lines(f"{rs.name}_ip", "mihomo-ipcidr-text", len(ip_items), timestamp),
+                ip_items,
+            )
+
+
 def export_all_formats(
     rulesets: dict[str, RuleSet],
     out_dir: Path,
+    list_only: bool = False,
 ) -> tuple[list[MihomoCompileTarget], list[Path]]:
-    """Export all categories to all 4 ecosystems. Returns compile targets for binary compilers."""
+    """Export all categories. When `list_only=True`, emit only `.list` files."""
     # Keep rule file headers deterministic (timestamp is recorded in REPORT.md and stats.json)
     timestamp = ""
     mihomo_targets: list[MihomoCompileTarget] = []
@@ -320,6 +356,10 @@ def export_all_formats(
     for name in sorted(rulesets.keys()):
         rs = rulesets[name]
         if rs.total_rules == 0:
+            continue
+        if list_only:
+            export_surge_list(rs, out_dir, timestamp)
+            export_mihomo_text_only(rs, out_dir, timestamp)
             continue
         mihomo_targets.extend(export_mihomo(rs, out_dir, timestamp))
         sb_path = export_singbox(rs, out_dir)

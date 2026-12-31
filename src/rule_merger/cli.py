@@ -322,14 +322,18 @@ def run_build(args: argparse.Namespace) -> int:
             ov_rs.snapshot_stats(st)
             stats_map[fname] = st
 
-    # Export all text / YAML / JSON formats
-    print(f"[build] Exporting rulesets to {out_dir}...")
+    # Export text / YAML / JSON formats (or pure `.list` when `--list-only` is set)
+    list_only = bool(getattr(args, "list_only", False))
+    print(f"[build] Exporting rulesets to {out_dir} (list_only={list_only})...")
     out_dir.mkdir(parents=True, exist_ok=True)
-    mihomo_targets, singbox_json_paths = export_all_formats(rulesets, out_dir)
+    mihomo_targets, singbox_json_paths = export_all_formats(rulesets, out_dir, list_only=list_only)
 
-    # Compile binary formats
+    # Compile binary formats (disabled in `--list-only` or `--skip-compile` mode)
     compile_summary: dict[str, str] = {}
-    if args.skip_compile:
+    if list_only:
+        compile_summary["Mode"] = "pure `.list` only (no .mrs / .srs / .dat)"
+        write_sha256sums(out_dir)
+    elif args.skip_compile:
         compile_summary["V2Ray (.dat)"] = "skipped (--skip-compile)"
         compile_summary["Mihomo (.mrs)"] = "skipped (--skip-compile)"
         compile_summary["sing-box (.srs)"] = "skipped (--skip-compile)"
@@ -379,6 +383,9 @@ def run_verify(args: argparse.Namespace) -> int:
         for f in out_dir.rglob("*"):
             if f.is_file() and f.name.lower().endswith(archive_exts):
                 errors.append(f"Unexpected archive file found in output: {f.relative_to(out_dir)}")
+            if getattr(args, "list_only", False) and f.is_file() and f.suffix.lower() in (".mrs", ".srs", ".dat", ".yaml", ".json", ".txt"):
+                if f.name not in ("stats.json", "SHA256SUMS.txt"):
+                    errors.append(f"Non-.list rule file found in --list-only output: {f.relative_to(out_dir)}")
 
         surge_dir = out_dir / "surge"
         for cat_entry in stats.get("categories", []):
@@ -469,6 +476,7 @@ def build_parser() -> argparse.ArgumentParser:
     pb.add_argument("--retries", type=int, default=3, help="HTTP retry attempts.")
     pb.add_argument("--cache-ttl", type=int, default=0, help="Local HTTP cache TTL in seconds (0=off).")
     pb.add_argument("--skip-compile", action="store_true", help="Skip binary compilation (.mrs/.srs/.dat).")
+    pb.add_argument("--list-only", action="store_true", help="Export only .list files (no .mrs/.srs/.dat/.yaml/.json/.txt).")
     pb.add_argument("--local-only", action="store_true", help="Only process local custom/ files (offline test).")
     pb.add_argument("--strict", action="store_true", help="Exit non-zero if any required source fails.")
     pb.add_argument("--mihomo-bin", default=None, help="Explicit path to mihomo binary.")
@@ -481,6 +489,11 @@ def build_parser() -> argparse.ArgumentParser:
         "--allow-partial",
         action="store_true",
         help="Do not fail verification if a category had failed optional sources.",
+    )
+    pv.add_argument(
+        "--list-only",
+        action="store_true",
+        help="Enforce pure .list output (disallow .mrs/.srs/.dat/.yaml/.json/.txt rule files).",
     )
     pv.set_defaults(func=run_verify)
 
