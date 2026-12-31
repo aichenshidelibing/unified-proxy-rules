@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 06:39:47 UTC",
+  "updated_at": "2026-12-31 06:55:05 UTC",
   "conflict_priority": [
     "reject",
     "proxy",
@@ -10,8 +10,8 @@
     "Mode": "pure `.list` only (no .mrs / .srs / .dat)"
   },
   "exported_files": {
-    "clash_list": 232,
-    "clash_domain_list": 239,
+    "clash_list": 235,
+    "clash_domain_list": 242,
     "clash_yaml": 0,
     "mihomo_mrs": 0,
     "singbox_json": 0,
@@ -20,16 +20,16 @@
     "v2ray_ip": 0
   },
   "totals": {
-    "categories": 232,
-    "active_categories": 232,
+    "categories": 235,
+    "active_categories": 235,
     "sources_failed": 0,
-    "raw_entries": 1382306,
-    "exact_duplicates_removed": 819494,
-    "subdomain_collapsed": 8056,
+    "raw_entries": 1383278,
+    "exact_duplicates_removed": 819866,
+    "subdomain_collapsed": 8066,
     "cidr_collapsed": 3574,
     "conflict_removed": 4865,
-    "final_entries": 546116,
-    "reduction_percent": 60.49
+    "final_entries": 546706,
+    "reduction_percent": 60.48
   },
   "categories": [
     {
@@ -644,6 +644,75 @@
       "breakdown": {
         "domain_suffix": 919,
         "domain_full": 6,
+        "domain_wildcard": 0,
+        "domain_keyword": 0,
+        "domain_regex": 0,
+        "ip_cidr": 0,
+        "ip_cidr6": 0,
+        "process_name": 0,
+        "other_classical": 0
+      }
+    },
+    {
+      "name": "captcha",
+      "sources_loaded": 4,
+      "sources_failed": 0,
+      "raw_entries": 101,
+      "invalid_entries": 0,
+      "after_exact_dedup": 77,
+      "subdomain_collapsed": 3,
+      "cidr_collapsed": 0,
+      "conflict_removed": 0,
+      "final_total": 74,
+      "breakdown": {
+        "domain_suffix": 71,
+        "domain_full": 3,
+        "domain_wildcard": 0,
+        "domain_keyword": 0,
+        "domain_regex": 0,
+        "ip_cidr": 0,
+        "ip_cidr6": 0,
+        "process_name": 0,
+        "other_classical": 0
+      }
+    },
+    {
+      "name": "cdn",
+      "sources_loaded": 7,
+      "sources_failed": 0,
+      "raw_entries": 347,
+      "invalid_entries": 0,
+      "after_exact_dedup": 223,
+      "subdomain_collapsed": 1,
+      "cidr_collapsed": 0,
+      "conflict_removed": 0,
+      "final_total": 222,
+      "breakdown": {
+        "domain_suffix": 222,
+        "domain_full": 0,
+        "domain_wildcard": 0,
+        "domain_keyword": 0,
+        "domain_regex": 0,
+        "ip_cidr": 0,
+        "ip_cidr6": 0,
+        "process_name": 0,
+        "other_classical": 0
+      }
+    },
+    {
+      "name": "cdn-captcha",
+      "sources_loaded": 3,
+      "sources_failed": 0,
+      "raw_entries": 524,
+      "invalid_entries": 0,
+      "after_exact_dedup": 300,
+      "subdomain_collapsed": 6,
+      "cidr_collapsed": 0,
+      "conflict_removed": 0,
+      "final_total": 294,
+      "breakdown": {
+        "domain_suffix": 291,
+        "domain_full": 3,
         "domain_wildcard": 0,
         "domain_keyword": 0,
         "domain_regex": 0,
@@ -5370,8 +5439,8 @@
     }
   ],
   "unique_totals": {
-    "total_unique": 411023,
-    "domains": 390905,
+    "total_unique": 411102,
+    "domains": 390984,
     "ips": 20010,
     "process_and_other": 108
   }
