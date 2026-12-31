@@ -1,6 +1,6 @@
 # NAME: max
 # FORMAT: surge-classical-list
-# RULES: 65
+# RULES: 66
 DOMAIN-SUFFIX,beforeigners.com
 DOMAIN-SUFFIX,brightline.tv
 DOMAIN-SUFFIX,cinemax.com
@@ -66,3 +66,4 @@ DOMAIN-SUFFIX,homeboxoffice.com
 DOMAIN-SUFFIX,max.com
 DOMAIN-SUFFIX,maxgo.com
 DOMAIN-SUFFIX,redbyhbo.com
+DOMAIN,d1mgq2hv32qvw2.cloudfront.net

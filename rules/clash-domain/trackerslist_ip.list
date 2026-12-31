@@ -1,0 +1,6 @@
+# NAME: trackerslist_ip
+# FORMAT: mihomo-ipcidr-text
+# RULES: 3
+52.58.128.163/32
+207.241.226.111/32
+207.241.231.226/32

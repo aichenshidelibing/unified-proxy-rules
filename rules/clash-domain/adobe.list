@@ -1,6 +1,6 @@
 # NAME: adobe
 # FORMAT: mihomo-domain-text
-# RULES: 128
+# RULES: 141
 +.10xfotolia.com
 +.2o7.net
 +.acrobat.com
@@ -50,6 +50,7 @@
 +.adobexdplatform.com
 +.assetsadobe.com
 +.authorxml.com
++.bam.nr-data.net
 +.behance.net
 +.bluefootcms.com
 +.businesscatalyst.com
@@ -59,6 +60,7 @@
 +.cotolia.com
 +.creativecloud.com
 +.creativesdk.com
++.demandbase.com
 +.demdex.net
 +.developria.com
 +.dollarfotoclub.com
@@ -82,7 +84,10 @@
 +.fotolja.com
 +.fptolia.com
 +.ftcdn.net
++.geotrust.com
 +.gfotolia.com
++.globalsign.com
++.godaddy.com
 +.gostorego.com
 +.imagineecommerce.com
 +.macromedia.com
@@ -107,6 +112,8 @@
 +.mktroute.com
 +.mobilemarketo.com
 +.motolia.com
++.newrelic.com
++.omniroot.com
 +.omniture.com
 +.omtrdc.net
 +.pdf.new
@@ -118,14 +125,20 @@
 +.scene7.com
 +.sign.new
 +.sundanceignite2016.com
++.symantec.com
++.symcb.com
++.symcd.com
 +.tenbyfotolia.com
++.thawte.com
 +.toutapp.com
 +.tubemogul.com
 +.typekit.com
 +.typekit.net
++.verisign.com
 +.votolia.com
 +.worldsecureemail.com
 +.worldsecuresystems.com
 adobeereg.com
+cc-ext-prod-pkgs.s3.amazonaws.com
 crl.versign.net
 ood.opsource.net

@@ -1,6 +1,6 @@
 # NAME: games-cn
 # FORMAT: mihomo-domain-text
-# RULES: 456
+# RULES: 472
 +.123u.com
 +.17173.com
 +.17173cdn.com
@@ -78,6 +78,7 @@
 +.biligame.com
 +.biligame.net
 +.biubiu001.com
++.bluearchive-cn.com
 +.bohejiasuqi.com
 +.brawlstars.cn
 +.buke999.com
@@ -180,7 +181,10 @@
 +.langrenclub.com
 +.laohu.com
 +.ldmnq.com
++.leagueoflegends.cn
 +.ledu.com
++.legendofzelda.cn
++.legendofzelda.com.cn
 +.leigod.cn
 +.leigod.com
 +.leigodjsq.com
@@ -191,6 +195,7 @@
 +.longtugame.com
 +.lorhf.com
 +.lovengame.com
++.lpl.com.cn
 +.ls66.cn
 +.lsplayer.com
 +.ludosuperstar.cn
@@ -203,6 +208,8 @@
 +.mail4399.com
 +.maimai.wahlap.com
 +.maindown4399.com
++.mariokart.cn
++.mariokart.com.cn
 +.me4399.com
 +.metalrevolution.com
 +.mhystatic.com
@@ -214,6 +221,7 @@
 +.mihoyocg.com
 +.mihoyogift.com
 +.mihoyomall.com
++.miitomo.com.cn
 +.miyoushe.com
 +.morefreegame.com
 +.mszdld.cn
@@ -227,6 +235,9 @@
 +.nextworkshop.net
 +.nikkigames.cn
 +.nikkigames.com.cn
++.nintendolabo.cn
++.nintendoswitch.cn
++.nintendoswitch.com.cn
 +.nn.com
 +.nnbooster.com
 +.nzsiteres.com
@@ -285,6 +296,9 @@
 +.steamusercontent.com
 +.supercellcommunity.cn
 +.supercellsupport.cn
++.supermariobros.com.cn
++.supersmashbros.cn
++.supersmashbros.com.cn
 +.syxlgame.com
 +.tanwan.com
 +.tapapks.com
@@ -336,6 +350,7 @@
 +.wmupd.com
 +.wo1wan.com
 +.wutheringwaves.cn
++.xboxlive.cn
 +.xd.cn
 +.xd.com
 +.xdcdn.net
@@ -343,6 +358,7 @@
 +.xindong.com
 +.xinwuji.com
 +.xishanju.com
++.xn--mts47c3w9b1qr.cn
 +.xn--owtw8cc49ajfl.cn
 +.xoyo.com
 +.xoyocdn.com
@@ -359,6 +375,7 @@
 +.yjwujian.cn
 +.yokagames.com
 +.yokaverse.com
++.yostar.cn
 +.youba.com
 +.yuanshen.com
 +.yuelun.com
@@ -378,9 +395,7 @@
 +.ztgame.com
 +.zx.com
 ares.secure.dyn.riotcdn.net
-assets1.xboxlive.cn
 assets1.xboxlive.com
-assets2.xboxlive.cn
 assets2.xboxlive.com
 bacon.secure.dyn.riotcdn.net
 blizzard.gcdn.cloudn.co.kr
@@ -415,6 +430,7 @@ global.dyn.riotcdn.net
 gog-cdn-fastly-cp77.gog.com
 gog-cdn-fastly.gog.com
 gog-cdn.akamaized.net
+gog.qtlglb.com
 kr.cdn.blizzard.com
 ks-foundation.dyn.riotcdn.net
 ks-foundation.secure.dyn.riotcdn.net
