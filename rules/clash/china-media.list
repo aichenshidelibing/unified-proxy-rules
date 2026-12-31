@@ -1,8 +1,7 @@
 # NAME: china-media
 # FORMAT: surge-classical-list
-# RULES: 1228
+# RULES: 1190
 DOMAIN-SUFFIX,0co3geye.cn
-DOMAIN-SUFFIX,1.letvlive.com
 DOMAIN-SUFFIX,11222.cn
 DOMAIN-SUFFIX,123u.com
 DOMAIN-SUFFIX,13a.com
@@ -18,7 +17,6 @@ DOMAIN-SUFFIX,1kkk.com
 DOMAIN-SUFFIX,1xhh.cn
 DOMAIN-SUFFIX,1y.com
 DOMAIN-SUFFIX,1ycdn.com
-DOMAIN-SUFFIX,2.letvlive.com
 DOMAIN-SUFFIX,2isbbess.cn
 DOMAIN-SUFFIX,3304399.com
 DOMAIN-SUFFIX,3304399.net
@@ -67,7 +65,6 @@ DOMAIN-SUFFIX,6.cn
 DOMAIN-SUFFIX,61.com
 DOMAIN-SUFFIX,66rpg.com
 DOMAIN-SUFFIX,6rooms.com
-DOMAIN-SUFFIX,71.am
 DOMAIN-SUFFIX,71.am.com
 DOMAIN-SUFFIX,71acg.com
 DOMAIN-SUFFIX,71acg.net
@@ -98,9 +95,6 @@ DOMAIN-SUFFIX,acg.tv
 DOMAIN-SUFFIX,acgvideo.com
 DOMAIN-SUFFIX,activity-wbsj.com
 DOMAIN-SUFFIX,activity-zhendingtech.com
-DOMAIN-SUFFIX,adbkwai.com
-DOMAIN-SUFFIX,adkwai.com
-DOMAIN-SUFFIX,ads1.lfengmobile.com
 DOMAIN-SUFFIX,adukwai.com
 DOMAIN-SUFFIX,ai.xiaomi.com
 DOMAIN-SUFFIX,aianno.cn
@@ -128,14 +122,12 @@ DOMAIN-SUFFIX,allsaintsmusic.com
 DOMAIN-SUFFIX,amemv.cn
 DOMAIN-SUFFIX,amemv.com
 DOMAIN-SUFFIX,amemv.net
-DOMAIN-SUFFIX,androidgo.duapp.com
 DOMAIN-SUFFIX,animetamashi.cn
 DOMAIN-SUFFIX,animetamashi.com
 DOMAIN-SUFFIX,anitabi.cn
 DOMAIN-SUFFIX,anitama.cn
 DOMAIN-SUFFIX,anitama.net
 DOMAIN-SUFFIX,anticheatexpert.com
-DOMAIN-SUFFIX,api.game.letvstore.com
 DOMAIN-SUFFIX,appeeres.com
 DOMAIN-SUFFIX,arcaea.cn
 DOMAIN-SUFFIX,arknights.com
@@ -188,7 +180,6 @@ DOMAIN-SUFFIX,bilibili.cn
 DOMAIN-SUFFIX,bilibili.co
 DOMAIN-SUFFIX,bilibili.com
 DOMAIN-SUFFIX,bilibili.net
-DOMAIN-SUFFIX,bilibili.tv
 DOMAIN-SUFFIX,bilibiligame.cn
 DOMAIN-SUFFIX,bilibiligame.co
 DOMAIN-SUFFIX,bilibiligame.net
@@ -209,7 +200,6 @@ DOMAIN-SUFFIX,biligo.com
 DOMAIN-SUFFIX,biliimg.com
 DOMAIN-SUFFIX,biliintl.co
 DOMAIN-SUFFIX,biliintl.com
-DOMAIN-SUFFIX,biliplus.com
 DOMAIN-SUFFIX,bilivideo.cn
 DOMAIN-SUFFIX,bilivideo.com
 DOMAIN-SUFFIX,bilivideo.net
@@ -230,7 +220,6 @@ DOMAIN-SUFFIX,cctvpro.cn
 DOMAIN-SUFFIX,cctvpro.com.cn
 DOMAIN-SUFFIX,ccw.site
 DOMAIN-SUFFIX,cdkeynogap.com
-DOMAIN-SUFFIX,cdn.zampdsp.com
 DOMAIN-SUFFIX,cdncl.net
 DOMAIN-SUFFIX,cdndm5.com
 DOMAIN-SUFFIX,cgames.com
@@ -255,7 +244,6 @@ DOMAIN-SUFFIX,cibn.cc
 DOMAIN-SUFFIX,cibntv.net
 DOMAIN-SUFFIX,citv.net.cn
 DOMAIN-SUFFIX,ciweimao.com
-DOMAIN-SUFFIX,cm.fancyapi.com
 DOMAIN-SUFFIX,cmvideo.cn
 DOMAIN-SUFFIX,cnms.net.cn
 DOMAIN-SUFFIX,cntv.cn
@@ -321,7 +309,6 @@ DOMAIN-SUFFIX,duoyigroup.cn
 DOMAIN-SUFFIX,duoyiwangluo.com
 DOMAIN-SUFFIX,dwstatic.com
 DOMAIN-SUFFIX,dyhgames.com
-DOMAIN-SUFFIX,e8h2ty.tdum.alibaba.com
 DOMAIN-SUFFIX,eckwai.com
 DOMAIN-SUFFIX,ecukwai.com
 DOMAIN-SUFFIX,edgesrv.com
@@ -572,13 +559,11 @@ DOMAIN-SUFFIX,kjcdn.com
 DOMAIN-SUFFIX,kkmh.com
 DOMAIN-SUFFIX,kolbuyer.cn
 DOMAIN-SUFFIX,koowo.cn
-DOMAIN-SUFFIX,koowo.com
 DOMAIN-SUFFIX,ksapisrv.com
 DOMAIN-SUFFIX,kskwai.com
 DOMAIN-SUFFIX,kspkg.com
 DOMAIN-SUFFIX,ktv.com
 DOMAIN-SUFFIX,ku25.com
-DOMAIN-SUFFIX,ku6.com
 DOMAIN-SUFFIX,ku6cdn.com
 DOMAIN-SUFFIX,ku6img.com
 DOMAIN-SUFFIX,kuaikanmanhua.com
@@ -606,7 +591,6 @@ DOMAIN-SUFFIX,kumiao.tv
 DOMAIN-SUFFIX,kurobbs.com
 DOMAIN-SUFFIX,kurogame.com
 DOMAIN-SUFFIX,kurogame.xyz
-DOMAIN-SUFFIX,kurogames-ads.com
 DOMAIN-SUFFIX,kurogames.com
 DOMAIN-SUFFIX,kuwo.cn
 DOMAIN-SUFFIX,kuxiaomiao.cn
@@ -695,7 +679,6 @@ DOMAIN-SUFFIX,mihoyomall.com
 DOMAIN-SUFFIX,mincdn.com
 DOMAIN-SUFFIX,missevan.com
 DOMAIN-SUFFIX,miyoushe.com
-DOMAIN-SUFFIX,mmstat.com
 DOMAIN-SUFFIX,mogoo.com
 DOMAIN-SUFFIX,mojidoc.com
 DOMAIN-SUFFIX,morefreegame.com
@@ -732,18 +715,15 @@ DOMAIN-SUFFIX,novelfm.com
 DOMAIN-SUFFIX,novelfmpic.com
 DOMAIN-SUFFIX,novelfmstatic.com
 DOMAIN-SUFFIX,novelfmvod.com
-DOMAIN-SUFFIX,noxagile.duapp.com
 DOMAIN-SUFFIX,ns6mitkxo.cn
 DOMAIN-SUFFIX,nzsiteres.com
 DOMAIN-SUFFIX,octavedge.com
 DOMAIN-SUFFIX,olympicchannelchina.cn
 DOMAIN-SUFFIX,open-douyin.com
-DOMAIN-SUFFIX,p-bstarstatic.akamaized.net
 DOMAIN-SUFFIX,p.bstarstatic.com
 DOMAIN-SUFFIX,papegames.cn
 DOMAIN-SUFFIX,papegames.com
 DOMAIN-SUFFIX,pearvideo.com
-DOMAIN-SUFFIX,pgdt.gtimg.cn
 DOMAIN-SUFFIX,phira.cn
 DOMAIN-SUFFIX,pipi.cn
 DOMAIN-SUFFIX,playcool.com
@@ -811,7 +791,6 @@ DOMAIN-SUFFIX,rrmj.plus
 DOMAIN-SUFFIX,rrsp.app
 DOMAIN-SUFFIX,rrsp.com.cn
 DOMAIN-SUFFIX,ruyi.cn
-DOMAIN-SUFFIX,s.zampdsp.com
 DOMAIN-SUFFIX,sanguosha.cn
 DOMAIN-SUFFIX,sanguosha.com
 DOMAIN-SUFFIX,sao.cn
@@ -837,7 +816,6 @@ DOMAIN-SUFFIX,shuqi.com
 DOMAIN-SUFFIX,shuqiapi.com
 DOMAIN-SUFFIX,shuqiread.com
 DOMAIN-SUFFIX,shuqireader.com
-DOMAIN-SUFFIX,shuqistat.com
 DOMAIN-SUFFIX,shyxhy.com
 DOMAIN-SUFFIX,singworld.net
 DOMAIN-SUFFIX,sk2cdsnw.cn
@@ -905,18 +883,13 @@ DOMAIN-SUFFIX,ultimatemusic.cn
 DOMAIN-SUFFIX,ultracachenode.com
 DOMAIN-SUFFIX,umiwi.com
 DOMAIN-SUFFIX,updream.cn
-DOMAIN-SUFFIX,upos-bstar-mirrorakam.akamaized.net
-DOMAIN-SUFFIX,upos-bstar1-mirrorakam.akamaized.net
-DOMAIN-SUFFIX,upos-hz-mirrorakam.akamaized.net
 DOMAIN-SUFFIX,uposdash-302-bilivideo.yfcdn.net
 DOMAIN-SUFFIX,v-56.com
 DOMAIN-SUFFIX,v.qq.com
 DOMAIN-SUFFIX,v.smtcdns.com
-DOMAIN-SUFFIX,v1d.szbdyd.com
 DOMAIN-SUFFIX,v3mh.com
 DOMAIN-SUFFIX,vgtime.com
 DOMAIN-SUFFIX,video.qq.com
-DOMAIN-SUFFIX,videojj.com
 DOMAIN-SUFFIX,videoxiaoyouxi.com
 DOMAIN-SUFFIX,vistopia.com.cn
 DOMAIN-SUFFIX,viviv.com
@@ -1035,7 +1008,6 @@ DOMAIN-SUFFIX,yysls.cn
 DOMAIN-SUFFIX,yystatic.com
 DOMAIN-SUFFIX,yystv.cn
 DOMAIN-SUFFIX,yzyxgame.com
-DOMAIN-SUFFIX,zamplus.com
 DOMAIN-SUFFIX,zcjbgame.com
 DOMAIN-SUFFIX,zggbdszt.cn
 DOMAIN-SUFFIX,zggbdszt.com.cn
@@ -1052,7 +1024,6 @@ DOMAIN-SUFFIX,zjshulong.com
 DOMAIN-SUFFIX,zmz2019.com
 DOMAIN-SUFFIX,zmzapi.com
 DOMAIN-SUFFIX,zmzapi.net
-DOMAIN-SUFFIX,zmzfile.com
 DOMAIN-SUFFIX,zongheng.com
 DOMAIN-SUFFIX,zt-g.com
 DOMAIN-SUFFIX,ztgame.com
@@ -1109,10 +1080,6 @@ DOMAIN,3geauymtsgrzdnqbofa5dy.ourdvsss.com
 DOMAIN,3geauymtsgrzdrcbzfahue.ourdvsss.com
 DOMAIN,3geauymtsgrzdrcbzfahuk.ourdvsss.com
 DOMAIN,4go41hcjtgazdoctqge4o.ourdvsss.com
-DOMAIN,ads3-normal-hl.zijieapi.com
-DOMAIN,ads3-normal.zijieapi.com
-DOMAIN,ads5-normal-hl.zijieapi.com
-DOMAIN,ads5-normal.zijieapi.com
 DOMAIN,apd-pcdnvodstat.teg.tencent-cloud.net
 DOMAIN,api.iplay.163.com
 DOMAIN,aqqmusic.tc.qq.com
@@ -1121,14 +1088,9 @@ DOMAIN,end-api.shallow.ink
 DOMAIN,end.shallow.ink
 DOMAIN,iacc.qq.com
 DOMAIN,ins-eeww7kom.ias.tencent-cloud.net
-DOMAIN,ios.video.mpush.qq.com
-DOMAIN,mam.netease.com
 DOMAIN,moo.qq.com
-DOMAIN,p3-ad-sign.byteimg.com
 DOMAIN,p3-novel.byteimg.com
-DOMAIN,p6-ad-sign.byteimg.com
 DOMAIN,p6-novel.byteimg.com
-DOMAIN,p9-ad-sign.byteimg.com
 DOMAIN,rdelivery.qq.com
 DOMAIN,ts.qq.com
 DOMAIN,v.streaming.qq.com

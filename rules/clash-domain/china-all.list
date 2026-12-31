@@ -1,6 +1,6 @@
 # NAME: china-all
 # FORMAT: mihomo-domain-text
-# RULES: 113753
+# RULES: 113737
 +.0.zone
 +.00.net
 +.000.link
@@ -9803,7 +9803,6 @@
 +.adas.com
 +.adbgz.com
 +.adbiding.com
-+.adbkwai.com
 +.adbnjg.com
 +.adbrkwai.com
 +.adbvllc.cfd
@@ -9853,7 +9852,6 @@
 +.adjucai.com
 +.adjyc.com
 +.adkjpx.com
-+.adkwai.com
 +.adl.windows.com
 +.adl163.com
 +.adl888.com
@@ -9909,7 +9907,6 @@
 +.adqiyu.com
 +.adqtt.net
 +.adrkwai.com
-+.ads1.lfengmobile.com
 +.ads66.com
 +.adsalecdn.com
 +.adsalecprj.com
@@ -15703,7 +15700,6 @@
 +.biliintl.com
 +.bilimanga.net
 +.bilinl.com
-+.biliplus.com
 +.biliui.com
 +.bilive.com
 +.bilivideo.com
@@ -19514,7 +19510,6 @@
 +.cdn.shanghai.nyu.edu
 +.cdn.show
 +.cdn.vin
-+.cdn.zampdsp.com
 +.cdn000.com
 +.cdn08.com
 +.cdn1.apple-mapkit.com
@@ -23342,7 +23337,6 @@
 +.cm-inv.com
 +.cm-iov.com
 +.cm-worklink.com
-+.cm.fancyapi.com
 +.cm.steampowered.com
 +.cm1.hk
 +.cm2.hk
@@ -59568,7 +59562,6 @@
 +.ktzgame.com
 +.ku25.com
 +.ku33a.net
-+.ku6.com
 +.ku6.net
 +.ku6cdn.com
 +.ku6img.com
@@ -59932,7 +59925,6 @@
 +.kurogame.com
 +.kurogame.net
 +.kurogame.xyz
-+.kurogames-ads.com
 +.kurogames-global.com
 +.kurogames.com
 +.kurogames.net
@@ -72541,7 +72533,6 @@
 +.ozxw.com
 +.ozzyad.com
 +.p-an.com
-+.p-bstarstatic.akamaized.net
 +.p-dragon.com
 +.p-e-china.com
 +.p-er.com
@@ -79323,7 +79314,6 @@
 +.s.gateway.messenger.live.com
 +.s.mzstatic.com
 +.s.xyz
-+.s.zampdsp.com
 +.s0599.com
 +.s0nnet.com
 +.s10000.com
@@ -93320,9 +93310,6 @@
 +.upma.site
 +.upnono.com
 +.upoem1.com
-+.upos-bstar-mirrorakam.akamaized.net
-+.upos-bstar1-mirrorakam.akamaized.net
-+.upos-hz-mirrorakam.akamaized.net
 +.upowerchain.com
 +.uppershop.hk
 +.upppt.com
@@ -93662,7 +93649,6 @@
 +.v114.com
 +.v15cdn.com
 +.v15i.com
-+.v1d.szbdyd.com
 +.v1kf.com
 +.v1lady.com
 +.v1pin.com
@@ -94097,7 +94083,6 @@
 +.videohudong.com
 +.videohupu.com
 +.videoincloud.com
-+.videojj.com
 +.videomd.blob.core.windows.net
 +.videomind.cloud
 +.videomind.net
@@ -108496,7 +108481,6 @@
 +.zamcs.com
 +.zampdmp.com
 +.zamplink.net
-+.zamplus.com
 +.zan-live.com
 +.zanao.com
 +.zanba.com
@@ -111907,7 +111891,6 @@
 +.zmzapi.com
 +.zmzapi.net
 +.zmzb.com
-+.zmzfile.com
 +.zmzjt.com
 +.zn99.com
 +.znbo.com
@@ -113712,6 +113695,7 @@ udp-tracker.shittyurl.org
 uni6rtmp.tulix.tv
 uplaypc-s-ubisoft-ww.cdn.ubi.com
 uplaypc-s-ubisoft.cdn.ubi.com
+upos-hz-mirrorakam.akamaized.net
 us.cdn.blizzard.com
 v1.one-tv.com
 v6.vito-tracker.space

@@ -1,6 +1,6 @@
 # NAME: china-all
 # FORMAT: surge-classical-list
-# RULES: 125740
+# RULES: 125724
 DOMAIN-SUFFIX,0.zone
 DOMAIN-SUFFIX,00.net
 DOMAIN-SUFFIX,000.link
@@ -9803,7 +9803,6 @@ DOMAIN-SUFFIX,adapay.tech
 DOMAIN-SUFFIX,adas.com
 DOMAIN-SUFFIX,adbgz.com
 DOMAIN-SUFFIX,adbiding.com
-DOMAIN-SUFFIX,adbkwai.com
 DOMAIN-SUFFIX,adbnjg.com
 DOMAIN-SUFFIX,adbrkwai.com
 DOMAIN-SUFFIX,adbvllc.cfd
@@ -9853,7 +9852,6 @@ DOMAIN-SUFFIX,adjdds.com
 DOMAIN-SUFFIX,adjucai.com
 DOMAIN-SUFFIX,adjyc.com
 DOMAIN-SUFFIX,adkjpx.com
-DOMAIN-SUFFIX,adkwai.com
 DOMAIN-SUFFIX,adl.windows.com
 DOMAIN-SUFFIX,adl163.com
 DOMAIN-SUFFIX,adl888.com
@@ -9909,7 +9907,6 @@ DOMAIN-SUFFIX,adpsh.com
 DOMAIN-SUFFIX,adqiyu.com
 DOMAIN-SUFFIX,adqtt.net
 DOMAIN-SUFFIX,adrkwai.com
-DOMAIN-SUFFIX,ads1.lfengmobile.com
 DOMAIN-SUFFIX,ads66.com
 DOMAIN-SUFFIX,adsalecdn.com
 DOMAIN-SUFFIX,adsalecprj.com
@@ -15703,7 +15700,6 @@ DOMAIN-SUFFIX,biliintl.co
 DOMAIN-SUFFIX,biliintl.com
 DOMAIN-SUFFIX,bilimanga.net
 DOMAIN-SUFFIX,bilinl.com
-DOMAIN-SUFFIX,biliplus.com
 DOMAIN-SUFFIX,biliui.com
 DOMAIN-SUFFIX,bilive.com
 DOMAIN-SUFFIX,bilivideo.com
@@ -19514,7 +19510,6 @@ DOMAIN-SUFFIX,cdn.onenote.net
 DOMAIN-SUFFIX,cdn.shanghai.nyu.edu
 DOMAIN-SUFFIX,cdn.show
 DOMAIN-SUFFIX,cdn.vin
-DOMAIN-SUFFIX,cdn.zampdsp.com
 DOMAIN-SUFFIX,cdn000.com
 DOMAIN-SUFFIX,cdn08.com
 DOMAIN-SUFFIX,cdn1.apple-mapkit.com
@@ -23342,7 +23337,6 @@ DOMAIN-SUFFIX,cm-health.com
 DOMAIN-SUFFIX,cm-inv.com
 DOMAIN-SUFFIX,cm-iov.com
 DOMAIN-SUFFIX,cm-worklink.com
-DOMAIN-SUFFIX,cm.fancyapi.com
 DOMAIN-SUFFIX,cm.steampowered.com
 DOMAIN-SUFFIX,cm1.hk
 DOMAIN-SUFFIX,cm2.hk
@@ -59568,7 +59562,6 @@ DOMAIN-SUFFIX,ktyunlianjie.com
 DOMAIN-SUFFIX,ktzgame.com
 DOMAIN-SUFFIX,ku25.com
 DOMAIN-SUFFIX,ku33a.net
-DOMAIN-SUFFIX,ku6.com
 DOMAIN-SUFFIX,ku6.net
 DOMAIN-SUFFIX,ku6cdn.com
 DOMAIN-SUFFIX,ku6img.com
@@ -59932,7 +59925,6 @@ DOMAIN-SUFFIX,kurogame-service.xyz
 DOMAIN-SUFFIX,kurogame.com
 DOMAIN-SUFFIX,kurogame.net
 DOMAIN-SUFFIX,kurogame.xyz
-DOMAIN-SUFFIX,kurogames-ads.com
 DOMAIN-SUFFIX,kurogames-global.com
 DOMAIN-SUFFIX,kurogames.com
 DOMAIN-SUFFIX,kurogames.net
@@ -72541,7 +72533,6 @@ DOMAIN-SUFFIX,ozouckzr.com
 DOMAIN-SUFFIX,ozxw.com
 DOMAIN-SUFFIX,ozzyad.com
 DOMAIN-SUFFIX,p-an.com
-DOMAIN-SUFFIX,p-bstarstatic.akamaized.net
 DOMAIN-SUFFIX,p-dragon.com
 DOMAIN-SUFFIX,p-e-china.com
 DOMAIN-SUFFIX,p-er.com
@@ -79323,7 +79314,6 @@ DOMAIN-SUFFIX,s-zone.com
 DOMAIN-SUFFIX,s.gateway.messenger.live.com
 DOMAIN-SUFFIX,s.mzstatic.com
 DOMAIN-SUFFIX,s.xyz
-DOMAIN-SUFFIX,s.zampdsp.com
 DOMAIN-SUFFIX,s0599.com
 DOMAIN-SUFFIX,s0nnet.com
 DOMAIN-SUFFIX,s10000.com
@@ -93320,9 +93310,6 @@ DOMAIN-SUFFIX,upluck.cc
 DOMAIN-SUFFIX,upma.site
 DOMAIN-SUFFIX,upnono.com
 DOMAIN-SUFFIX,upoem1.com
-DOMAIN-SUFFIX,upos-bstar-mirrorakam.akamaized.net
-DOMAIN-SUFFIX,upos-bstar1-mirrorakam.akamaized.net
-DOMAIN-SUFFIX,upos-hz-mirrorakam.akamaized.net
 DOMAIN-SUFFIX,upowerchain.com
 DOMAIN-SUFFIX,uppershop.hk
 DOMAIN-SUFFIX,upppt.com
@@ -93662,7 +93649,6 @@ DOMAIN-SUFFIX,v0719.com
 DOMAIN-SUFFIX,v114.com
 DOMAIN-SUFFIX,v15cdn.com
 DOMAIN-SUFFIX,v15i.com
-DOMAIN-SUFFIX,v1d.szbdyd.com
 DOMAIN-SUFFIX,v1kf.com
 DOMAIN-SUFFIX,v1lady.com
 DOMAIN-SUFFIX,v1pin.com
@@ -94097,7 +94083,6 @@ DOMAIN-SUFFIX,videofty.com
 DOMAIN-SUFFIX,videohudong.com
 DOMAIN-SUFFIX,videohupu.com
 DOMAIN-SUFFIX,videoincloud.com
-DOMAIN-SUFFIX,videojj.com
 DOMAIN-SUFFIX,videomd.blob.core.windows.net
 DOMAIN-SUFFIX,videomind.cloud
 DOMAIN-SUFFIX,videomind.net
@@ -108496,7 +108481,6 @@ DOMAIN-SUFFIX,zallxk.com
 DOMAIN-SUFFIX,zamcs.com
 DOMAIN-SUFFIX,zampdmp.com
 DOMAIN-SUFFIX,zamplink.net
-DOMAIN-SUFFIX,zamplus.com
 DOMAIN-SUFFIX,zan-live.com
 DOMAIN-SUFFIX,zanao.com
 DOMAIN-SUFFIX,zanba.com
@@ -111907,7 +111891,6 @@ DOMAIN-SUFFIX,zmz2019.com
 DOMAIN-SUFFIX,zmzapi.com
 DOMAIN-SUFFIX,zmzapi.net
 DOMAIN-SUFFIX,zmzb.com
-DOMAIN-SUFFIX,zmzfile.com
 DOMAIN-SUFFIX,zmzjt.com
 DOMAIN-SUFFIX,zn99.com
 DOMAIN-SUFFIX,znbo.com
@@ -113712,6 +113695,7 @@ DOMAIN,udp-tracker.shittyurl.org
 DOMAIN,uni6rtmp.tulix.tv
 DOMAIN,uplaypc-s-ubisoft-ww.cdn.ubi.com
 DOMAIN,uplaypc-s-ubisoft.cdn.ubi.com
+DOMAIN,upos-hz-mirrorakam.akamaized.net
 DOMAIN,us.cdn.blizzard.com
 DOMAIN,v1.one-tv.com
 DOMAIN,v6.vito-tracker.space

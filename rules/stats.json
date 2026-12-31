@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 13:25:36 UTC",
+  "updated_at": "2026-12-31 13:35:12 UTC",
   "conflict_priority": [
     "reject",
     "proxy",
@@ -24,12 +24,12 @@
     "active_categories": 239,
     "sources_failed": 0,
     "raw_entries": 3260696,
-    "exact_duplicates_removed": 2536259,
-    "subdomain_collapsed": 11401,
+    "exact_duplicates_removed": 2536292,
+    "subdomain_collapsed": 11384,
     "cidr_collapsed": 6799,
-    "conflict_removed": 5288,
-    "final_entries": 700892,
-    "reduction_percent": 78.5
+    "conflict_removed": 5326,
+    "final_entries": 700838,
+    "reduction_percent": 78.51
   },
   "categories": [
     {
@@ -774,14 +774,14 @@
       "sources_failed": 0,
       "raw_entries": 1270147,
       "invalid_entries": 11,
-      "after_exact_dedup": 128982,
-      "subdomain_collapsed": 2130,
+      "after_exact_dedup": 128949,
+      "subdomain_collapsed": 2113,
       "cidr_collapsed": 1112,
       "conflict_removed": 0,
-      "final_total": 125740,
+      "final_total": 125724,
       "breakdown": {
-        "domain_suffix": 113181,
-        "domain_full": 572,
+        "domain_suffix": 113164,
+        "domain_full": 573,
         "domain_wildcard": 0,
         "domain_keyword": 19,
         "domain_regex": 3,
@@ -800,11 +800,11 @@
       "after_exact_dedup": 1308,
       "subdomain_collapsed": 80,
       "cidr_collapsed": 0,
-      "conflict_removed": 0,
-      "final_total": 1228,
+      "conflict_removed": 38,
+      "final_total": 1190,
       "breakdown": {
-        "domain_suffix": 1057,
-        "domain_full": 79,
+        "domain_suffix": 1028,
+        "domain_full": 70,
         "domain_wildcard": 0,
         "domain_keyword": 2,
         "domain_regex": 0,
@@ -5531,8 +5531,8 @@
     }
   ],
   "unique_totals": {
-    "total_unique": 419477,
-    "domains": 396088,
+    "total_unique": 419468,
+    "domains": 396079,
     "ips": 23275,
     "process_and_other": 114
   }
