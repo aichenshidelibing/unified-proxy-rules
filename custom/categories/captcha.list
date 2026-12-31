@@ -1,0 +1,57 @@
+# 人机验证 / Captcha 服务域名补充（与 MetaCubeX category-captcha / hcaptcha / geetest 合并）
+# Cloudflare Turnstile / Challenge
+DOMAIN-SUFFIX,challenges.cloudflare.com
+DOMAIN-SUFFIX,turnstile.com
+
+# Google reCAPTCHA
+DOMAIN-SUFFIX,recaptcha.net
+DOMAIN-SUFFIX,recaptcha.google.com
+
+# hCaptcha
+DOMAIN-SUFFIX,hcaptcha.com
+DOMAIN-SUFFIX,hmt.ai
+
+# Arkose Labs / FunCaptcha
+DOMAIN-SUFFIX,arkoselabs.com
+DOMAIN-SUFFIX,arkoselabs.cn
+DOMAIN-SUFFIX,arkose.com
+DOMAIN-SUFFIX,funcaptcha.com
+DOMAIN-SUFFIX,funcaptcha.co
+
+# GeeTest 极验
+DOMAIN-SUFFIX,geetest.com
+DOMAIN-SUFFIX,geetest.cn
+
+# DataDome
+DOMAIN-SUFFIX,datadome.co
+DOMAIN-SUFFIX,captcha-delivery.com
+
+# PerimeterX / HUMAN Security
+DOMAIN-SUFFIX,perimeterx.net
+DOMAIN-SUFFIX,px-cdn.net
+DOMAIN-SUFFIX,px-cloud.net
+DOMAIN-SUFFIX,pxchk.net
+DOMAIN-SUFFIX,humansecurity.com
+
+# Friendly Captcha / MTCaptcha / CaptchaFox / Prosopo / Altcha
+DOMAIN-SUFFIX,friendlycaptcha.com
+DOMAIN-SUFFIX,friendlycaptcha.eu
+DOMAIN-SUFFIX,frcapi.com
+DOMAIN-SUFFIX,mtcaptcha.com
+DOMAIN-SUFFIX,captchafox.com
+DOMAIN-SUFFIX,prosopo.io
+DOMAIN-SUFFIX,altcha.org
+
+# AWS WAF Captcha / Imperva / Kasada / Shape / Captcha.eu
+DOMAIN-SUFFIX,awswaf.com
+DOMAIN-SUFFIX,token.awswaf.com
+DOMAIN-SUFFIX,captcha.eu
+DOMAIN-SUFFIX,kasada.io
+DOMAIN-SUFFIX,kpsdk.io
+DOMAIN-SUFFIX,incapdns.net
+DOMAIN-SUFFIX,imperva.com
+DOMAIN-SUFFIX,impervadns.net
+DOMAIN-SUFFIX,solvemedia.com
+DOMAIN-SUFFIX,keycaptcha.com
+DOMAIN-SUFFIX,capsolver.com
+DOMAIN-SUFFIX,2captcha.com

@@ -1,0 +1,59 @@
+# 海外主流 CDN 服务商域名补充（与 MetaCubeX category-cdn-!cn / akamai / fastly / jsdelivr / cdn77 / limelight 合并）
+# Amazon CloudFront
+DOMAIN-SUFFIX,cloudfront.net
+
+# BunnyCDN
+DOMAIN-SUFFIX,bunny.net
+DOMAIN-SUFFIX,b-cdn.net
+DOMAIN-SUFFIX,bunnycdn.com
+DOMAIN-SUFFIX,bunnyinfra.net
+
+# Fastly
+DOMAIN-SUFFIX,fastly.net
+DOMAIN-SUFFIX,fastlylb.net
+DOMAIN-SUFFIX,fastly-edge.com
+
+# Akamai
+DOMAIN-SUFFIX,akamai.net
+DOMAIN-SUFFIX,akamaized.net
+DOMAIN-SUFFIX,akamaiedge.net
+DOMAIN-SUFFIX,akamaihd.net
+DOMAIN-SUFFIX,edgesuite.net
+DOMAIN-SUFFIX,edgekey.net
+DOMAIN-SUFFIX,srip.net
+
+# Public Front-end CDNs (jsDelivr / unpkg / cdnjs / esm.sh / skypack / bootcdn-alt)
+DOMAIN-SUFFIX,jsdelivr.net
+DOMAIN-SUFFIX,jsdelivr.com
+DOMAIN-SUFFIX,unpkg.com
+DOMAIN-SUFFIX,esm.sh
+DOMAIN-SUFFIX,esm.run
+DOMAIN-SUFFIX,skypack.dev
+DOMAIN-SUFFIX,cdnjs.com
+DOMAIN-SUFFIX,cdnjs.cloudflare.com
+DOMAIN-SUFFIX,rawgit.com
+DOMAIN-SUFFIX,githack.com
+DOMAIN-SUFFIX,statically.io
+
+# KeyCDN / StackPath / Edgio / Gcore / CacheFly / Imperva / Sucuri / Azure CDN
+DOMAIN-SUFFIX,kxcdn.com
+DOMAIN-SUFFIX,keycdn.com
+DOMAIN-SUFFIX,stackpathcdn.com
+DOMAIN-SUFFIX,stackpathdns.com
+DOMAIN-SUFFIX,stackpath.com
+DOMAIN-SUFFIX,edg.io
+DOMAIN-SUFFIX,edgecastcdn.net
+DOMAIN-SUFFIX,hwcdn.net
+DOMAIN-SUFFIX,gcore.com
+DOMAIN-SUFFIX,gcdn.co
+DOMAIN-SUFFIX,gcorelabs.com
+DOMAIN-SUFFIX,cachefly.net
+DOMAIN-SUFFIX,sucuri.net
+DOMAIN-SUFFIX,azureedge.net
+DOMAIN-SUFFIX,azurefd.net
+DOMAIN-SUFFIX,vo.msecnd.net
+DOMAIN-SUFFIX,imgix.net
+DOMAIN-SUFFIX,cloudinary.com
+DOMAIN-SUFFIX,cdnetworks.net
+DOMAIN-SUFFIX,cdngc.net
+DOMAIN-SUFFIX,belugacdn.com

@@ -2857,6 +2857,80 @@
         "messenger",
         "teams"
       ]
+    },
+    "captcha": {
+      "description": "人机验证 Captcha 独立域名集（Cloudflare Turnstile / reCAPTCHA / hCaptcha / Arkose / GeeTest / DataDome / PerimeterX / AWS WAF 等）",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: category-captcha.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-captcha.list",
+          "format": "mihomo_text"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: hcaptcha.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/hcaptcha.list",
+          "format": "mihomo_text"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: geetest.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geetest.list",
+          "format": "mihomo_text"
+        },
+        {
+          "name": "custom/categories/captcha.list",
+          "path": "custom/categories/captcha.list",
+          "format": "classical"
+        }
+      ]
+    },
+    "cdn": {
+      "description": "海外主流 CDN 服务商独立域名集（Akamai / Fastly / CloudFront / BunnyCDN / jsDelivr / unpkg / CDN77 / Limelight / Gcore / KeyCDN 等）",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: category-cdn-!cn.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-cdn-!cn.list",
+          "format": "mihomo_text"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: akamai.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/akamai.list",
+          "format": "mihomo_text"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: fastly.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/fastly.list",
+          "format": "mihomo_text"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: jsdelivr.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/jsdelivr.list",
+          "format": "mihomo_text"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: cdn77.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cdn77.list",
+          "format": "mihomo_text"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: limelight.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/limelight.list",
+          "format": "mihomo_text"
+        },
+        {
+          "name": "custom/categories/cdn.list",
+          "path": "custom/categories/cdn.list",
+          "format": "classical"
+        }
+      ]
+    },
+    "cdn-captcha": {
+      "description": "Cloudflare + 各大 CDN 服务商 + 人机验证 Captcha 三合一组合总表",
+      "sources": [],
+      "include_categories": [
+        "cloudflare",
+        "cdn",
+        "captcha"
+      ]
     }
   }
 }
