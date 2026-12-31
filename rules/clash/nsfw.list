@@ -1,6 +1,6 @@
 # NAME: nsfw
 # FORMAT: surge-classical-list
-# RULES: 6529
+# RULES: 6537
 DOMAIN-SUFFIX,02weqj32.com
 DOMAIN-SUFFIX,04647.club
 DOMAIN-SUFFIX,0cgdklr5sfwj.com
@@ -175,6 +175,7 @@ DOMAIN-SUFFIX,4tube.com
 DOMAIN-SUFFIX,4tubefree.net
 DOMAIN-SUFFIX,4u4c.com
 DOMAIN-SUFFIX,500caocao.com
+DOMAIN-SUFFIX,509420.org
 DOMAIN-SUFFIX,50dh.app
 DOMAIN-SUFFIX,50plusmilfs.com
 DOMAIN-SUFFIX,51cg1.com
@@ -3559,6 +3560,7 @@ DOMAIN-SUFFIX,medow.ru
 DOMAIN-SUFFIX,meendo.com
 DOMAIN-SUFFIX,meetandfuck.games
 DOMAIN-SUFFIX,meetandfuckgames.com
+DOMAIN-SUFFIX,mega-games.co
 DOMAIN-SUFFIX,megacamz.com
 DOMAIN-SUFFIX,megafilmporno.com
 DOMAIN-SUFFIX,megapornfreehd.com
@@ -3880,6 +3882,7 @@ DOMAIN-SUFFIX,newsextv.com
 DOMAIN-SUFFIX,newsexwap.com
 DOMAIN-SUFFIX,newsexxxx.com
 DOMAIN-SUFFIX,newxxx24.cc
+DOMAIN-SUFFIX,nexusgamelab.net
 DOMAIN-SUFFIX,ngfiles.com
 DOMAIN-SUFFIX,nhentai.com
 DOMAIN-SUFFIX,nhentai.io
@@ -4219,6 +4222,7 @@ DOMAIN-SUFFIX,pleasuremore.com
 DOMAIN-SUFFIX,plumperpass.com
 DOMAIN-SUFFIX,plusone8.com
 DOMAIN-SUFFIX,plusporn.net
+DOMAIN-SUFFIX,plweb.fun
 DOMAIN-SUFFIX,plzpf.com
 DOMAIN-SUFFIX,pmatehunter.com
 DOMAIN-SUFFIX,poi.icu
@@ -6528,5 +6532,9 @@ DOMAIN-SUFFIX,zzgays.com
 DOMAIN-SUFFIX,zzycdz.com
 DOMAIN,anime-rule34-world.b-cdn.net
 DOMAIN,misa-prod.s3.ap-northeast-1.amazonaws.com
+DOMAIN,oauth.qoo-app.com
+DOMAIN,oauth.qoo-sdk.com
+DOMAIN,playhorny.pse.is
+DOMAIN,res-asts.shoukeji.com
 DOMAIN,widgets.stripst.com
 IP-CIDR,178.175.128.0/21,no-resolve

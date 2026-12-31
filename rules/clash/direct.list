@@ -1,6 +1,6 @@
 # NAME: direct
 # FORMAT: surge-classical-list
-# RULES: 112451
+# RULES: 112453
 DOMAIN-SUFFIX,0.zone
 DOMAIN-SUFFIX,00.net
 DOMAIN-SUFFIX,000.link
@@ -60118,6 +60118,7 @@ DOMAIN-SUFFIX,leadweigh.com
 DOMAIN-SUFFIX,leadyo.com
 DOMAIN-SUFFIX,leadzees.com
 DOMAIN-SUFFIX,leaferjs.com
+DOMAIN-SUFFIX,leaflow.net
 DOMAIN-SUFFIX,leaforbook.com
 DOMAIN-SUFFIX,leaftools.net
 DOMAIN-SUFFIX,leafword.com
@@ -105266,6 +105267,7 @@ DOMAIN-SUFFIX,yoyile.com
 DOMAIN-SUFFIX,yoyo007.com
 DOMAIN-SUFFIX,yoyo1900.com
 DOMAIN-SUFFIX,yoyo2008.com
+DOMAIN-SUFFIX,yoyoadx.com
 DOMAIN-SUFFIX,yoyoask.com
 DOMAIN-SUFFIX,yoyoer.com
 DOMAIN-SUFFIX,yoyojacky.com
