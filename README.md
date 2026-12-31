@@ -20,14 +20,33 @@
 
 ---
 
-## 细粒度规则分类总览（230+ 独立 APP 与组合总表，统一 `.list` 后缀）
+## ⭐ 核心大类整合包（推荐优先使用，发布页默认置顶）
 
-> 所有分类在 `rules/clash/<分类名>.list` 下**统一使用 `.list` 后缀**。每个大类既提供**各 APP 独立 `.list`**，也提供自动去重合并后的**大类组合总表**（`crypto.list`、`tech.list`、`model-markets.list`、`skill-markets.list`、`ai.list`、`media.list`、`social.list`、`games.list`）。
+在 [GitHub Releases (`latest`)](https://github.com/aichenshidelibing/unified-proxy-rules/releases/tag/latest) 发布页中，以下 **10 个大类整合包**均带有 `00-` ~ `09-` 前缀**默认置顶显示在最上方**（内容与 `rules/clash/<分类名>.list` 完全一致），可直接一键订阅：
+
+| 发布页置顶文件 | 标准路径 (`rules/clash/`) | 建议策略 | 整合内容说明 |
+| :--- | :--- | :--- | :--- |
+| **`00-china-all.list`** | `china-all.list` | `DIRECT` 直连 | **国内全量直连整合包**：国内域名(`cn`/`direct` 含 ChinaMax & MetaCubeX CN)、国内 IP(`cnip`)、局域网(`private`/`privateip`)、国内大厂、Apple/Google/Microsoft CN、国内游戏与下载 CDN、PT/BT Tracker、国内测速、**杀毒软件更新(`antivirus`，含卡巴斯基/火绒/360/金山/ESET/Bitdefender/Avast 等)** |
+| **`01-tech.list`** | `tech.list` | `PROXY` 代理 | **科技与开发整合包**：以 GitHub 为核心，聚合 GitLab、模型市场、Skill/MCP 市场、Docker、Cloudflare、AWS/Azure/GCP、Vercel、Netlify、Supabase、npm/PyPI/Go/Rust、JetBrains、StackOverflow、Linux、Notion、学术论文等 |
+| **`02-ai.list`** | `ai.list` | `PROXY` 代理 | **AI 服务整合包**：聚合 OpenAI/ChatGPT、Claude、Gemini、Copilot、Perplexity、xAI/Grok、Cursor、Windsurf、Poe、DeepSeek、Groq、ElevenLabs、Suno、Manus、Midjourney、Civitai、OpenRouter、Mistral、Runway、Dify 等 |
+| **`03-crypto.list`** | `crypto.list` | `PROXY` 代理 | **加密货币整合包**：聚合 Binance、OKX、Bybit、Coinbase、Kraken、Bitget、Gate.io、KuCoin、HTX、MEXC、Upbit、Bitfinex、Hyperliquid、MetaMask、TrustWallet、Phantom、Uniswap、Polymarket、DexScreener、CoinGecko、TradingView 等 |
+| **`04-media.list`** | `media.list` | `PROXY` 代理 | **海外影音流媒整合包**：聚合 YouTube/Music、Netflix、Disney+、Apple TV+/Music、Prime Video、HBO Max、Hulu、Twitch、Spotify、TikTok、Emby、Plex、Crunchyroll、Paramount+、Peacock、SoundCloud、Tidal、DAZN、Abema、BBC、TVB、Viu、巴哈姆特等 |
+| **`05-social.list`** | `social.list` | `PROXY` 代理 | **海外社交媒体整合包**：聚合 Telegram、X/Twitter、Discord、Reddit、Facebook、Instagram、Threads、WhatsApp、LINE、Slack、Zoom、Snapchat、Pinterest、LinkedIn、Bluesky、Mastodon、Signal、Medium、Substack、Patreon 等 |
+| **`06-cdn-captcha.list`** | `cdn-captcha.list` | 洁净节点 / `PROXY` | **CF + CDN + 人机验证三合一**：聚合 `cloudflare` + 各大海外 `cdn` + 各类人机验证 `captcha`，适合指定洁净/住宅 IP 节点减少人机验证弹窗 |
+| **`07-games.list`** | `games.list` | `PROXY` 代理 | **海外游戏平台整合包**：聚合 Steam、Epic、EA、Ubisoft、Blizzard、Riot、PlayStation、Xbox、Nintendo、HoYoverse |
+| **`08-model-markets.list`** | `model-markets.list` | `PROXY` 代理 | **AI 模型市场整合包**：聚合 HuggingFace、Civitai、Kaggle、Ollama、Replicate、OpenRouter、Together、Fireworks、Fal.ai、LM Arena、ModelScope 等 |
+| **`09-skill-markets.list`** | `skill-markets.list` | `PROXY` 代理 | **Skill / Agent / MCP 市场整合包**：聚合 SkillsMP、ClawHub、Smithery、MCP.so、Glama、PulseMCP、Composio、LobeHub、Coze、Dify、n8n、LangSmith 等 |
+
+---
+
+## 细粒度规则分类总览（237 个独立 APP 与组合总表，统一 `.list` 后缀）
+
+> 所有分类在 `rules/clash/<分类名>.list` 下**统一使用 `.list` 后缀**。每个大类既提供**各 APP 独立 `.list`**，也提供自动去重合并后的**大类组合总表**。
 
 | 分组 | 组合总表 | 包含独立分类（均为 `<分类名>.list`） |
 | :--- | :--- | :--- |
-| **核心综合与广告防泄漏** | `reject` / `proxy` / `direct` | `reject`、`reject-lite`、`privacy`、`httpdns-cn`、`proxy`、`direct`、`gfw`、`tld-not-cn`、`cn`、`cn-lite` |
-| **局域网与基础 IP/进程** | — | `private`、`privateip`、`cnip`、`applications` |
+| **国内全量直连与安全更新** | **`china-all.list`** | `direct`、`cn`、`cn-lite`、`cnip`、`private`、`privateip`、`antivirus`（卡巴斯基/火绒/360/金山/ESET/Bitdefender/Avast/Dr.Web）、`trackerslist`、`games-cn`、`steam-cn`、`steam-cdn`、`game-download-cdn`、`apple-cn`、`google-cn`、`microsoft-cn`、`iptv-cn` |
+| **核心广告拦截与海外总表** | `reject` / `proxy` | `reject`、`reject-lite`、`privacy`、`httpdns-cn`、`proxy`、`gfw`、`tld-not-cn`、`applications` |
 | **加密货币（交易所/钱包/DeFi/行情）** | **`crypto.list`** | `binance`、`okx`、`bybit`、`coinbase`、`kraken`、`bitget`、`gateio`、`kucoin`、`htx`、`mexc`、`upbit`、`bitfinex`、`bitflyer`、`deribit`、`crypto-com`、`hyperliquid`、`metamask`、`trustwallet`、`phantom`、`uniswap`、`ethereum`、`opensea`、`polymarket`、`dexscreener`、`coingecko`、`coinmarketcap`、`etherscan`、`tradingview` |
 | **科技 / 开发（GitHub / 模型市场 / Skill 市场 / 云）** | **`tech.list`** / **`model-markets.list`** / **`skill-markets.list`** | `github`、`gitlab`、`bitbucket`、`dev`、`huggingface`、`civitai`、`kaggle`、`ollama`、`replicate`、`openrouter`、`model-markets`、`skill-markets`、`docker`、`cloudflare`、`cloudflareip`、`aws`、`azure`、`gcp`、`vercel`、`netlify`、`supabase`、`digitalocean`、`vultr`、`heroku`、`oracle`、`npmjs`、`pypi`、`golang`、`rust`、`jetbrains`、`stackoverflow`、`kubernetes`、`hashicorp`、`homebrew`、`atlassian`、`figma`、`linear`、`replit`、`sentry`、`nvidia`、`linux`、`mozilla`、`notion`、`scholar`、`wikimedia` |
 | **CDN / Cloudflare / 人机验证（Captcha）** | **`cdn-captcha.list`** | `cloudflare`（CF 独立）、`cloudflareip`、`cdn`（Akamai / Fastly / CloudFront / BunnyCDN / jsDelivr / unpkg / Gcore / CDN77 等独立）、`captcha`（Turnstile / reCAPTCHA / hCaptcha / Arkose / GeeTest / DataDome / PerimeterX 等独立） |

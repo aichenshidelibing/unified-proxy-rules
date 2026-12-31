@@ -1,0 +1,44 @@
+# 常见杀毒与安全软件病毒库更新直连域名补充（与 MetaCubeX category-antivirus / kaspersky / eset / drweb / network-security-cn / qihoo360 / kingsoft 合并）
+# 卡巴斯基 Kaspersky
+DOMAIN-SUFFIX,kaspersky.com
+DOMAIN-SUFFIX,kaspersky-labs.com
+DOMAIN-SUFFIX,kaspersky.ru
+DOMAIN-SUFFIX,kaspersky.cn
+DOMAIN-SUFFIX,kaspersky-labs.cn
+DOMAIN-SUFFIX,kasperskycontenthub.com
+DOMAIN-SUFFIX,ksn.kaspersky-labs.com
+
+# 火绒安全 Huorong
+DOMAIN-SUFFIX,huorong.cn
+
+# 腾讯电脑管家
+DOMAIN-SUFFIX,guanjia.qq.com
+DOMAIN-SUFFIX,pcmgr.qq.com
+
+# ESET
+DOMAIN-SUFFIX,eset.com
+DOMAIN-SUFFIX,eset.eu
+DOMAIN-SUFFIX,esetstatic.com
+DOMAIN-SUFFIX,esetsoftware.com
+
+# Bitdefender
+DOMAIN-SUFFIX,bitdefender.com
+DOMAIN-SUFFIX,bitdefender.net
+DOMAIN-SUFFIX,bitdefender.biz
+
+# Avast / AVG
+DOMAIN-SUFFIX,avast.com
+DOMAIN-SUFFIX,avcdn.net
+DOMAIN-SUFFIX,avg.com
+
+# Malwarebytes / Norton / McAfee / Trend Micro / Sophos / Avira
+DOMAIN-SUFFIX,malwarebytes.com
+DOMAIN-SUFFIX,mbamupdates.com
+DOMAIN-SUFFIX,norton.com
+DOMAIN-SUFFIX,nortonlifelock.com
+DOMAIN-SUFFIX,mcafee.com
+DOMAIN-SUFFIX,trendmicro.com
+DOMAIN-SUFFIX,sophos.com
+DOMAIN-SUFFIX,sophosupd.com
+DOMAIN-SUFFIX,avira.com
+DOMAIN-SUFFIX,avira-update.com

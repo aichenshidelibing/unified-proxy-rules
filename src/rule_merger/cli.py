@@ -273,11 +273,8 @@ def run_build(args: argparse.Namespace) -> int:
         parsed = parse_content(res.content, category_name=res.spec.category, format_hint=res.spec.format_hint)
         force_overrides[target].merge_from(parsed)
 
-    # Resolve composite categories (`include_categories`) before optimization
-    _merge_composite_categories(categories_cfg, rulesets, stats_map, selected_cats)
-
-    # Optimize each category independently (dedup + subdomain tree collapse + CIDR merge)
-    print(f"[build] Optimizing {len(rulesets)} categories...")
+    # Optimize each non-composite category independently (dedup + subdomain tree collapse + CIDR merge)
+    print(f"[build] Optimizing {len(rulesets)} base categories...")
     for cat, rs in rulesets.items():
         optimize_ruleset(rs, stats_map[cat])
 
@@ -302,7 +299,7 @@ def run_build(args: argparse.Namespace) -> int:
         sub_priority_rules=sub_priority_rules,
     )
 
-    # Re-collapse any category modified by force overrides & snapshot final counts
+    # Re-collapse any base category modified by force overrides
     for cat, rs in rulesets.items():
         if force_overrides.get(cat) and force_overrides[cat].total_rules > 0:
             from .optimizer import collapse_cidrs, collapse_domain_suffixes, collapse_full_domains
@@ -311,6 +308,20 @@ def run_build(args: argparse.Namespace) -> int:
             rs.domain_full, _ = collapse_full_domains(rs.domain_full, rs.domain_suffix)
             rs.ip_cidr, _ = collapse_cidrs(rs.ip_cidr, 4)
             rs.ip_cidr6, _ = collapse_cidrs(rs.ip_cidr6, 6)
+
+    # Resolve composite categories (`include_categories`) AFTER conflict resolution
+    # so composites inherit already-cleaned `direct`/`cn` while preserving explicit members (e.g. `antivirus`)
+    composite_cats = [
+        c for c, cdef in categories_cfg.items()
+        if cdef.get("include_categories") and (selected_cats is None or c in selected_cats)
+    ]
+    _merge_composite_categories(categories_cfg, rulesets, stats_map, selected_cats)
+    for cat in composite_cats:
+        if cat in rulesets:
+            optimize_ruleset(rulesets[cat], stats_map[cat])
+
+    # Snapshot final counts for all categories
+    for cat, rs in rulesets.items():
         rs.snapshot_stats(stats_map[cat])
 
     # Export force-override standalone rulesets if non-empty (handy to put at top of client config!)

@@ -538,3 +538,74 @@ def write_build_reports(
         )
 
     (out_dir / "REPORT.md").write_text("\n".join(md_lines) + "\n", encoding="utf-8")
+
+    # Generate rich, user-facing RELEASE_NOTES.md with pinned composite bundles at the very top
+    pinned_bundles = [
+        ("00-china-all.list", "china-all", "国内全量直连整合包", "直连 (DIRECT)", "整合中国大陆域名(`cn`)、国内 IP(`cnip`)、局域网(`private`/`privateip`)、国内大厂、Apple/Google/Microsoft CN、国内游戏与下载 CDN、PT/BT Tracker、国内测速及**杀毒软件更新（卡巴斯基/火绒/360/金山/ESET/Bitdefender/Avast 等）**"),
+        ("01-tech.list", "tech", "科技与开发整合包", "代理 (PROXY)", "以 **GitHub** 为核心，聚合 GitLab、模型市场、Skill/MCP 市场、Docker、Cloudflare、AWS/Azure/GCP、Vercel、Netlify、Supabase、npm/PyPI/Go/Rust、JetBrains、StackOverflow、Linux、Notion、学术论文等"),
+        ("02-ai.list", "ai", "AI 服务整合包", "代理 (PROXY)", "聚合 OpenAI/ChatGPT、Claude、Gemini、Copilot、Perplexity、xAI/Grok、Cursor、Windsurf、Poe、DeepSeek、Groq、ElevenLabs、Suno、Manus、Midjourney、Civitai、OpenRouter、Mistral、Runway、Dify 等"),
+        ("03-crypto.list", "crypto", "加密货币整合包", "代理 (PROXY)", "聚合 Binance、OKX、Bybit、Coinbase、Kraken、Bitget、Gate.io、KuCoin、HTX、MEXC、Upbit、Bitfinex、Hyperliquid、MetaMask、TrustWallet、Phantom、Uniswap、Polymarket、DexScreener、CoinGecko、TradingView 等"),
+        ("04-media.list", "media", "海外影音流媒整合包", "代理 (PROXY)", "聚合 YouTube/Music、Netflix、Disney+、Apple TV+/Music、Prime Video、HBO Max、Hulu、Twitch、Spotify、TikTok、Emby、Plex、Crunchyroll、Paramount+、Peacock、SoundCloud、Tidal、DAZN、Abema、BBC、TVB、Viu、巴哈姆特等"),
+        ("05-social.list", "social", "海外社交媒体整合包", "代理 (PROXY)", "聚合 Telegram、X/Twitter、Discord、Reddit、Facebook、Instagram、Threads、WhatsApp、LINE、Slack、Zoom、Snapchat、Pinterest、LinkedIn、Bluesky、Mastodon、Signal、Medium、Substack、Patreon 等"),
+        ("06-cdn-captcha.list", "cdn-captcha", "CF + CDN + 人机验证整合包", "洁净节点 / 代理", "三合一整合 **Cloudflare (`cloudflare`) + 各大海外 CDN (`cdn`) + 各类人机验证 Captcha (`captcha`)**，适合统一指定洁净/住宅节点以减少无限人机验证"),
+        ("07-games.list", "games", "海外游戏平台整合包", "代理 (PROXY)", "聚合 Steam、Epic、EA、Ubisoft、Blizzard、Riot、PlayStation、Xbox、Nintendo、HoYoverse 等海外游戏平台与联机域名"),
+        ("08-model-markets.list", "model-markets", "AI 模型市场整合包", "代理 (PROXY)", "聚合 HuggingFace、Civitai、Kaggle、Ollama、Replicate、OpenRouter、Together、Fireworks、Fal.ai、LM Arena、ModelScope、RunPod 等模型权重与推理市场"),
+        ("09-skill-markets.list", "skill-markets", "Skill / Agent / MCP 市场整合包", "代理 (PROXY)", "聚合 SkillsMP、ClawHub、Smithery、MCP.so、Glama、PulseMCP、Composio、LobeHub、Coze、Dify、n8n、LangSmith、Firecrawl 等 Skill 与 MCP 工具市场"),
+    ]
+    base_dl = "https://github.com/aichenshidelibing/unified-proxy-rules/releases/download/latest"
+    base_raw = "https://raw.githubusercontent.com/aichenshidelibing/unified-proxy-rules/main/rules/clash"
+
+    rel_lines = [
+        "# Unified Proxy Rules — 纯 `.list` 分流规则发布页",
+        "",
+        f"> **更新时间**: `{timestamp}` ｜ **分类总数**: `{len(ordered)}` 个纯 `.list` 规则集 ｜ **失败源**: `{failed_sources}`",
+        ">",
+        "> 本仓库已全面切换为**纯 `.list` 展开单文件发布**（不生成 `.mrs` / `.srs` / `.dat` 及任何压缩包），开箱即用兼容 **Clash / Mihomo / OpenClash / Surge / Loon / Quantumult X / Shadowrocket**。",
+        "",
+        "---",
+        "",
+        "## ⭐ 核心大类整合包（已置顶于下方 Assets 列表最顶部）",
+        "",
+        "下方 Assets 列表中以 **`00-` ~ `09-`** 开头的 10 个文件为**默认置顶的大类整合包**（与其不带数字前缀的同名 `.list` 内容完全一致，方便在发布页第一时间直接下载或复制链接）：",
+        "",
+        "| 置顶文件名 | 分类名称 | 规则条数 | 建议策略 | 整合内容说明 | 直链 |",
+        "| :--- | :--- | ---: | :--- | :--- | :--- |",
+    ]
+    for pinned_file, cat_key, title, policy, desc in pinned_bundles:
+        st = stats_map.get(cat_key)
+        cnt = f"**{st.final_total:,}**" if st else "—"
+        rel_lines.append(
+            f"| `{pinned_file}` | {title} | {cnt} | `{policy}` | {desc} | [Release]({base_dl}/{pinned_file}) · [Raw]({base_raw}/{cat_key}.list) |"
+        )
+
+    rel_lines.extend(
+        [
+            "",
+            "---",
+            "",
+            "## 📖 使用说明与订阅方式",
+            "",
+            "1. **直接用大类整合包（省心推荐）**：只需订阅上方 `00-china-all.list`（直连）以及按需挑选 `01-tech.list`、`02-ai.list`、`03-crypto.list`、`04-media.list`、`05-social.list`、`06-cdn-captcha.list`、`07-games.list` 即可覆盖绝大多数日常分流需求。",
+            "2. **精细单品控制**：除置顶整合包外，下方 Assets 还包含全部 **230+ 个独立 APP 的 `.list` 文件**（如 `github.list`、`openai.list`、`binance.list`、`youtube.list`、`telegram.list`、`cloudflare.list`、`cdn.list`、`captcha.list`、`antivirus.list` 等），可随时单独指定节点或直连。",
+            "3. **防泄漏冲突裁决**：基础直连规则（`direct` / `cn`）已按 `reject > proxy > direct` 自动剔除与海外代理/广告拦截冲突的域名；`china-all.list` 在继承清洗后直连库的同时，完整保留了**卡巴斯基 / 火绒 / ESET / Bitdefender / Avast 等杀毒软件病毒库更新域名（`antivirus.list`）**。",
+            "4. **国内加速订阅链接（jsDelivr CDN）**：",
+            "   `https://fastly.jsdelivr.net/gh/aichenshidelibing/unified-proxy-rules@main/rules/clash/<分类名>.list`",
+            "",
+            "---",
+            "",
+            "## 📊 本次构建摘要",
+            "",
+        ]
+    )
+    if unique_totals is not None:
+        rel_lines.append(
+            f"- **全库跨分类唯一规则总数**: `{unique_totals['total_unique']:,}` 条"
+            f"（域名 `{unique_totals['domains']:,}` ｜ IP 段 `{unique_totals['ips']:,}` ｜ 进程与其他 `{unique_totals['process_and_other']:,}`）"
+        )
+    rel_lines.extend(
+        [
+            f"- **去重与优化**: 原始累计 `{total_raw:,}` → 最终 `{total_final:,}`（精简 **`{reduction_pct:.1f}%`**；精确去重 `{total_exact_dedup:,}` ｜ 子域折叠 `{total_sub_collapsed:,}` ｜ IP 合并 `{total_cidr_collapsed:,}` ｜ 冲突剔除 `{total_conflicts:,}`）",
+            f"- **完整明细与校验**: 详见附件 [`REPORT.md`]({base_dl}/REPORT.md) 与 [`SHA256SUMS.txt`]({base_dl}/SHA256SUMS.txt)",
+        ]
+    )
+    (out_dir / "RELEASE_NOTES.md").write_text("\n".join(rel_lines) + "\n", encoding="utf-8")

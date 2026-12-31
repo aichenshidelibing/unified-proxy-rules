@@ -3037,6 +3037,85 @@
         "cdn",
         "captcha"
       ]
+    },
+    "antivirus": {
+      "description": "主流杀毒与安全软件病毒库更新域名（卡巴斯基 Kaspersky / 火绒 / 360 / 金山 / ESET / Bitdefender / Avast / Dr.Web 等）",
+      "sources": [
+        {
+          "name": "MetaCubeX/meta-rules-dat: category-antivirus.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-antivirus.list",
+          "format": "mihomo_text"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: kaspersky.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/kaspersky.list",
+          "format": "mihomo_text"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: eset.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/eset.list",
+          "format": "mihomo_text"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: drweb.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/drweb.list",
+          "format": "mihomo_text"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: category-network-security-cn.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-network-security-cn.list",
+          "format": "mihomo_text"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: qihoo360.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/qihoo360.list",
+          "format": "mihomo_text"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: kingsoft.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/kingsoft.list",
+          "format": "mihomo_text"
+        },
+        {
+          "name": "custom/categories/antivirus.list",
+          "path": "custom/categories/antivirus.list",
+          "format": "classical"
+        }
+      ]
+    },
+    "china-all": {
+      "description": "国内全量直连整合包（聚合国内域名、国内 IP、局域网、国内大厂、Apple/Google/Microsoft CN、国内游戏与下载 CDN、PT/BT Tracker、国内测速及杀毒软件更新）",
+      "sources": [],
+      "include_categories": [
+        "direct",
+        "cn",
+        "cnip",
+        "private",
+        "privateip",
+        "antivirus",
+        "games-cn",
+        "steam-cn",
+        "steam-cdn",
+        "game-download-cdn",
+        "trackerslist",
+        "apple-cn",
+        "google-cn",
+        "microsoft-cn",
+        "iptv-cn",
+        "wechat",
+        "tencent",
+        "alibaba",
+        "bytedance",
+        "douyin",
+        "baidu",
+        "jd",
+        "netease",
+        "xiaomi",
+        "huawei",
+        "bilibili",
+        "iqiyi",
+        "youku"
+      ]
     }
   }
 }
