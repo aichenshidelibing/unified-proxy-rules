@@ -1,0 +1,6 @@
+# NAME: kktv
+# FORMAT: v2ray-geosite-txt
+# RULES: 3
+kktv.com.tw
+kktv.me
+theater-kktv.cdn.hinet.net

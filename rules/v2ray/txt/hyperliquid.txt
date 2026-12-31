@@ -1,0 +1,6 @@
+# NAME: hyperliquid
+# FORMAT: v2ray-geosite-txt
+# RULES: 3
+hyperfoundation.org
+hyperliquid.xyz
+hypurrscan.io

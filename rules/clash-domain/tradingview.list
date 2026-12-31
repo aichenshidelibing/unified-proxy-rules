@@ -1,0 +1,5 @@
+# NAME: tradingview
+# FORMAT: mihomo-domain-text
+# RULES: 2
++.tradingview-widget.com
++.tradingview.com

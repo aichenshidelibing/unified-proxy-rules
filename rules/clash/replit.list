@@ -1,0 +1,7 @@
+# NAME: replit
+# FORMAT: surge-classical-list
+# RULES: 4
+DOMAIN-SUFFIX,repl.co
+DOMAIN-SUFFIX,repl.it
+DOMAIN-SUFFIX,replit.com
+DOMAIN-SUFFIX,replit.dev

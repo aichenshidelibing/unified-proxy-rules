@@ -1,0 +1,5 @@
+# NAME: substack
+# FORMAT: v2ray-geosite-txt
+# RULES: 2
+substack.com
+substackcdn.com

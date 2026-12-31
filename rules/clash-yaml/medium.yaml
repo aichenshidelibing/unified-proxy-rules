@@ -1,0 +1,6 @@
+# NAME: medium
+# FORMAT: mihomo-domain-yaml
+# RULES: 2
+payload:
+  - '+.medium.com'
+  - '+.medium.systems'

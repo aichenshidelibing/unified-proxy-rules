@@ -1,0 +1,48 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "baseten.co",
+        "cerebras.ai",
+        "civitai.com",
+        "deepinfra.com",
+        "fal.ai",
+        "fal.media",
+        "fireworks.ai",
+        "hf.co",
+        "hf.space",
+        "huggingface.co",
+        "hyperbolic.xyz",
+        "kaggle.com",
+        "kaggle.io",
+        "kaggle.net",
+        "kaggleusercontent.com",
+        "lambdalabs.com",
+        "liblib.art",
+        "lmarena.ai",
+        "lmsys.org",
+        "modal.com",
+        "modelscope.ai",
+        "modelscope.cn",
+        "novita.ai",
+        "ollama.ai",
+        "ollama.com",
+        "openrouter.ai",
+        "promptbase.com",
+        "prompthero.com",
+        "replicate.com",
+        "replicate.delivery",
+        "runpod.io",
+        "sambanova.ai",
+        "seaart.ai",
+        "siliconflow.com",
+        "tensor.art",
+        "together.ai",
+        "together.xyz",
+        "vast.ai",
+        "weights.gg"
+      ]
+    }
+  ]
+}

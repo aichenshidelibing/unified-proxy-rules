@@ -1,0 +1,9 @@
+# NAME: coinbase
+# FORMAT: mihomo-domain-yaml
+# RULES: 5
+payload:
+  - '+.base.org'
+  - '+.cbhq.net'
+  - '+.coinbase.com'
+  - '+.coinbase.dev'
+  - '+.coinbasecloud.net'

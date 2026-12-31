@@ -1,0 +1,5 @@
+# NAME: deribit
+# FORMAT: surge-classical-list
+# RULES: 2
+DOMAIN-SUFFIX,deribit.com
+DOMAIN,deribit.cdn.prismic.io

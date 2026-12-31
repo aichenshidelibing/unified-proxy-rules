@@ -1,0 +1,5 @@
+# NAME: suno
+# FORMAT: v2ray-geosite-txt
+# RULES: 2
+suno.ai
+suno.com

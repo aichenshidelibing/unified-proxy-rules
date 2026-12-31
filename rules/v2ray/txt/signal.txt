@@ -1,0 +1,11 @@
+# NAME: signal
+# FORMAT: v2ray-geosite-txt
+# RULES: 8
+signal.art
+signal.group
+signal.link
+signal.me
+signal.org
+signal.tube
+signalusers.org
+whispersystems.org

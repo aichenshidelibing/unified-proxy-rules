@@ -1,0 +1,5 @@
+# NAME: coinmarketcap
+# FORMAT: v2ray-geosite-txt
+# RULES: 2
+coinmarketcap.com
+coinmarketcap.io

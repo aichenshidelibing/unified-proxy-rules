@@ -1,0 +1,5 @@
+# NAME: replicate
+# FORMAT: surge-classical-list
+# RULES: 2
+DOMAIN-SUFFIX,replicate.com
+DOMAIN-SUFFIX,replicate.delivery

@@ -1,0 +1,7 @@
+# NAME: teams
+# FORMAT: v2ray-geosite-txt
+# RULES: 4
+teams.cdn.live.net
+teams.live.com
+teams.microsoft.com
+full:teams.events.data.microsoft.com

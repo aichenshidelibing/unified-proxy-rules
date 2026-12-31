@@ -1,0 +1,9 @@
+# NAME: quora
+# FORMAT: mihomo-domain-text
+# RULES: 6
++.poe.com
++.poecdn.net
++.qr.ae
++.quora.com
++.quoracdn.net
+www.quora.com.cdn.cloudflare.net

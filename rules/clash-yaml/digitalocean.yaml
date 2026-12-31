@@ -1,0 +1,10 @@
+# NAME: digitalocean
+# FORMAT: mihomo-domain-yaml
+# RULES: 6
+payload:
+  - '+.digitalocean-ui.com'
+  - '+.digitalocean.com'
+  - '+.digitaloceanspaces.com'
+  - '+.do.co'
+  - '+.nginxconfig.io'
+  - '+.ondigitalocean.com'

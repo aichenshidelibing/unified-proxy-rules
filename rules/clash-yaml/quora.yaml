@@ -1,0 +1,10 @@
+# NAME: quora
+# FORMAT: mihomo-domain-yaml
+# RULES: 6
+payload:
+  - '+.poe.com'
+  - '+.poecdn.net'
+  - '+.qr.ae'
+  - '+.quora.com'
+  - '+.quoracdn.net'
+  - 'www.quora.com.cdn.cloudflare.net'

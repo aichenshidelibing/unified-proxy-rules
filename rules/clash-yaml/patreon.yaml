@@ -1,0 +1,8 @@
+# NAME: patreon
+# FORMAT: mihomo-domain-yaml
+# RULES: 4
+payload:
+  - '+.patreon.com'
+  - '+.patreoncommunity.com'
+  - '+.patreonusercontent.com'
+  - 'live-patreon-marketing.pantheonsite.io'

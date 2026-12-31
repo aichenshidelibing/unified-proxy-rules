@@ -1,0 +1,6 @@
+# NAME: bitbucket
+# FORMAT: surge-classical-list
+# RULES: 3
+DOMAIN-SUFFIX,bitbucket-pipelines.prod.public.atl-paas.net
+DOMAIN-SUFFIX,bitbucket.io
+DOMAIN-SUFFIX,bitbucket.org

@@ -1,0 +1,6 @@
+# NAME: crypto-com
+# FORMAT: surge-classical-list
+# RULES: 3
+DOMAIN-SUFFIX,cronos.org
+DOMAIN-SUFFIX,crypto.com
+DOMAIN-SUFFIX,mona.co

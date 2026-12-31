@@ -1,0 +1,8 @@
+# NAME: plex
+# FORMAT: mihomo-domain-yaml
+# RULES: 4
+payload:
+  - '+.plex.com'
+  - '+.plex.services'
+  - '+.plex.tv'
+  - '+.plexapp.com'

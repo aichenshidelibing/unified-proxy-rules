@@ -1,0 +1,7 @@
+# NAME: elevenlabs
+# FORMAT: mihomo-domain-yaml
+# RULES: 3
+payload:
+  - '+.elevenlabs.com'
+  - '+.elevenlabs.io'
+  - '+.elevenlabsusercontent.com'

@@ -1,0 +1,6 @@
+# NAME: elevenlabs
+# FORMAT: surge-classical-list
+# RULES: 3
+DOMAIN-SUFFIX,elevenlabs.com
+DOMAIN-SUFFIX,elevenlabs.io
+DOMAIN-SUFFIX,elevenlabsusercontent.com

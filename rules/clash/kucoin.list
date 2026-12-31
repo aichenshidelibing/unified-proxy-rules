@@ -1,0 +1,5 @@
+# NAME: kucoin
+# FORMAT: surge-classical-list
+# RULES: 2
+DOMAIN-SUFFIX,kucoin.com
+DOMAIN-SUFFIX,kucoin.plus

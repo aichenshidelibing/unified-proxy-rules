@@ -1,0 +1,6 @@
+# NAME: crunchyroll
+# FORMAT: v2ray-geosite-txt
+# RULES: 3
+crunchyroll.com
+funimation.com
+vrv.co

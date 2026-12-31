@@ -1,0 +1,7 @@
+# NAME: supabase
+# FORMAT: surge-classical-list
+# RULES: 4
+DOMAIN-SUFFIX,supabase.co
+DOMAIN-SUFFIX,supabase.com
+DOMAIN-SUFFIX,supabase.in
+DOMAIN-SUFFIX,supabase.io

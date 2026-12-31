@@ -1,0 +1,12 @@
+# NAME: hashicorp
+# FORMAT: mihomo-domain-yaml
+# RULES: 8
+payload:
+  - '+.consul.io'
+  - '+.hashicorp.com'
+  - '+.nomadproject.io'
+  - '+.packer.io'
+  - '+.terraform.io'
+  - '+.vagrantcloud.com'
+  - '+.vagrantup.com'
+  - '+.vaultproject.io'

@@ -1,0 +1,5 @@
+# NAME: ollama
+# FORMAT: v2ray-geosite-txt
+# RULES: 2
+ollama.ai
+ollama.com

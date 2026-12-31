@@ -1,0 +1,7 @@
+# NAME: opensea
+# FORMAT: mihomo-domain-yaml
+# RULES: 3
+payload:
+  - '+.opensea.io'
+  - '+.openseauserdata.com'
+  - '+.seadn.io'

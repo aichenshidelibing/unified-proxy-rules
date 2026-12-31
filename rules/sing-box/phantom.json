@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "jup.ag",
+        "phantom.app",
+        "phantom.com",
+        "raydium.io",
+        "solana.com",
+        "solscan.io"
+      ]
+    }
+  ]
+}

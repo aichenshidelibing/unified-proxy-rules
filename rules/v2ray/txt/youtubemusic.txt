@@ -1,0 +1,5 @@
+# NAME: youtubemusic
+# FORMAT: v2ray-geosite-txt
+# RULES: 2
+music.youtube.com
+music.youtubekids.com

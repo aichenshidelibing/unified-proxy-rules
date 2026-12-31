@@ -1,0 +1,6 @@
+# NAME: runway
+# FORMAT: mihomo-domain-yaml
+# RULES: 2
+payload:
+  - '+.runway.ml'
+  - '+.runwayml.com'

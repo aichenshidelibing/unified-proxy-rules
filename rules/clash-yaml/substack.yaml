@@ -1,0 +1,6 @@
+# NAME: substack
+# FORMAT: mihomo-domain-yaml
+# RULES: 2
+payload:
+  - '+.substack.com'
+  - '+.substackcdn.com'

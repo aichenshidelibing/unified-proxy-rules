@@ -1,0 +1,16 @@
+# NAME: applemusic
+# FORMAT: mihomo-domain-yaml
+# RULES: 12
+payload:
+  - '+.applemusic.berlin'
+  - '+.applemusic.co'
+  - '+.applemusic.com'
+  - '+.applemusic.com.au'
+  - '+.applemusic.hamburg'
+  - '+.applemusic.wang'
+  - '+.applemusicconnect.com'
+  - '+.applemusicfestival.com'
+  - '+.music.apple.com'
+  - '+.musickit.net'
+  - '+.wwwapplemusic.com'
+  - 'amp-api-edge.media.apple.com'

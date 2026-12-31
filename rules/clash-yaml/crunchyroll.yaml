@@ -1,0 +1,7 @@
+# NAME: crunchyroll
+# FORMAT: mihomo-domain-yaml
+# RULES: 3
+payload:
+  - '+.crunchyroll.com'
+  - '+.funimation.com'
+  - '+.vrv.co'

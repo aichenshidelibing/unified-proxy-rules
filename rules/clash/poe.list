@@ -1,0 +1,5 @@
+# NAME: poe
+# FORMAT: surge-classical-list
+# RULES: 2
+DOMAIN-SUFFIX,poe.com
+DOMAIN-SUFFIX,poecdn.net

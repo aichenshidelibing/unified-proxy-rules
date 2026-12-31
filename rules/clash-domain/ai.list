@@ -1,6 +1,6 @@
 # NAME: ai
 # FORMAT: mihomo-domain-text
-# RULES: 257
+# RULES: 268
 +.agentclientprotocol.com
 +.ai.dev
 +.ai.google.dev
@@ -20,7 +20,9 @@
 +.artificialanalysis.ai
 +.bard.google.com
 +.bolt.new
++.c.ai
 +.cerebras.ai
++.character.ai
 +.chat.com
 +.chatbotclaude.com
 +.chatgpt.com
@@ -30,6 +32,7 @@
 +.cici.com
 +.ciciai.com
 +.ciciaicdn.com
++.civitai.com
 +.clau.de
 +.claude.ai
 +.claude.app
@@ -71,6 +74,8 @@
 +.cursorvm.com
 +.deepmind.com
 +.deepmind.google
++.deepseek.com
++.deepseeksvc.com
 +.deepwiki.com
 +.deepwiki.org
 +.devin.ai
@@ -138,6 +143,7 @@
 +.midjourney.com
 +.minimax.io
 +.mistral.ai
++.mjcdn.com
 +.moonshot.ai
 +.mozilla.ai
 +.muse.ai
@@ -151,6 +157,7 @@
 +.oaistatic.com
 +.oaistatsig.com
 +.oaiusercontent.com
++.ollama.ai
 +.ollama.com
 +.opal.google
 +.opal.google.com
@@ -175,6 +182,10 @@
 +.qwen.ai
 +.qwen.com
 +.qwenlm.ai
++.replicate.com
++.replicate.delivery
++.runway.ml
++.runwayml.com
 +.searchgpt.com
 +.sider.ai
 +.sora.com

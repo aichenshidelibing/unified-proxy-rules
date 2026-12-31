@@ -1,0 +1,15 @@
+# NAME: applemusic
+# FORMAT: v2ray-geosite-txt
+# RULES: 12
+applemusic.berlin
+applemusic.co
+applemusic.com
+applemusic.com.au
+applemusic.hamburg
+applemusic.wang
+applemusicconnect.com
+applemusicfestival.com
+music.apple.com
+musickit.net
+wwwapplemusic.com
+full:amp-api-edge.media.apple.com

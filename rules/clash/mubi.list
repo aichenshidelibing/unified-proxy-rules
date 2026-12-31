@@ -1,0 +1,5 @@
+# NAME: mubi
+# FORMAT: surge-classical-list
+# RULES: 2
+DOMAIN-SUFFIX,mubi.com
+DOMAIN-SUFFIX,mubicdn.net

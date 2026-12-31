@@ -1,0 +1,7 @@
+# NAME: bitfinex
+# FORMAT: mihomo-domain-yaml
+# RULES: 3
+payload:
+  - '+.bfx.nu'
+  - '+.bitfinex.com'
+  - '+.tether.to'

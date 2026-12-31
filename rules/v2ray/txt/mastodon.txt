@@ -1,0 +1,7 @@
+# NAME: mastodon
+# FORMAT: v2ray-geosite-txt
+# RULES: 4
+joinmastodon.org
+mastodon.online
+mastodon.social
+mstdn.social

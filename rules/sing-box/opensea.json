@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "opensea.io",
+        "openseauserdata.com",
+        "seadn.io"
+      ]
+    }
+  ]
+}

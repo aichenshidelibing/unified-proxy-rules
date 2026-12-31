@@ -1,0 +1,6 @@
+# NAME: bluesky
+# FORMAT: mihomo-domain-text
+# RULES: 3
++.bsky.app
++.bsky.network
++.bsky.social

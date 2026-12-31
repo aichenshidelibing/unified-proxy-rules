@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "bitget.com",
+        "bitgetapp.com",
+        "bitgetapps.com",
+        "bitgetimg.com",
+        "bitgetstatic.com",
+        "bitkeep.com",
+        "bitkeep.top"
+      ]
+    }
+  ]
+}

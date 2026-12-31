@@ -1,0 +1,7 @@
+# NAME: windsurf
+# FORMAT: surge-classical-list
+# RULES: 4
+DOMAIN-SUFFIX,codeium.com
+DOMAIN-SUFFIX,codeiumdata.com
+DOMAIN-SUFFIX,windsurf.build
+DOMAIN-SUFFIX,windsurf.com

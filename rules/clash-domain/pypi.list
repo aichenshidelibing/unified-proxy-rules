@@ -1,0 +1,9 @@
+# NAME: pypi
+# FORMAT: mihomo-domain-text
+# RULES: 6
++.pycon.org
++.pypa.io
++.pypi.io
++.pypi.org
++.python.org
++.pythonhosted.org

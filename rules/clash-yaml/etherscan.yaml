@@ -1,0 +1,13 @@
+# NAME: etherscan
+# FORMAT: mihomo-domain-yaml
+# RULES: 9
+payload:
+  - '+.arbiscan.io'
+  - '+.basescan.org'
+  - '+.blockchair.com'
+  - '+.bscscan.com'
+  - '+.etherscan.io'
+  - '+.mempool.space'
+  - '+.polygonscan.com'
+  - '+.tonscan.org'
+  - '+.tronscan.org'

@@ -1,0 +1,12 @@
+# NAME: etherscan
+# FORMAT: surge-classical-list
+# RULES: 9
+DOMAIN-SUFFIX,arbiscan.io
+DOMAIN-SUFFIX,basescan.org
+DOMAIN-SUFFIX,blockchair.com
+DOMAIN-SUFFIX,bscscan.com
+DOMAIN-SUFFIX,etherscan.io
+DOMAIN-SUFFIX,mempool.space
+DOMAIN-SUFFIX,polygonscan.com
+DOMAIN-SUFFIX,tonscan.org
+DOMAIN-SUFFIX,tronscan.org

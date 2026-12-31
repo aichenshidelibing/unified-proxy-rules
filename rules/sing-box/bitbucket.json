@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "bitbucket-pipelines.prod.public.atl-paas.net",
+        "bitbucket.io",
+        "bitbucket.org"
+      ]
+    }
+  ]
+}

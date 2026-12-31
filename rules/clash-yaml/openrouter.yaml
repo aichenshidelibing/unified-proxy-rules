@@ -1,0 +1,5 @@
+# NAME: openrouter
+# FORMAT: mihomo-domain-yaml
+# RULES: 1
+payload:
+  - '+.openrouter.ai'

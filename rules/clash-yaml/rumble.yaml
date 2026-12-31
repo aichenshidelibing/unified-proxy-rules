@@ -1,0 +1,6 @@
+# NAME: rumble
+# FORMAT: mihomo-domain-yaml
+# RULES: 2
+payload:
+  - '+.rmbl.ws'
+  - '+.rumble.com'

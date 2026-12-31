@@ -1,0 +1,6 @@
+# NAME: ollama
+# FORMAT: mihomo-domain-yaml
+# RULES: 2
+payload:
+  - '+.ollama.ai'
+  - '+.ollama.com'

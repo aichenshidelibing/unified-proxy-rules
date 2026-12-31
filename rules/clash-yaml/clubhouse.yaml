@@ -1,0 +1,7 @@
+# NAME: clubhouse
+# FORMAT: mihomo-domain-yaml
+# RULES: 3
+payload:
+  - '+.clubhouse.com'
+  - '+.clubhouseapi.com'
+  - '+.joinclubhouse.com'

@@ -1,0 +1,6 @@
+# NAME: bitflyer
+# FORMAT: mihomo-domain-yaml
+# RULES: 2
+payload:
+  - '+.bitflyer.com'
+  - '+.bitflyer.jp'

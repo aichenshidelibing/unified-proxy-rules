@@ -1,0 +1,7 @@
+# NAME: kktv
+# FORMAT: mihomo-domain-yaml
+# RULES: 3
+payload:
+  - '+.kktv.com.tw'
+  - '+.kktv.me'
+  - '+.theater-kktv.cdn.hinet.net'

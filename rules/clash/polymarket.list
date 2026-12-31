@@ -1,0 +1,5 @@
+# NAME: polymarket
+# FORMAT: surge-classical-list
+# RULES: 2
+DOMAIN-SUFFIX,polymarket.com
+DOMAIN-SUFFIX,polymarket.io

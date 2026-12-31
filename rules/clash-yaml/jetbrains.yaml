@@ -1,0 +1,27 @@
+# NAME: jetbrains
+# FORMAT: mihomo-domain-yaml
+# RULES: 23
+payload:
+  - '+.datalore.io'
+  - '+.grazie.ai'
+  - '+.intellij.com'
+  - '+.intellij.net'
+  - '+.intellij.org'
+  - '+.jb.gg'
+  - '+.jetbrains.ai'
+  - '+.jetbrains.cloud'
+  - '+.jetbrains.com'
+  - '+.jetbrains.com.cn'
+  - '+.jetbrains.dev'
+  - '+.jetbrains.net'
+  - '+.jetbrains.org'
+  - '+.jetbrains.ru'
+  - '+.jetbrains.space'
+  - '+.jetbrains.team'
+  - '+.kotl.in'
+  - '+.kotlinconf.com'
+  - '+.kotlinlang.org'
+  - '+.ktor.io'
+  - '+.myjetbrains.com'
+  - '+.talkingkotlin.com'
+  - '+.youtrack.cloud'

@@ -1,0 +1,7 @@
+# NAME: plex
+# FORMAT: surge-classical-list
+# RULES: 4
+DOMAIN-SUFFIX,plex.com
+DOMAIN-SUFFIX,plex.services
+DOMAIN-SUFFIX,plex.tv
+DOMAIN-SUFFIX,plexapp.com

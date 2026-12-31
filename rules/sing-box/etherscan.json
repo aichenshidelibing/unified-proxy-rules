@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "arbiscan.io",
+        "basescan.org",
+        "blockchair.com",
+        "bscscan.com",
+        "etherscan.io",
+        "mempool.space",
+        "polygonscan.com",
+        "tonscan.org",
+        "tronscan.org"
+      ]
+    }
+  ]
+}

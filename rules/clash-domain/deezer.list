@@ -1,0 +1,5 @@
+# NAME: deezer
+# FORMAT: mihomo-domain-text
+# RULES: 2
++.deezer.com
++.dzcdn.net

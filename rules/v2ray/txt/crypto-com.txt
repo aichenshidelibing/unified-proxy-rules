@@ -1,0 +1,6 @@
+# NAME: crypto-com
+# FORMAT: v2ray-geosite-txt
+# RULES: 3
+cronos.org
+crypto.com
+mona.co

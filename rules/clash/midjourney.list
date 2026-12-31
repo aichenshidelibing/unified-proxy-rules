@@ -1,0 +1,5 @@
+# NAME: midjourney
+# FORMAT: surge-classical-list
+# RULES: 2
+DOMAIN-SUFFIX,midjourney.com
+DOMAIN-SUFFIX,mjcdn.com

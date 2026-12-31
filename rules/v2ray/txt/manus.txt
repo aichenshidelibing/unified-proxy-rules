@@ -1,0 +1,5 @@
+# NAME: manus
+# FORMAT: v2ray-geosite-txt
+# RULES: 2
+manus.im
+manuscdn.com

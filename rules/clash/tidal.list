@@ -1,0 +1,6 @@
+# NAME: tidal
+# FORMAT: surge-classical-list
+# RULES: 3
+DOMAIN-SUFFIX,tidal.com
+DOMAIN-SUFFIX,tidalhifi.com
+DOMAIN-SUFFIX,wimpmusic.com

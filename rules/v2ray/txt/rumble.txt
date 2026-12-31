@@ -1,0 +1,5 @@
+# NAME: rumble
+# FORMAT: v2ray-geosite-txt
+# RULES: 2
+rmbl.ws
+rumble.com

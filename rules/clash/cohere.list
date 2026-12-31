@@ -1,0 +1,5 @@
+# NAME: cohere
+# FORMAT: surge-classical-list
+# RULES: 2
+DOMAIN-SUFFIX,cohere.ai
+DOMAIN-SUFFIX,cohere.com

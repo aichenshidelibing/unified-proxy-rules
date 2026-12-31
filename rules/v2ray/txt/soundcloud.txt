@@ -1,0 +1,6 @@
+# NAME: soundcloud
+# FORMAT: v2ray-geosite-txt
+# RULES: 3
+sndcdn.com
+soundcloud.cloud
+soundcloud.com

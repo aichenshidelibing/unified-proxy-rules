@@ -1,0 +1,6 @@
+# NAME: homebrew
+# FORMAT: mihomo-domain-yaml
+# RULES: 2
+payload:
+  - '+.brew.sh'
+  - 'homebrew.bintray.com'

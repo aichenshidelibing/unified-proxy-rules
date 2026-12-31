@@ -1,0 +1,6 @@
+# NAME: kucoin
+# FORMAT: mihomo-domain-yaml
+# RULES: 2
+payload:
+  - '+.kucoin.com'
+  - '+.kucoin.plus'

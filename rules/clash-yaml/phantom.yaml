@@ -1,0 +1,10 @@
+# NAME: phantom
+# FORMAT: mihomo-domain-yaml
+# RULES: 6
+payload:
+  - '+.jup.ag'
+  - '+.phantom.app'
+  - '+.phantom.com'
+  - '+.raydium.io'
+  - '+.solana.com'
+  - '+.solscan.io'

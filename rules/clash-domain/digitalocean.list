@@ -1,0 +1,9 @@
+# NAME: digitalocean
+# FORMAT: mihomo-domain-text
+# RULES: 6
++.digitalocean-ui.com
++.digitalocean.com
++.digitaloceanspaces.com
++.do.co
++.nginxconfig.io
++.ondigitalocean.com

@@ -1,0 +1,12 @@
+# NAME: dazn
+# FORMAT: mihomo-domain-yaml
+# RULES: 8
+payload:
+  - '+.dazn-api.com'
+  - '+.dazn.com'
+  - '+.dazndn.com'
+  - '+.daznfeeds.com'
+  - '+.daznplayer.com'
+  - '+.daznservices.com'
+  - '+.indazn.com'
+  - '+.indaznlab.com'

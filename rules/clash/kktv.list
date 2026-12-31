@@ -1,0 +1,6 @@
+# NAME: kktv
+# FORMAT: surge-classical-list
+# RULES: 3
+DOMAIN-SUFFIX,kktv.com.tw
+DOMAIN-SUFFIX,kktv.me
+DOMAIN-SUFFIX,theater-kktv.cdn.hinet.net

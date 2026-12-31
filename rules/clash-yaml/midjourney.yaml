@@ -1,0 +1,6 @@
+# NAME: midjourney
+# FORMAT: mihomo-domain-yaml
+# RULES: 2
+payload:
+  - '+.midjourney.com'
+  - '+.mjcdn.com'

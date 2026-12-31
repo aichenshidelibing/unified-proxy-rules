@@ -1,0 +1,6 @@
+# NAME: suno
+# FORMAT: mihomo-domain-yaml
+# RULES: 2
+payload:
+  - '+.suno.ai'
+  - '+.suno.com'

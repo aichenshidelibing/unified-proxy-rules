@@ -1,0 +1,8 @@
+# NAME: mexc
+# FORMAT: mihomo-domain-yaml
+# RULES: 4
+payload:
+  - '+.mexc.co'
+  - '+.mexc.com'
+  - '+.mexcsensors.com'
+  - '+.mocortech.com'

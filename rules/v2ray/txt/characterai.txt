@@ -1,0 +1,5 @@
+# NAME: characterai
+# FORMAT: v2ray-geosite-txt
+# RULES: 2
+c.ai
+character.ai

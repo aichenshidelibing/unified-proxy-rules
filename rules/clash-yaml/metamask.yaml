@@ -1,0 +1,10 @@
+# NAME: metamask
+# FORMAT: mihomo-domain-yaml
+# RULES: 6
+payload:
+  - '+.consensys.io'
+  - '+.consensys.net'
+  - '+.infura.io'
+  - '+.linea.build'
+  - '+.metamask.github.io'
+  - '+.metamask.io'

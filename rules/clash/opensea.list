@@ -1,0 +1,6 @@
+# NAME: opensea
+# FORMAT: surge-classical-list
+# RULES: 3
+DOMAIN-SUFFIX,opensea.io
+DOMAIN-SUFFIX,openseauserdata.com
+DOMAIN-SUFFIX,seadn.io

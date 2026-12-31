@@ -1,0 +1,12 @@
+# NAME: paramount
+# FORMAT: v2ray-geosite-txt
+# RULES: 9
+cbsaavideo.com
+cbsi.com
+cbsivideo.com
+paramountplus.com
+pplusstatic.com
+full:cbsi.live.ott.irdeto.com
+full:cbsplaylistserver.aws.syncbak.com
+full:cbsservice.aws.syncbak.com
+full:link.theplatform.com

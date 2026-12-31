@@ -1,0 +1,42 @@
+# NAME: model-markets
+# FORMAT: surge-classical-list
+# RULES: 39
+DOMAIN-SUFFIX,baseten.co
+DOMAIN-SUFFIX,cerebras.ai
+DOMAIN-SUFFIX,civitai.com
+DOMAIN-SUFFIX,deepinfra.com
+DOMAIN-SUFFIX,fal.ai
+DOMAIN-SUFFIX,fal.media
+DOMAIN-SUFFIX,fireworks.ai
+DOMAIN-SUFFIX,hf.co
+DOMAIN-SUFFIX,hf.space
+DOMAIN-SUFFIX,huggingface.co
+DOMAIN-SUFFIX,hyperbolic.xyz
+DOMAIN-SUFFIX,kaggle.com
+DOMAIN-SUFFIX,kaggle.io
+DOMAIN-SUFFIX,kaggle.net
+DOMAIN-SUFFIX,kaggleusercontent.com
+DOMAIN-SUFFIX,lambdalabs.com
+DOMAIN-SUFFIX,liblib.art
+DOMAIN-SUFFIX,lmarena.ai
+DOMAIN-SUFFIX,lmsys.org
+DOMAIN-SUFFIX,modal.com
+DOMAIN-SUFFIX,modelscope.ai
+DOMAIN-SUFFIX,modelscope.cn
+DOMAIN-SUFFIX,novita.ai
+DOMAIN-SUFFIX,ollama.ai
+DOMAIN-SUFFIX,ollama.com
+DOMAIN-SUFFIX,openrouter.ai
+DOMAIN-SUFFIX,promptbase.com
+DOMAIN-SUFFIX,prompthero.com
+DOMAIN-SUFFIX,replicate.com
+DOMAIN-SUFFIX,replicate.delivery
+DOMAIN-SUFFIX,runpod.io
+DOMAIN-SUFFIX,sambanova.ai
+DOMAIN-SUFFIX,seaart.ai
+DOMAIN-SUFFIX,siliconflow.com
+DOMAIN-SUFFIX,tensor.art
+DOMAIN-SUFFIX,together.ai
+DOMAIN-SUFFIX,together.xyz
+DOMAIN-SUFFIX,vast.ai
+DOMAIN-SUFFIX,weights.gg

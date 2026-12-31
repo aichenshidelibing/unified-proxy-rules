@@ -1,0 +1,6 @@
+# NAME: polymarket
+# FORMAT: mihomo-domain-yaml
+# RULES: 2
+payload:
+  - '+.polymarket.com'
+  - '+.polymarket.io'

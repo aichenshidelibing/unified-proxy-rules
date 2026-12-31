@@ -1,0 +1,8 @@
+# NAME: coinbase
+# FORMAT: v2ray-geosite-txt
+# RULES: 5
+base.org
+cbhq.net
+coinbase.com
+coinbase.dev
+coinbasecloud.net

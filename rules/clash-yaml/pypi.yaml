@@ -1,0 +1,10 @@
+# NAME: pypi
+# FORMAT: mihomo-domain-yaml
+# RULES: 6
+payload:
+  - '+.pycon.org'
+  - '+.pypa.io'
+  - '+.pypi.io'
+  - '+.pypi.org'
+  - '+.python.org'
+  - '+.pythonhosted.org'

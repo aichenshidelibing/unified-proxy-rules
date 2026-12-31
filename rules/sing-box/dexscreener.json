@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "arkhamintelligence.com",
+        "birdeye.so",
+        "defillama.com",
+        "dexscreener.com",
+        "dextools.io",
+        "dune.com",
+        "gmgn.ai",
+        "nansen.ai"
+      ]
+    }
+  ]
+}

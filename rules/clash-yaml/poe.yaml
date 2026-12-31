@@ -1,0 +1,6 @@
+# NAME: poe
+# FORMAT: mihomo-domain-yaml
+# RULES: 2
+payload:
+  - '+.poe.com'
+  - '+.poecdn.net'

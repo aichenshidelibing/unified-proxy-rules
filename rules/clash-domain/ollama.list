@@ -1,0 +1,5 @@
+# NAME: ollama
+# FORMAT: mihomo-domain-text
+# RULES: 2
++.ollama.ai
++.ollama.com

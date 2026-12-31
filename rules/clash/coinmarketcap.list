@@ -1,0 +1,5 @@
+# NAME: coinmarketcap
+# FORMAT: surge-classical-list
+# RULES: 2
+DOMAIN-SUFFIX,coinmarketcap.com
+DOMAIN-SUFFIX,coinmarketcap.io

@@ -1,0 +1,9 @@
+# NAME: phantom
+# FORMAT: v2ray-geosite-txt
+# RULES: 6
+jup.ag
+phantom.app
+phantom.com
+raydium.io
+solana.com
+solscan.io

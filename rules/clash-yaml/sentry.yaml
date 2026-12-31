@@ -1,0 +1,8 @@
+# NAME: sentry
+# FORMAT: mihomo-domain-yaml
+# RULES: 4
+payload:
+  - '+.getsentry.com'
+  - '+.sentry-cdn.com'
+  - '+.sentry.dev'
+  - '+.sentry.io'

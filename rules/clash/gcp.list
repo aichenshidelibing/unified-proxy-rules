@@ -1,0 +1,14 @@
+# NAME: gcp
+# FORMAT: surge-classical-list
+# RULES: 11
+DOMAIN-SUFFIX,appspot.com
+DOMAIN-SUFFIX,cloud.google.com
+DOMAIN-SUFFIX,cloudfunctions.net
+DOMAIN-SUFFIX,firebase.google.com
+DOMAIN-SUFFIX,firebaseapp.com
+DOMAIN-SUFFIX,firebaseio.com
+DOMAIN-SUFFIX,gcr.io
+DOMAIN-SUFFIX,googleapis.com
+DOMAIN-SUFFIX,pkg.dev
+DOMAIN-SUFFIX,run.app
+DOMAIN-SUFFIX,web.app

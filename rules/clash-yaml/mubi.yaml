@@ -1,0 +1,6 @@
+# NAME: mubi
+# FORMAT: mihomo-domain-yaml
+# RULES: 2
+payload:
+  - '+.mubi.com'
+  - '+.mubicdn.net'

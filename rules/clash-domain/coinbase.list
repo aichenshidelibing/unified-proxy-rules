@@ -1,0 +1,8 @@
+# NAME: coinbase
+# FORMAT: mihomo-domain-text
+# RULES: 5
++.base.org
++.cbhq.net
++.coinbase.com
++.coinbase.dev
++.coinbasecloud.net

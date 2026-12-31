@@ -1,0 +1,6 @@
+# NAME: npmjs
+# FORMAT: mihomo-domain-text
+# RULES: 3
++.npm.community
++.npmjs.com
++.npmjs.org

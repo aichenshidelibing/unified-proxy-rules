@@ -1,0 +1,6 @@
+# NAME: characterai
+# FORMAT: mihomo-domain-yaml
+# RULES: 2
+payload:
+  - '+.c.ai'
+  - '+.character.ai'

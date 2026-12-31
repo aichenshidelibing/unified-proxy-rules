@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "base.org",
+        "cbhq.net",
+        "coinbase.com",
+        "coinbase.dev",
+        "coinbasecloud.net"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# NAME: homebrew
+# FORMAT: surge-classical-list
+# RULES: 2
+DOMAIN-SUFFIX,brew.sh
+DOMAIN,homebrew.bintray.com

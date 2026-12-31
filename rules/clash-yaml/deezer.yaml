@@ -1,0 +1,6 @@
+# NAME: deezer
+# FORMAT: mihomo-domain-yaml
+# RULES: 2
+payload:
+  - '+.deezer.com'
+  - '+.dzcdn.net'

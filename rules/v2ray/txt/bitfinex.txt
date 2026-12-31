@@ -1,0 +1,6 @@
+# NAME: bitfinex
+# FORMAT: v2ray-geosite-txt
+# RULES: 3
+bfx.nu
+bitfinex.com
+tether.to

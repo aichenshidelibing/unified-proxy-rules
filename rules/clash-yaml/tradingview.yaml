@@ -1,0 +1,6 @@
+# NAME: tradingview
+# FORMAT: mihomo-domain-yaml
+# RULES: 2
+payload:
+  - '+.tradingview-widget.com'
+  - '+.tradingview.com'
