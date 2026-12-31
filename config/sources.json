@@ -226,6 +226,48 @@
           "name": "Aethersailor/Custom_OpenClash_Rules: IPTVMainland_Domain.list",
           "url": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/IPTVMainland_Domain.list",
           "format": "classical_list"
+        },
+        {
+          "name": "blackmatrix7/ios_rule_script: ChinaMax.list (domains)",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/ChinaMax/ChinaMax.list",
+          "format": "classical",
+          "filter": "domain_only"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: cn.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.list",
+          "format": "mihomo_text"
+        },
+        {
+          "name": "aichenshidelibing/clash: speedtest-china.list",
+          "url": "https://raw.githubusercontent.com/aichenshidelibing/clash/main/speedtest-china.list",
+          "format": "classical"
+        },
+        {
+          "name": "blackmatrix7/ios_rule_script: PrivateTracker.list (domains)",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/PrivateTracker/PrivateTracker.list",
+          "format": "classical",
+          "filter": "domain_only"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: category-pt.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-pt.list",
+          "format": "mihomo_text"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: category-public-tracker.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-public-tracker.list",
+          "format": "mihomo_text"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: category-games@cn.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-games@cn.list",
+          "format": "mihomo_text"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: category-game-platforms-download.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-game-platforms-download.list",
+          "format": "mihomo_text"
         }
       ]
     },
@@ -271,6 +313,22 @@
           "name": "DustinWin/ruleset_geodata: cn.json",
           "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/cn.json",
           "format": "singbox_json"
+        },
+        {
+          "name": "blackmatrix7/ios_rule_script: ChinaMax.list (domains)",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/ChinaMax/ChinaMax.list",
+          "format": "classical",
+          "filter": "domain_only"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: cn.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.list",
+          "format": "mihomo_text"
+        },
+        {
+          "name": "aichenshidelibing/clash: speedtest-china.list",
+          "url": "https://raw.githubusercontent.com/aichenshidelibing/clash/main/speedtest-china.list",
+          "format": "classical"
         }
       ]
     },
@@ -322,6 +380,12 @@
           "url": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Lan.list",
           "format": "classical_list",
           "filter": "domain_only"
+        },
+        {
+          "name": "blackmatrix7/ios_rule_script: Lan.list (domains)",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Lan/Lan.list",
+          "format": "classical",
+          "filter": "domain_only"
         }
       ]
     },
@@ -343,6 +407,12 @@
           "url": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Lan.list",
           "format": "classical_list",
           "filter": "ip_only"
+        },
+        {
+          "name": "blackmatrix7/ios_rule_script: Lan.list (IPs)",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Lan/Lan.list",
+          "format": "classical",
+          "filter": "ip_only"
         }
       ]
     },
@@ -358,6 +428,12 @@
           "name": "DustinWin/ruleset_geodata: cnip.json",
           "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/cnip.json",
           "format": "singbox_json"
+        },
+        {
+          "name": "blackmatrix7/ios_rule_script: ChinaMax.list (IPs)",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/ChinaMax/ChinaMax.list",
+          "format": "classical",
+          "filter": "ip_only"
         }
       ]
     },
@@ -911,6 +987,11 @@
           "name": "MetaCubeX/meta-rules-dat: adobe.list",
           "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/adobe.list",
           "format": "mihomo_text"
+        },
+        {
+          "name": "blackmatrix7/ios_rule_script: Adobe.list",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Adobe/Adobe.list",
+          "format": "classical"
         }
       ]
     },
@@ -1229,6 +1310,11 @@
           "name": "Aethersailor/Custom_OpenClash_Rules: Game_Download_CDN.list",
           "url": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Game_Download_CDN.list",
           "format": "classical_list"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: category-games@cn.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-games@cn.list",
+          "format": "mihomo_text"
         }
       ]
     },
@@ -1274,6 +1360,11 @@
           "name": "Aethersailor/Custom_OpenClash_Rules: Game_Download_CDN.list",
           "url": "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/Game_Download_CDN.list",
           "format": "classical_list"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: category-game-platforms-download.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-game-platforms-download.list",
+          "format": "mihomo_text"
         }
       ]
     },
@@ -1539,6 +1630,21 @@
           "name": "DustinWin/ruleset_geodata: trackerslist.json",
           "url": "https://github.com/DustinWin/ruleset_geodata/releases/download/sing-box-ruleset/trackerslist.json",
           "format": "singbox_json"
+        },
+        {
+          "name": "blackmatrix7/ios_rule_script: PrivateTracker.list",
+          "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/PrivateTracker/PrivateTracker.list",
+          "format": "classical"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: category-pt.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-pt.list",
+          "format": "mihomo_text"
+        },
+        {
+          "name": "MetaCubeX/meta-rules-dat: category-public-tracker.list",
+          "url": "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-public-tracker.list",
+          "format": "mihomo_text"
         }
       ]
     },
