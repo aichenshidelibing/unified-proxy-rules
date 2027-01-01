@@ -1,6 +1,6 @@
 # NAME: trackerslist
 # FORMAT: mihomo-domain-text
-# RULES: 506
+# RULES: 507
 +.004430.xyz
 +.0123456789nonexistent.com
 +.1ptba.com
@@ -365,7 +365,6 @@ torrents.tmtime.dev
 torrentsmd.com
 tr.abiir.top
 tr.abir.ga
-tr.btube3.com
 tr.doogh.club
 tr.highstar.shop
 tr.kxmp.cf
@@ -408,6 +407,7 @@ tracker.doko.moe
 tracker.ducks.party
 tracker.dump.cl
 tracker.edkj.club
+tracker.enitin.xyz
 tracker.evergarden.uk
 tracker.fansub.id
 tracker.fastpeer.top
@@ -473,6 +473,7 @@ tracker.skynetcloud.site
 tracker.skyts.net
 tracker.startwork.cv
 tracker.su-data.com
+tracker.swarm.vrma.dev
 tracker.t-1.org
 tracker.t-rb.org
 tracker.tallpenguin.org

@@ -1,6 +1,6 @@
 # NAME: tencent
 # FORMAT: mihomo-domain-text
-# RULES: 560
+# RULES: 566
 +.17roco.com
 +.97ting.com
 +.acctdns.com
@@ -272,6 +272,7 @@
 +.qidian.com
 +.qlivecdn.com
 +.qlogo.cn
++.qmail.com
 +.qpic.cn
 +.qq.cn.com
 +.qq.com
@@ -294,6 +295,7 @@
 +.robloxdev.cn
 +.rongshuxia.com
 +.rtx.com.cn
++.rtxapp.com
 +.rumt-sg.com
 +.rumt-us.com
 +.rumt-zh.com
@@ -452,11 +454,14 @@
 +.tencentid.com
 +.tencentidentity.com
 +.tencentmaas.com
++.tencentmeeting.cn
++.tencentmeeting.com
 +.tencentmiying.com
 +.tencentmusic.com
 +.tencentproxy.com
 +.tencentrio.com
 +.tencentstart.com
++.tencentsuite.com
 +.tencenttid.com
 +.tencentwemeet.club
 +.tencentwepark.com
@@ -533,6 +538,7 @@
 +.wxgateway.com
 +.wxlivecdn.com
 +.wxmpurl.cn
++.wxworklive.com
 +.xiangrikuijianzhan.com
 +.xiangrikuisite.com
 +.ximalaya.com

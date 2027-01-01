@@ -1,6 +1,6 @@
 # NAME: trackerslist
 # FORMAT: surge-classical-list
-# RULES: 513
+# RULES: 514
 DOMAIN-SUFFIX,004430.xyz
 DOMAIN-SUFFIX,0123456789nonexistent.com
 DOMAIN-SUFFIX,1ptba.com
@@ -365,7 +365,6 @@ DOMAIN,torrents.tmtime.dev
 DOMAIN,torrentsmd.com
 DOMAIN,tr.abiir.top
 DOMAIN,tr.abir.ga
-DOMAIN,tr.btube3.com
 DOMAIN,tr.doogh.club
 DOMAIN,tr.highstar.shop
 DOMAIN,tr.kxmp.cf
@@ -408,6 +407,7 @@ DOMAIN,tracker.doko.moe
 DOMAIN,tracker.ducks.party
 DOMAIN,tracker.dump.cl
 DOMAIN,tracker.edkj.club
+DOMAIN,tracker.enitin.xyz
 DOMAIN,tracker.evergarden.uk
 DOMAIN,tracker.fansub.id
 DOMAIN,tracker.fastpeer.top
@@ -473,6 +473,7 @@ DOMAIN,tracker.skynetcloud.site
 DOMAIN,tracker.skyts.net
 DOMAIN,tracker.startwork.cv
 DOMAIN,tracker.su-data.com
+DOMAIN,tracker.swarm.vrma.dev
 DOMAIN,tracker.t-1.org
 DOMAIN,tracker.t-rb.org
 DOMAIN,tracker.tallpenguin.org

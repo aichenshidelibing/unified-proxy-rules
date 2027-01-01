@@ -1,6 +1,6 @@
 # NAME: xiaomi
 # FORMAT: mihomo-domain-text
-# RULES: 50
+# RULES: 53
 +.airstarfinance.net
 +.duokan.com
 +.duokanbox.com
@@ -18,15 +18,18 @@
 +.mioffice.cn
 +.miot-spec.org
 +.mipay.com
++.mipay.net
 +.mitvos.com
 +.miui.com
 +.miwifi.com
++.mixiaojin.com
 +.tjqonline.cn
 +.wali.com
 +.xiaoaiassist.com
 +.xiaomi.cn
 +.xiaomi.com
 +.xiaomi.net
++.xiaomiauto.com
 +.xiaomicp.com
 +.xiaomidns.cn
 +.xiaomidns.com
