@@ -1,0 +1,5 @@
+# NAME: youtubemusic
+# FORMAT: surge-classical-list
+# RULES: 2
+DOMAIN-SUFFIX,music.youtube.com
+DOMAIN-SUFFIX,music.youtubekids.com

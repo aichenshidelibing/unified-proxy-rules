@@ -1,0 +1,17 @@
+# NAME: linux
+# FORMAT: surge-classical-list
+# RULES: 14
+DOMAIN-SUFFIX,archlinux.de
+DOMAIN-SUFFIX,archlinux.org
+DOMAIN-SUFFIX,archlinux.page
+DOMAIN-SUFFIX,archlinuxarm.org
+DOMAIN-SUFFIX,archlinuxcn.org
+DOMAIN-SUFFIX,debian.map.fastlydns.net
+DOMAIN-SUFFIX,debian.org
+DOMAIN-SUFFIX,dotdeb.org
+DOMAIN-SUFFIX,linux.org
+DOMAIN-SUFFIX,pkgbuild.com
+DOMAIN-SUFFIX,ubuntu-touch.io
+DOMAIN-SUFFIX,ubuntu.com
+DOMAIN-SUFFIX,ubuntu.net
+DOMAIN-SUFFIX,ubuntuforums.org

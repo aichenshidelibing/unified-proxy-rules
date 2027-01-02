@@ -1,0 +1,9 @@
+# NAME: phantom
+# FORMAT: surge-classical-list
+# RULES: 6
+DOMAIN-SUFFIX,jup.ag
+DOMAIN-SUFFIX,phantom.app
+DOMAIN-SUFFIX,phantom.com
+DOMAIN-SUFFIX,raydium.io
+DOMAIN-SUFFIX,solana.com
+DOMAIN-SUFFIX,solscan.io

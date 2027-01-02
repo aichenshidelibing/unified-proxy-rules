@@ -1,0 +1,5 @@
+# NAME: bitflyer
+# FORMAT: surge-classical-list
+# RULES: 2
+DOMAIN-SUFFIX,bitflyer.com
+DOMAIN-SUFFIX,bitflyer.jp

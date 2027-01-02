@@ -1,0 +1,6 @@
+# NAME: zoom
+# FORMAT: surge-classical-list
+# RULES: 3
+DOMAIN-SUFFIX,zoom.com
+DOMAIN-SUFFIX,zoom.com.cn
+DOMAIN-SUFFIX,zoom.us

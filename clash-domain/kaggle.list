@@ -1,0 +1,7 @@
+# NAME: kaggle
+# FORMAT: mihomo-domain-text
+# RULES: 4
++.kaggle.com
++.kaggle.io
++.kaggle.net
++.kaggleusercontent.com

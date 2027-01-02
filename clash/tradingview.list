@@ -1,0 +1,5 @@
+# NAME: tradingview
+# FORMAT: surge-classical-list
+# RULES: 2
+DOMAIN-SUFFIX,tradingview-widget.com
+DOMAIN-SUFFIX,tradingview.com

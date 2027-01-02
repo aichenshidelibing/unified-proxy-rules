@@ -1,0 +1,6 @@
+# NAME: huggingface
+# FORMAT: surge-classical-list
+# RULES: 3
+DOMAIN-SUFFIX,hf.co
+DOMAIN-SUFFIX,hf.space
+DOMAIN-SUFFIX,huggingface.co

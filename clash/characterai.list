@@ -1,0 +1,5 @@
+# NAME: characterai
+# FORMAT: surge-classical-list
+# RULES: 2
+DOMAIN-SUFFIX,c.ai
+DOMAIN-SUFFIX,character.ai

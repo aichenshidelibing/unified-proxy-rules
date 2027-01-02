@@ -1,0 +1,6 @@
+# NAME: bitbucket
+# FORMAT: mihomo-domain-text
+# RULES: 3
++.bitbucket-pipelines.prod.public.atl-paas.net
++.bitbucket.io
++.bitbucket.org

@@ -1,0 +1,5 @@
+# NAME: coingecko
+# FORMAT: surge-classical-list
+# RULES: 2
+DOMAIN-SUFFIX,coingecko.com
+DOMAIN-SUFFIX,geckoterminal.com

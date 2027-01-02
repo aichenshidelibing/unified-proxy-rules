@@ -1,0 +1,7 @@
+# NAME: ethereum
+# FORMAT: surge-classical-list
+# RULES: 4
+DOMAIN-SUFFIX,devcon.org
+DOMAIN-SUFFIX,ethereum.foundation
+DOMAIN-SUFFIX,ethereum.org
+DOMAIN-SUFFIX,etherscan.io

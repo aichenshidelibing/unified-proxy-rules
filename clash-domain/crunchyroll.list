@@ -1,0 +1,6 @@
+# NAME: crunchyroll
+# FORMAT: mihomo-domain-text
+# RULES: 3
++.crunchyroll.com
++.funimation.com
++.vrv.co

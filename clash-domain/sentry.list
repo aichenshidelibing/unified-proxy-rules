@@ -1,0 +1,7 @@
+# NAME: sentry
+# FORMAT: mihomo-domain-text
+# RULES: 4
++.getsentry.com
++.sentry-cdn.com
++.sentry.dev
++.sentry.io

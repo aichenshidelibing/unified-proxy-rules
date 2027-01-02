@@ -1,0 +1,7 @@
+# NAME: mastodon
+# FORMAT: surge-classical-list
+# RULES: 4
+DOMAIN-SUFFIX,joinmastodon.org
+DOMAIN-SUFFIX,mastodon.online
+DOMAIN-SUFFIX,mastodon.social
+DOMAIN-SUFFIX,mstdn.social

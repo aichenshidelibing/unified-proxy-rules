@@ -1,0 +1,9 @@
+# NAME: metamask
+# FORMAT: mihomo-domain-text
+# RULES: 6
++.consensys.io
++.consensys.net
++.infura.io
++.linea.build
++.metamask.github.io
++.metamask.io

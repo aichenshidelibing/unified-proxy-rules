@@ -1,0 +1,8 @@
+# NAME: coinbase
+# FORMAT: surge-classical-list
+# RULES: 5
+DOMAIN-SUFFIX,base.org
+DOMAIN-SUFFIX,cbhq.net
+DOMAIN-SUFFIX,coinbase.com
+DOMAIN-SUFFIX,coinbase.dev
+DOMAIN-SUFFIX,coinbasecloud.net

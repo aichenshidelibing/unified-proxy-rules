@@ -1,0 +1,5 @@
+# NAME: substack
+# FORMAT: surge-classical-list
+# RULES: 2
+DOMAIN-SUFFIX,substack.com
+DOMAIN-SUFFIX,substackcdn.com

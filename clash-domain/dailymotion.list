@@ -1,0 +1,6 @@
+# NAME: dailymotion
+# FORMAT: mihomo-domain-text
+# RULES: 3
++.dailymotion.com
++.dm-event.net
++.dmcdn.net

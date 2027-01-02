@@ -1,0 +1,5 @@
+# NAME: kraken
+# FORMAT: surge-classical-list
+# RULES: 2
+DOMAIN-SUFFIX,kraken.com
+DOMAIN-SUFFIX,kraken.onl

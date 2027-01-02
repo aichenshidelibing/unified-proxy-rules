@@ -1,0 +1,6 @@
+# NAME: crunchyroll
+# FORMAT: surge-classical-list
+# RULES: 3
+DOMAIN-SUFFIX,crunchyroll.com
+DOMAIN-SUFFIX,funimation.com
+DOMAIN-SUFFIX,vrv.co

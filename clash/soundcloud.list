@@ -1,0 +1,6 @@
+# NAME: soundcloud
+# FORMAT: surge-classical-list
+# RULES: 3
+DOMAIN-SUFFIX,sndcdn.com
+DOMAIN-SUFFIX,soundcloud.cloud
+DOMAIN-SUFFIX,soundcloud.com

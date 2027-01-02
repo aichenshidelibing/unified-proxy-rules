@@ -1,0 +1,6 @@
+# NAME: bitfinex
+# FORMAT: surge-classical-list
+# RULES: 3
+DOMAIN-SUFFIX,bfx.nu
+DOMAIN-SUFFIX,bitfinex.com
+DOMAIN-SUFFIX,tether.to

@@ -1,0 +1,6 @@
+# NAME: npmjs
+# FORMAT: surge-classical-list
+# RULES: 3
+DOMAIN-SUFFIX,npm.community
+DOMAIN-SUFFIX,npmjs.com
+DOMAIN-SUFFIX,npmjs.org

@@ -1,0 +1,7 @@
+# NAME: rust
+# FORMAT: mihomo-domain-text
+# RULES: 4
++.crates.io
++.docs.rs
++.rust-lang.org
++.rustup.rs

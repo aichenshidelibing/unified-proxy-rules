@@ -1,0 +1,8 @@
+# NAME: perplexity
+# FORMAT: mihomo-domain-text
+# RULES: 5
++.perplexity.ai
++.perplexity.com
++.pplx.ai
+ppl-ai-file-upload.s3.amazonaws.com
+pplx-res.cloudinary.com

@@ -1,0 +1,5 @@
+# NAME: deepseek
+# FORMAT: surge-classical-list
+# RULES: 2
+DOMAIN-SUFFIX,deepseek.com
+DOMAIN-SUFFIX,deepseeksvc.com

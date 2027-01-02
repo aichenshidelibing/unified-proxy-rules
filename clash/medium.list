@@ -1,0 +1,5 @@
+# NAME: medium
+# FORMAT: surge-classical-list
+# RULES: 2
+DOMAIN-SUFFIX,medium.com
+DOMAIN-SUFFIX,medium.systems

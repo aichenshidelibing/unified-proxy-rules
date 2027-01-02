@@ -1,0 +1,6 @@
+# NAME: clubhouse
+# FORMAT: surge-classical-list
+# RULES: 3
+DOMAIN-SUFFIX,clubhouse.com
+DOMAIN-SUFFIX,clubhouseapi.com
+DOMAIN-SUFFIX,joinclubhouse.com

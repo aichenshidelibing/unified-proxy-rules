@@ -1,0 +1,17 @@
+# NAME: ehentai
+# FORMAT: surge-classical-list
+# RULES: 14
+DOMAIN-SUFFIX,e-hentai.org
+DOMAIN-SUFFIX,ehentai.org
+DOMAIN-SUFFIX,ehgt.org
+DOMAIN-SUFFIX,ehtracker.org
+DOMAIN-SUFFIX,ehwiki.org
+DOMAIN-SUFFIX,exh.nhentai.com
+DOMAIN-SUFFIX,exhentai.org
+DOMAIN-SUFFIX,hanime1.com
+DOMAIN-SUFFIX,hanime1.me
+DOMAIN-SUFFIX,hanimeone.me
+DOMAIN-SUFFIX,hath.network
+DOMAIN-SUFFIX,hentaiathome.net
+DOMAIN-SUFFIX,hentaiverse.org
+IP-CIDR,178.175.128.0/21,no-resolve

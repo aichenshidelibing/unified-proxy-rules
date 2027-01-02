@@ -1,0 +1,5 @@
+# NAME: coinmarketcap
+# FORMAT: mihomo-domain-text
+# RULES: 2
++.coinmarketcap.com
++.coinmarketcap.io

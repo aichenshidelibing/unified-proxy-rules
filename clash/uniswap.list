@@ -1,0 +1,6 @@
+# NAME: uniswap
+# FORMAT: surge-classical-list
+# RULES: 3
+DOMAIN-SUFFIX,unichain.org
+DOMAIN-SUFFIX,uniswap.io
+DOMAIN-SUFFIX,uniswap.org

@@ -1,0 +1,8 @@
+# NAME: gitlab
+# FORMAT: mihomo-domain-text
+# RULES: 5
++.gitlab-static.net
++.gitlab.com
++.gitlab.io
++.gitlab.net
+gitlab-assets.oss-cn-hongkong.aliyuncs.com

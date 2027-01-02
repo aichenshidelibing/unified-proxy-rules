@@ -1,0 +1,6 @@
+# NAME: upbit
+# FORMAT: surge-classical-list
+# RULES: 3
+DOMAIN-SUFFIX,dunamu.com
+DOMAIN-SUFFIX,upbit.com
+DOMAIN-SUFFIX,upbitcare.com

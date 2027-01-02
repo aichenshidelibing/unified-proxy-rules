@@ -1,0 +1,5 @@
+# NAME: kubernetes
+# FORMAT: surge-classical-list
+# RULES: 2
+DOMAIN-SUFFIX,k8s.io
+DOMAIN-SUFFIX,kubernetes.io

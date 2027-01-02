@@ -1,0 +1,5 @@
+# NAME: deezer
+# FORMAT: surge-classical-list
+# RULES: 2
+DOMAIN-SUFFIX,deezer.com
+DOMAIN-SUFFIX,dzcdn.net

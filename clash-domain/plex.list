@@ -1,0 +1,7 @@
+# NAME: plex
+# FORMAT: mihomo-domain-text
+# RULES: 4
++.plex.com
++.plex.services
++.plex.tv
++.plexapp.com

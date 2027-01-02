@@ -1,0 +1,5 @@
+# NAME: ollama
+# FORMAT: surge-classical-list
+# RULES: 2
+DOMAIN-SUFFIX,ollama.ai
+DOMAIN-SUFFIX,ollama.com
