@@ -1,6 +1,6 @@
 # NAME: trackerslist
 # FORMAT: surge-classical-list
-# RULES: 514
+# RULES: 515
 DOMAIN-SUFFIX,004430.xyz
 DOMAIN-SUFFIX,0123456789nonexistent.com
 DOMAIN-SUFFIX,1ptba.com
@@ -170,6 +170,7 @@ DOMAIN-SUFFIX,nyaatracker.com
 DOMAIN-SUFFIX,ohys.net
 DOMAIN-SUFFIX,ololosh.space
 DOMAIN-SUFFIX,open.cd
+DOMAIN-SUFFIX,opentor.org
 DOMAIN-SUFFIX,opentracker.xyz
 DOMAIN-SUFFIX,opentrackr.org
 DOMAIN-SUFFIX,oppaiti.me
@@ -288,9 +289,9 @@ DOMAIN,dht.libtorrent.org
 DOMAIN,dht.transmissionbt.com
 DOMAIN,dht.wifi.pps.univ-paris-diderot.fr
 DOMAIN,discover.curiousfacts.blog
-DOMAIN,edgev.duckdns.org
 DOMAIN,evan.im
 DOMAIN,exodus.desync.com
+DOMAIN,freepbx-saltocasa.ddns.net
 DOMAIN,glotorrents.pw
 DOMAIN,h4.trakx.nibba.trade
 DOMAIN,home.yxgz.club
@@ -309,7 +310,6 @@ DOMAIN,open.touki.ru
 DOMAIN,open.tracker.cl
 DOMAIN,open.tracker.ink
 DOMAIN,open.trackerlist.xyz
-DOMAIN,opentor.org
 DOMAIN,opentracker.cc
 DOMAIN,orgtgju.org
 DOMAIN,p4p.arenabg.com
@@ -504,6 +504,7 @@ DOMAIN,tracker1.520.jp
 DOMAIN,ttk2.nbaonlineservice.com
 DOMAIN,uabits.today
 DOMAIN,udp-tracker.shittyurl.org
+DOMAIN,utracker.pbh-btn.com
 DOMAIN,v6.vito-tracker.space
 DOMAIN,www.wareztorrent.com
 DOMAIN,xtremewrestlingtorrents.net

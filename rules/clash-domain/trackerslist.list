@@ -1,6 +1,6 @@
 # NAME: trackerslist
 # FORMAT: mihomo-domain-text
-# RULES: 507
+# RULES: 508
 +.004430.xyz
 +.0123456789nonexistent.com
 +.1ptba.com
@@ -170,6 +170,7 @@
 +.ohys.net
 +.ololosh.space
 +.open.cd
++.opentor.org
 +.opentracker.xyz
 +.opentrackr.org
 +.oppaiti.me
@@ -288,9 +289,9 @@ dht.libtorrent.org
 dht.transmissionbt.com
 dht.wifi.pps.univ-paris-diderot.fr
 discover.curiousfacts.blog
-edgev.duckdns.org
 evan.im
 exodus.desync.com
+freepbx-saltocasa.ddns.net
 glotorrents.pw
 h4.trakx.nibba.trade
 home.yxgz.club
@@ -309,7 +310,6 @@ open.touki.ru
 open.tracker.cl
 open.tracker.ink
 open.trackerlist.xyz
-opentor.org
 opentracker.cc
 orgtgju.org
 p4p.arenabg.com
@@ -504,6 +504,7 @@ tracker1.520.jp
 ttk2.nbaonlineservice.com
 uabits.today
 udp-tracker.shittyurl.org
+utracker.pbh-btn.com
 v6.vito-tracker.space
 www.wareztorrent.com
 xtremewrestlingtorrents.net

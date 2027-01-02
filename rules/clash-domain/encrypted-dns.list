@@ -1,6 +1,6 @@
 # NAME: encrypted-dns
 # FORMAT: mihomo-domain-text
-# RULES: 3563
+# RULES: 3561
 +.003153.xyz
 +.0815cloud.de
 +.0ms.dev
@@ -1884,7 +1884,6 @@
 +.dns4.home-albrecht.com
 +.dns4me.net
 +.dns5.home-albrecht.com
-+.dns6.web.id
 +.dns8.org
 +.dns9.quad9.net
 +.dns9999.duckdns.org
@@ -2114,7 +2113,6 @@
 +.doh.xfinity.com
 +.doh.xorlet.ru
 +.doh.xyz
-+.doh.yspv.ru
 +.doh.ywhost.com
 +.doh.zhongbr.uk
 +.doh.zknt.org
